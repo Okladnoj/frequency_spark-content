@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "revision": 27,
+  "files": [
+    {
+      "name": "languages/languages.json",
+      "size": 347,
+      "hash": "c0bc6826a834db186e7eb119dd8c95b5896470ea375b05612d94504c84cd502b"
+    },
+    {
+      "name": "strings/game.str",
+      "size": 8967,
+      "hash": "ede397a901352f1c58c726200892dc0a536dda03737d823a75db71c388ea9b94"
+    },
+    {
+      "name": "strings/replays.str",
+      "size": 1934,
+      "hash": "6f73513c0808e8b5486684eb4e9fa907020eb3916ed0a9f3923a7bf9399302ae"
+    }
+  ]
+}

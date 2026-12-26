@@ -1,0 +1,2246 @@
+{
+  "version": 1,
+  "revision": 1,
+  "files": [
+    {
+      "name": "GuideAcceptFight.mp3",
+      "size": 11924,
+      "hash": "e4716765c0cba02a8d025d67b00d3f644e34de17eefec47a3ba6f1a63a5aa273"
+    },
+    {
+      "name": "GuideAskFight.mp3",
+      "size": 23636,
+      "hash": "03029476f92ed8a9f0f5583de1e565d893c0e77195eac17202a9e5bc21bc9664"
+    },
+    {
+      "name": "GuideBurned.mp3",
+      "size": 55700,
+      "hash": "bea47708c81efe4deabf6ac46348b15f0d6eef52727e4efbeeba8133019a8c53"
+    },
+    {
+      "name": "GuideCapture.mp3",
+      "size": 38804,
+      "hash": "6b3f62e27127f49f3a119b14e3660cf0cac61f9e646467e24e181102e41970e4"
+    },
+    {
+      "name": "GuideChase.mp3",
+      "size": 42452,
+      "hash": "94c47041db8457c75dbf87ac368d4107dd3877b9f279ef1727f8f3c5a7bf597f"
+    },
+    {
+      "name": "GuideChaseApsides.mp3",
+      "size": 28628,
+      "hash": "61973ffea26c5d3498247b54ad46aeacffef4f5e8adb0710089b772b2bd1c689"
+    },
+    {
+      "name": "GuideChasePace.mp3",
+      "size": 46676,
+      "hash": "1b72a631ec032d85e4e89d56d81e35d50f72d5b845c8380d16c5344c082967b7"
+    },
+    {
+      "name": "GuideChaseSize.mp3",
+      "size": 33236,
+      "hash": "bcd702faba125f7f3a027c74fcfae63fcfc2c9d03290948b1612344d55dbfc28"
+    },
+    {
+      "name": "GuideChaseStretch.mp3",
+      "size": 28436,
+      "hash": "aadb7ce31404e6b1d8812697094aca6b8190589d5ee9f5f48baaa24340817a95"
+    },
+    {
+      "name": "GuideChaseTilt.mp3",
+      "size": 59540,
+      "hash": "fbb063d5a7938395873de3e1657cef34e1d32f01f80f37b4bdf2d25734c6c9e8"
+    },
+    {
+      "name": "GuideCloseShape.mp3",
+      "size": 17108,
+      "hash": "9154a59988d2d5309de6efa2640fe7417fabdb6f59b76111090feb9525f10945"
+    },
+    {
+      "name": "GuideDiving.mp3",
+      "size": 32276,
+      "hash": "1d71823b5277408f7775717b78c3a1844f06184acf5bbc8ca4d39f372fb20b7f"
+    },
+    {
+      "name": "GuideEarned.mp3",
+      "size": 60308,
+      "hash": "81d6a47b19b7c1d2de80414a322fc6bc17ef2d65a0d071e3562bbb82d066c6e0"
+    },
+    {
+      "name": "GuideLeftGreen.mp3",
+      "size": 50324,
+      "hash": "2be6a7a43c700f7124735600997e043ba1de6feec8bf1d2376f136ad51501931"
+    },
+    {
+      "name": "GuideMissing.mp3",
+      "size": 59156,
+      "hash": "1a265ca99b667e0189047e2dcf9721b07cb6eaf46c13cf0d1f0e66565e3d755c"
+    },
+    {
+      "name": "GuideOpenShape.mp3",
+      "size": 16916,
+      "hash": "ad076cd9d846ad5e2b09a3a824dfd9125fb3b1aaf47120d65da305e1030320fd"
+    },
+    {
+      "name": "GuidePickBot.mp3",
+      "size": 19604,
+      "hash": "f601e26febf0ff7f92fb5d39f484e54449eb70b365f3f88cb9331e8ef32dccef"
+    },
+    {
+      "name": "GuideRaiseAmplitude.mp3",
+      "size": 54932,
+      "hash": "4b086ecebbe51ae11c45bde7af9f45f7166d2852fff0de20c5876608c959ad1c"
+    },
+    {
+      "name": "GuideReady.mp3",
+      "size": 19028,
+      "hash": "42f13ba7e427149957f1a706e22fee58b9888daf1c176e39426f6831870d902e"
+    },
+    {
+      "name": "GuideReturnHome.mp3",
+      "size": 98132,
+      "hash": "4f3c7b88049ce3a5daf8744bd769704f5225583a769d0b452eb915d355164235"
+    },
+    {
+      "name": "GuideTierOne.mp3",
+      "size": 199316,
+      "hash": "6d06cb38d17a475eba4a2905859b0e663b6c698a7847f2009580eaa780b6af18"
+    },
+    {
+      "name": "GuideTurnWorld.mp3",
+      "size": 31892,
+      "hash": "e460f4a4eefca5dd3b8af4c1c15c5a62199f0acad7bbba37471b8f924f45e5ce"
+    },
+    {
+      "name": "GuideVanished.mp3",
+      "size": 13076,
+      "hash": "c1987129a9fbd86214a8f99ef180d322911a40d067862a383eba37f452badb5f"
+    },
+    {
+      "name": "GuideZoomOut.mp3",
+      "size": 29012,
+      "hash": "ae6fa6f32d5f6c23b75ace6e0f751233b3b5f3faf4ef12cf204212bdca10a214"
+    },
+    {
+      "name": "ReplicaAboveThirtyMhz.mp3",
+      "size": 65300,
+      "hash": "468c5d2b48993f3b3050899a5de43ea8cce135d141b4c69a877766d32a83528c"
+    },
+    {
+      "name": "ReplicaAgreeOnPhase.mp3",
+      "size": 67796,
+      "hash": "8f15b30b0f9fd99dc184c278c798732aaefc5fe9f56614e180e0b0398facdb76"
+    },
+    {
+      "name": "ReplicaAgreedSilence.mp3",
+      "size": 67028,
+      "hash": "1848aedeeafa5093a4303afb9ee190fb9386a4f0beedb9476c16d53fe1f5fa42"
+    },
+    {
+      "name": "ReplicaAliasing.mp3",
+      "size": 81044,
+      "hash": "879f7a1ed368615410f7491fb6b066811bfe287b27abadfebefcec29dfb38654"
+    },
+    {
+      "name": "ReplicaAllPast.mp3",
+      "size": 63188,
+      "hash": "7a1effefa16ca15ff96db705c97dce1b253002208242af317b4e7c611aaff154"
+    },
+    {
+      "name": "ReplicaAlreadyDecomposed.mp3",
+      "size": 53012,
+      "hash": "24d91120772985327a35f52d444909cdb43143c92a87bc7f885981e635e7b656"
+    },
+    {
+      "name": "ReplicaAmpereWeeks.mp3",
+      "size": 41108,
+      "hash": "27f6df1e7d398f1d165644e3dc661fa5b4bebe823ccfff3a65b445b85dcd7101"
+    },
+    {
+      "name": "ReplicaAncHeadphones.mp3",
+      "size": 39956,
+      "hash": "c87dcbdae007e3d399a05686e6386fcba128a7e412c157ea7eb8ec8423c9c886"
+    },
+    {
+      "name": "ReplicaAntennaCompromise.mp3",
+      "size": 16148,
+      "hash": "5cb70bac9d353b073fe4a0836b3b6378ba4af6b93c4c4c6de0ed2f612542171e"
+    },
+    {
+      "name": "ReplicaAntennaKnows.mp3",
+      "size": 56852,
+      "hash": "92f980bc63046463502a40196add8f9dfb1def718075e179a8f44b8602c4e739"
+    },
+    {
+      "name": "ReplicaAntennaRingTumour.mp3",
+      "size": 45908,
+      "hash": "54c1cd3cc5a29462547c6d8c5bc6ee967b9ccd1e0c12d5455fb7a9689dd8be48"
+    },
+    {
+      "name": "ReplicaAntennaScale.mp3",
+      "size": 63956,
+      "hash": "54cef2552fdf96d14a13260b8c901d9bf79b42338d324bbcf7b40ca248bb3274"
+    },
+    {
+      "name": "ReplicaAntiphaseHalf.mp3",
+      "size": 40724,
+      "hash": "330c1d64007b87f4eaed2bb5ce5b5d2001685e29462cd03958f0a66e48ac7ecb"
+    },
+    {
+      "name": "ReplicaAreciboMessage.mp3",
+      "size": 86996,
+      "hash": "2856f399d628a0497b21c7fc6445dc7e6f6c723785b17d22d978e3b55464366f"
+    },
+    {
+      "name": "ReplicaArmstrongFm.mp3",
+      "size": 39188,
+      "hash": "efae83db31c8beabbb98bf1347a0dcc6c9f353ebe8694b3d5b20b70746ceae4e"
+    },
+    {
+      "name": "ReplicaAskBandOrPower.mp3",
+      "size": 27476,
+      "hash": "dba8ff8e162e5d442c6e6fcf8c871e212e7d59eb8bca7e9aaac4366a5e8b06da"
+    },
+    {
+      "name": "ReplicaAskBelowNoise.mp3",
+      "size": 18068,
+      "hash": "f62c03baa35b584927a664e66a0e2e949c565b71cb97c71a4c43ba87d2badcf9"
+    },
+    {
+      "name": "ReplicaAskBelowZero.mp3",
+      "size": 31892,
+      "hash": "83eee004dd28c13f4bbd221689f976e97750eae4a2133b36ebfc5f3b8d69c696"
+    },
+    {
+      "name": "ReplicaAskBlueOrRed.mp3",
+      "size": 22676,
+      "hash": "0a1dc017870bd1644a9c971aab930f557c5345b1570aa1c17807faf6b3ffebde"
+    },
+    {
+      "name": "ReplicaAskBlueSky.mp3",
+      "size": 25172,
+      "hash": "f24c74fa5f7945ed9159b12904f41c45e5be7a34698a0a58e7173d5224eac1fd"
+    },
+    {
+      "name": "ReplicaAskBridgeStep.mp3",
+      "size": 21716,
+      "hash": "632e8fb3188da3789676c0217b44e777b018f1faf98efb5b6e35181499b50b59"
+    },
+    {
+      "name": "ReplicaAskCancelledEnergy.mp3",
+      "size": 19412,
+      "hash": "3d27d0d22c4d4a38dbe0b7b3599d2c84f4b6e18011a98c5dd1258d541af54b80"
+    },
+    {
+      "name": "ReplicaAskCdRate.mp3",
+      "size": 29972,
+      "hash": "475cffae262d808ebf7c8be6ff1e89e45cff5d3ec4e7bb1d577e58c7046130fa"
+    },
+    {
+      "name": "ReplicaAskCooledReceivers.mp3",
+      "size": 23636,
+      "hash": "aeb0be82e75eb0182e73b43c6ee759615109fbb9274d9a748ece9352695ac72f"
+    },
+    {
+      "name": "ReplicaAskDynamo.mp3",
+      "size": 16916,
+      "hash": "59b8eb6ac431249e9e615d02b2a14b33346bf10c67790083a5465fde87dd840b"
+    },
+    {
+      "name": "ReplicaAskEarthBell.mp3",
+      "size": 30164,
+      "hash": "b2b227ae10bc2bba759f96ce02774f235fca042d7458b44978f87babb123e3b6"
+    },
+    {
+      "name": "ReplicaAskEightHertzAntenna.mp3",
+      "size": 24212,
+      "hash": "807acca41aa3b450b4bd1fb60e7090401e1d92042be2e6bcf05159907f6262bb"
+    },
+    {
+      "name": "ReplicaAskEmptyAir.mp3",
+      "size": 23252,
+      "hash": "b0ed8f1db76a2669ccd29c2ef4d9afce4b0571cad2ecd983a53d3883db152d7b"
+    },
+    {
+      "name": "ReplicaAskExtraPower.mp3",
+      "size": 29588,
+      "hash": "28bb6315d892f8ae8b9ccf60d789d4af1da33cd65332c99fe78b9010e5829642"
+    },
+    {
+      "name": "ReplicaAskEyePeak.mp3",
+      "size": 20372,
+      "hash": "a3018a4d2eb2e6f9b98770c5b62d26c15c012448ebb59b4426f8f3f7dc11d3f7"
+    },
+    {
+      "name": "ReplicaAskFlare.mp3",
+      "size": 21524,
+      "hash": "cededb934ea2abbad2ca3adf9c3f5c328129e1cde86f54275acac4a3bf65490c"
+    },
+    {
+      "name": "ReplicaAskFmAntenna.mp3",
+      "size": 16916,
+      "hash": "732d3793dea2e9fd0b2c3669f95bc38275b75aff3f2b3c1261189dd5adc95b5e"
+    },
+    {
+      "name": "ReplicaAskFmWave.mp3",
+      "size": 20180,
+      "hash": "afe0e59f1a83261c7e45c3f08ece455c876b85b9f0f73e0b22e7f8624ecb46e2"
+    },
+    {
+      "name": "ReplicaAskFortyOctaves.mp3",
+      "size": 30164,
+      "hash": "f8c6d56d41194c7e77b24ea3f8bcac3f413f5ef49a814df97e20ba42a53eb2b8"
+    },
+    {
+      "name": "ReplicaAskGalaxyReceding.mp3",
+      "size": 16724,
+      "hash": "5f9a2d112c29cc86693a3a0d0fb7b2bd37579f2dfdd30dde04b1b34ee452a74b"
+    },
+    {
+      "name": "ReplicaAskGlassVoice.mp3",
+      "size": 14996,
+      "hash": "f0140227186584c7e77ace8ff722624628010ccf3ee1816cad7476ef7292e233"
+    },
+    {
+      "name": "ReplicaAskGreenWave.mp3",
+      "size": 13652,
+      "hash": "1e04df6ea7a3a58b52ba4fbdba85e738cc3d999b7fb1400992c4ae71839e1bb3"
+    },
+    {
+      "name": "ReplicaAskHearingOctaves.mp3",
+      "size": 18260,
+      "hash": "8f37e6d11d93a7fa89193c5f9eb75d4c1bacef490de94659396e2fa1147a4212"
+    },
+    {
+      "name": "ReplicaAskHollowWire.mp3",
+      "size": 28436,
+      "hash": "064c1515cc41c53e104dd24e79cf1f1321d2f6b9c881243adfccdd14546ad601"
+    },
+    {
+      "name": "ReplicaAskHowManyEquations.mp3",
+      "size": 32084,
+      "hash": "7ce6ad8b9f9e1e9fdb4909835b26a7ac09294705bad411c2615ec920bfc52a84"
+    },
+    {
+      "name": "ReplicaAskHundredTransmitters.mp3",
+      "size": 24020,
+      "hash": "14f9e5d97f91e4687925a09f4aeb9b1eb0db2ad2d7c2cb9d7c19bcdaf80f2f36"
+    },
+    {
+      "name": "ReplicaAskHundredViolins.mp3",
+      "size": 24596,
+      "hash": "1082a9858cbb2a523ee7e32aab7cd0e5e5f56da1a18f50f0b0aca1fb3f0fd413"
+    },
+    {
+      "name": "ReplicaAskInterference.mp3",
+      "size": 30356,
+      "hash": "4a4c7331e8a5972775da74d763cbcc40fa5d94be231c8987cac79887ca17f6b8"
+    },
+    {
+      "name": "ReplicaAskKitchenLight.mp3",
+      "size": 23636,
+      "hash": "5b10c88819644a6823d3a8b81b36dc082f9e25a41959ac3cf5d8b62baf93318c"
+    },
+    {
+      "name": "ReplicaAskLightDelay.mp3",
+      "size": 49748,
+      "hash": "86e94d9417a14564b6295170b5f2c36668e34e0fcecef4189b0f0c7bb110461e"
+    },
+    {
+      "name": "ReplicaAskLightLaps.mp3",
+      "size": 27668,
+      "hash": "e7ee861f90ae04fee6fe68d1820b4fd14feee2a476833694cb1c781778df9501"
+    },
+    {
+      "name": "ReplicaAskLightOctaves.mp3",
+      "size": 21716,
+      "hash": "8a61d071620a14d472f8a8d81b2c45b07f90c4b099b6e4e74e4ee90eb5587a4e"
+    },
+    {
+      "name": "ReplicaAskLightRipplesIn.mp3",
+      "size": 42260,
+      "hash": "11319554a041efb2c46193b6b9a8d471d6403d69cad8460f041f2eb37f7fce14"
+    },
+    {
+      "name": "ReplicaAskMarsReply.mp3",
+      "size": 19412,
+      "hash": "82d5ec11231b00c247328eb1856392037f7e1724d58ea3408db863cdcf25c363"
+    },
+    {
+      "name": "ReplicaAskMeaningInSines.mp3",
+      "size": 52244,
+      "hash": "90a9fe6b979f85d1cb8d9b604d474a9ad91b0e916cefde675f57db6ccc146fa5"
+    },
+    {
+      "name": "ReplicaAskMinusThree.mp3",
+      "size": 19028,
+      "hash": "e636b057f026c7297a38a82e78b73f15f2c548fdea88f97642e02b84931f64ae"
+    },
+    {
+      "name": "ReplicaAskMissingFundamental.mp3",
+      "size": 36692,
+      "hash": "e2c6239c2f82127c206f5976e39e483451a0fbe39022ba09a6c2e0249ff8da14"
+    },
+    {
+      "name": "ReplicaAskModemHiss.mp3",
+      "size": 23252,
+      "hash": "7714e9e58a4661dae42e842292d5ed8808a58899e0703df848743adb12a089ae"
+    },
+    {
+      "name": "ReplicaAskMoonDistance.mp3",
+      "size": 28244,
+      "hash": "4aa8fc2c46d8a2c87d7338a8cd4db28d232e5700f355a978fc724f1571670aa2"
+    },
+    {
+      "name": "ReplicaAskMoonLight.mp3",
+      "size": 19412,
+      "hash": "8d64c5361d11c88137b5cfca17f91dce8bed2fcf29cd6653bd0c2e118ba14220"
+    },
+    {
+      "name": "ReplicaAskMoonTalk.mp3",
+      "size": 17492,
+      "hash": "83ea033d9b2305eff503ec72a3086a11fd648709d74e2e66cddee444154391d5"
+    },
+    {
+      "name": "ReplicaAskNeedleTwitch.mp3",
+      "size": 22868,
+      "hash": "bb690979c102df25d5ed2056ca2bb5b8316fe42ed9a031993bb0733d383a206f"
+    },
+    {
+      "name": "ReplicaAskNightStations.mp3",
+      "size": 19988,
+      "hash": "bb4aac8acd45d5b1d370bf104eb7b40146f3cc0c39a055419dbb0653775033df"
+    },
+    {
+      "name": "ReplicaAskNoiseSines.mp3",
+      "size": 20948,
+      "hash": "63c2a6e8ae395d2d5d34a196a9ac90e62ebd21739c6970e65cf8165fb9895afa"
+    },
+    {
+      "name": "ReplicaAskOctaveSame.mp3",
+      "size": 25172,
+      "hash": "d890646a423db665ce36a40a3a3cb9fd9d4738d4aeba4be3049ae07df75fd5dd"
+    },
+    {
+      "name": "ReplicaAskOneAndSame.mp3",
+      "size": 26516,
+      "hash": "89479f8f278883ae590bd14f4c9a81b696e5ff050d7b934f39797fca1af0604a"
+    },
+    {
+      "name": "ReplicaAskOneStation.mp3",
+      "size": 34004,
+      "hash": "951f6ed124f4e6fd2279097caed6ca39c29a3a19731b2e62fac2954e5a410f5c"
+    },
+    {
+      "name": "ReplicaAskOutrunLight.mp3",
+      "size": 12116,
+      "hash": "7e8f7eb20e537ff12edc4dcc103449c91b92c028347bb54e45cf278a7f983abc"
+    },
+    {
+      "name": "ReplicaAskOwnSize.mp3",
+      "size": 39956,
+      "hash": "e0342d4b259de365aa4e3a11e86599f30e1ed59d4ea180fabee6b92af5be0d66"
+    },
+    {
+      "name": "ReplicaAskPhoneAntenna.mp3",
+      "size": 19412,
+      "hash": "8ae6257ea8cee9104cae75099b79b065328c0050bd11ff584e142e670dee73df"
+    },
+    {
+      "name": "ReplicaAskPlanetTone.mp3",
+      "size": 22484,
+      "hash": "b6b6780a4282c7c7f4192099c30dc6ad3ddb5288de7c29f515707fdcb1abce18"
+    },
+    {
+      "name": "ReplicaAskPureTone.mp3",
+      "size": 15572,
+      "hash": "29965912a2b9c0cbbf35b883396c86cdbcf388acec39f6973cd3c461c1c124a6"
+    },
+    {
+      "name": "ReplicaAskRadarSpeed.mp3",
+      "size": 21908,
+      "hash": "933b927edcaf86749dc4249672d1f937d3bacc02bbcd948a269cd85d7b61a8fb"
+    },
+    {
+      "name": "ReplicaAskRadioCeiling.mp3",
+      "size": 17492,
+      "hash": "dcae39302f1ec7102ee5c75691c74588b8c2b76705adfbf98a6db17dc5e99775"
+    },
+    {
+      "name": "ReplicaAskRadioVsLight.mp3",
+      "size": 20372,
+      "hash": "5eb8d8b360ff7c2d9b517e633557501b8f7a286cb2362eec3a7ee831ab2a5df2"
+    },
+    {
+      "name": "ReplicaAskRadioWall.mp3",
+      "size": 25556,
+      "hash": "af72515dc6b6ead387f07a3bb941fe2d0c9227f5bd5eb214e2e76bcc45b4eee9"
+    },
+    {
+      "name": "ReplicaAskRedWave.mp3",
+      "size": 19220,
+      "hash": "3d4ddeea55a9bf5ca8fd40cdc8751e1b5e916e23b6363177b653e2360a8a5866"
+    },
+    {
+      "name": "ReplicaAskRelativeTo.mp3",
+      "size": 16916,
+      "hash": "9ac6d62589b0afd70c89a249027aadb074a53e454f2f49a4cf71aec984dd9526"
+    },
+    {
+      "name": "ReplicaAskSatelliteTrip.mp3",
+      "size": 26132,
+      "hash": "f73590091f8e710ef74901ca499980368825a5cbc58af16311e6657a52905372"
+    },
+    {
+      "name": "ReplicaAskSharpCorner.mp3",
+      "size": 27284,
+      "hash": "a312cda6c1491a864a84b1530e94914c21fe676a32af3b2a148de3d84af9e67f"
+    },
+    {
+      "name": "ReplicaAskShortenAntenna.mp3",
+      "size": 20756,
+      "hash": "c49d214b60609a72a637dcdb701344675843c0be47b5d1e0ab7ab034d41c3370"
+    },
+    {
+      "name": "ReplicaAskShorterThanFour.mp3",
+      "size": 29204,
+      "hash": "4e59aa5f30b4662168d11a012714122c278c8e21bf352bb4c8cd7bb5a8ed3b2f"
+    },
+    {
+      "name": "ReplicaAskShortestColour.mp3",
+      "size": 13076,
+      "hash": "856077197d1b493c63e0b4ef4594bd62f75da734592581c2311ca76fd9985ab2"
+    },
+    {
+      "name": "ReplicaAskSignalFades.mp3",
+      "size": 27860,
+      "hash": "8013567909340a07d8c9105574787fd5da53842f19e74041060b73086fb0baac"
+    },
+    {
+      "name": "ReplicaAskSignalsThroughYou.mp3",
+      "size": 27092,
+      "hash": "2ad1530eda6ad5827c245711178035ba27c7e248855e6a4f84f7a4e422606d9c"
+    },
+    {
+      "name": "ReplicaAskSilentResistor.mp3",
+      "size": 24596,
+      "hash": "838ce4f5f289c07244d71e41577f06977eddbe773098118d35431fbf1750dc9e"
+    },
+    {
+      "name": "ReplicaAskSilverWire.mp3",
+      "size": 28820,
+      "hash": "91884aaf30c47316570c38c10e9c75a8cb0d451951fd773bd5c89ab458cf5e75"
+    },
+    {
+      "name": "ReplicaAskSiren.mp3",
+      "size": 21524,
+      "hash": "e2ecc139c1175301ef9cd850f64f819a6c2eb2e0a2d07a004b385c873ad779ba"
+    },
+    {
+      "name": "ReplicaAskSkinDepth.mp3",
+      "size": 30164,
+      "hash": "34637a03d700c48f6a490bf9ef3d081580e3c72cb54a94d54c172fb85ed15680"
+    },
+    {
+      "name": "ReplicaAskSmallAntenna.mp3",
+      "size": 20948,
+      "hash": "cf79700afdb35d70db6b3366ed68e4b725fd0292e83b29644a910fd910171bdb"
+    },
+    {
+      "name": "ReplicaAskSoapBubble.mp3",
+      "size": 19988,
+      "hash": "3054eb3e4cc0cfad4989328b0059968eb5113ad2e4dc1e2aef87735690777dc8"
+    },
+    {
+      "name": "ReplicaAskSoundBySound.mp3",
+      "size": 17876,
+      "hash": "13442cb25b0fe1e5015d20d9cdfccfd546d09bc6e0e9923c200801a3dd20a12b"
+    },
+    {
+      "name": "ReplicaAskSteerBeam.mp3",
+      "size": 22100,
+      "hash": "13ccdabe0807eed06fbb5a91953e4950f0bec102cd18642f0c4cac9de7967664"
+    },
+    {
+      "name": "ReplicaAskSubmarine.mp3",
+      "size": 12692,
+      "hash": "05df6d3d83007b8cc97a1637ffb85fdd2f44f539eae26784631ca580aeb87917"
+    },
+    {
+      "name": "ReplicaAskTelescopic.mp3",
+      "size": 29012,
+      "hash": "f4982f0a94735eeb2d05f0607baa1ad0a6e5f641b243e1ea1cf966f8021fbdf5"
+    },
+    {
+      "name": "ReplicaAskTenTimes.mp3",
+      "size": 21716,
+      "hash": "d0850b3420cbfdbf9f27e1abd950dca376e3097380039207596ad245272a2a6e"
+    },
+    {
+      "name": "ReplicaAskThreeTimesFarther.mp3",
+      "size": 29012,
+      "hash": "82ab1c6e579c2eeea6ce25cd555d6091c8b34e6b802fd3906357f181c5560497"
+    },
+    {
+      "name": "ReplicaAskTooRare.mp3",
+      "size": 24980,
+      "hash": "58b0d68aab910ac144fe5d98063cfd94560b8fa6097f7e9a9a7ca9e0817cc2d4"
+    },
+    {
+      "name": "ReplicaAskTransformerHum.mp3",
+      "size": 15956,
+      "hash": "7066b8e84bbacb939585b61e5c59ea568f0cb27a4a352fc3ec48d2e1946bff57"
+    },
+    {
+      "name": "ReplicaAskTwoTalks.mp3",
+      "size": 33044,
+      "hash": "85838a1656f52dd913a0de89e7d98433aa430150c32088a3073d695d3e2db4bf"
+    },
+    {
+      "name": "ReplicaAskUnlimited.mp3",
+      "size": 19028,
+      "hash": "df456d704d1a327990eabb46d13b2d9a12972860c28b6961017526689d3c03c1"
+    },
+    {
+      "name": "ReplicaAskViolinFlute.mp3",
+      "size": 32084,
+      "hash": "8a5f6e0fc286e0721ec555c768d052b72638629aba1f311d3608e7c518aea925"
+    },
+    {
+      "name": "ReplicaAskViolinSines.mp3",
+      "size": 20372,
+      "hash": "ba69b10159061a5f893d6baba37de10c2ea66e16c4e025c62c3129571aa48e17"
+    },
+    {
+      "name": "ReplicaAskVoyagerHeard.mp3",
+      "size": 26132,
+      "hash": "b81c56c5312996786a273ea19c9581e08acfc4c13f61116bc90c270ea00eaa45"
+    },
+    {
+      "name": "ReplicaAskWagonWheel.mp3",
+      "size": 19796,
+      "hash": "563852d4679cd0987f2daf26ef9c4359ad2078a27ff8f389fda574da6f4ed294"
+    },
+    {
+      "name": "ReplicaAskWhoMeasuredLight.mp3",
+      "size": 27476,
+      "hash": "d72e1ac552fccb43e072184c62c2a1bc2dde48b639bed641785afae26ca74355"
+    },
+    {
+      "name": "ReplicaAskWhoWroteFour.mp3",
+      "size": 25172,
+      "hash": "28d744f7b369c8a1f1726ffa9430189f2fd551d66a2c7790a8c7a3287d50d2a1"
+    },
+    {
+      "name": "ReplicaAskWhyEightHertz.mp3",
+      "size": 25748,
+      "hash": "3e2c46ef4f10a18a3778e7fa22b7bfacd9cb9266c82d07e6ff203335109d108b"
+    },
+    {
+      "name": "ReplicaAskWifiWave.mp3",
+      "size": 13076,
+      "hash": "863c9449b7e6c4d8c384727ba46ddbe17c6fcb64c1c6ce68ad93923d6215a3f9"
+    },
+    {
+      "name": "ReplicaAskWirelessCharge.mp3",
+      "size": 21332,
+      "hash": "410a8b3e04e6b5b12e1a699ec19b8fd30ebb6d9060540e9a48db7d251607fbbd"
+    },
+    {
+      "name": "ReplicaAskZeroDbSilence.mp3",
+      "size": 18260,
+      "hash": "cfc2613667f6c2957eebf57e101b9f02e3a06357caaa99c4af8c180acf65e298"
+    },
+    {
+      "name": "ReplicaBandBeatsPower.mp3",
+      "size": 66068,
+      "hash": "43efe3776c6223acdc92795352a117339b30412c3b65bd7fa9204b498e41bf31"
+    },
+    {
+      "name": "ReplicaBatEcho.mp3",
+      "size": 32276,
+      "hash": "c8a65e78df8de024ebb24fc607cc3ab97689213a15829e7a30582a7bf6cff555"
+    },
+    {
+      "name": "ReplicaBelTooBig.mp3",
+      "size": 43796,
+      "hash": "e28d76849a9907454cc124d38ea7fef74dd3627ece836fc761f1c12376b35cf4"
+    },
+    {
+      "name": "ReplicaBellPulsar.mp3",
+      "size": 65108,
+      "hash": "d8ca3096e3f0963e020c05e3b65945d17280ee76137d529847b5f1c8ba4383cb"
+    },
+    {
+      "name": "ReplicaBestAmplifier.mp3",
+      "size": 23636,
+      "hash": "8bbfcf954cbd052d8b2b03a0758830216207255adea585aaa6a91855b6b04207"
+    },
+    {
+      "name": "ReplicaBetweenSamples.mp3",
+      "size": 58196,
+      "hash": "f8291a706a8c8f826508b875f3cb211442c99c7f473f3303de125d6141869937"
+    },
+    {
+      "name": "ReplicaBlameThePoint.mp3",
+      "size": 56084,
+      "hash": "6ce0a881780d442d52e8c17cb4fb977cd71cbeb7c7e137ea56ed44c78740ce72"
+    },
+    {
+      "name": "ReplicaBlueScatter.mp3",
+      "size": 61460,
+      "hash": "25b18270fa86f017657a02f4e9ff2bfdcb9c96e7327b75b38d416f542b852c76"
+    },
+    {
+      "name": "ReplicaBlueWave.mp3",
+      "size": 53780,
+      "hash": "f4e3fe016bfd6c1257b2fccd50ec9819bffbd08556d301d4d563b260fd9d1f3b"
+    },
+    {
+      "name": "ReplicaBluetoothKing.mp3",
+      "size": 32084,
+      "hash": "9757407342831bf6ea0b7969e365e28b008549ca351a6906cfad540afcb43c62"
+    },
+    {
+      "name": "ReplicaBoseMillimetre.mp3",
+      "size": 38804,
+      "hash": "6be69f6b14ffdd18fcc2f084dfc01c9dc9e5b11f35df785d3096a2c17273986f"
+    },
+    {
+      "name": "ReplicaBrainHearsAbsent.mp3",
+      "size": 55316,
+      "hash": "06d696ef4877c2d7c72414ef59e879638b304df82a3936bbc686a3fbec495bf0"
+    },
+    {
+      "name": "ReplicaBrainMadeColour.mp3",
+      "size": 49364,
+      "hash": "4e025a23cfcdb5c494217ee5bc691813b0bda167eb6190a95f9e59bb8c954299"
+    },
+    {
+      "name": "ReplicaBreakStep.mp3",
+      "size": 44756,
+      "hash": "c819cf4f13d68e2cc2d02f3538b9b34f533e83515036f7bb2907f231deb3ab65"
+    },
+    {
+      "name": "ReplicaBrickTransparent.mp3",
+      "size": 53012,
+      "hash": "8127337671cda6476207e294ca1eff02bcebe72358280057338bb56f78555c27"
+    },
+    {
+      "name": "ReplicaBurnFromWithin.mp3",
+      "size": 64532,
+      "hash": "c44abb857deb82ebc20cc0e54fcb8cbab96a30579a10671515fb4c416d9af1dd"
+    },
+    {
+      "name": "ReplicaCarrots.mp3",
+      "size": 53012,
+      "hash": "87edf26b35fa8937014bb0260649659502ca4fb0dd3402d67c9edb5e9ee8670c"
+    },
+    {
+      "name": "ReplicaCdRate.mp3",
+      "size": 69908,
+      "hash": "68013faf4dd0dc16fb634cc8990843fa3638ec5efbe76a023c1b61249ecdc3a3"
+    },
+    {
+      "name": "ReplicaCeilingAbove.mp3",
+      "size": 72212,
+      "hash": "0be70748c0b46e3216014d6d7144bc32b4895b6c50e5a065eb7ce792a74c9207"
+    },
+    {
+      "name": "ReplicaChannelLimit.mp3",
+      "size": 35348,
+      "hash": "4df599a1251bc813f582e1c6f9e492b9f9cd80e9514e3ce4920b8c78c5786d0a"
+    },
+    {
+      "name": "ReplicaCherenkov.mp3",
+      "size": 65300,
+      "hash": "9c028bc7b257df11ab65cdeb35f5196c851298ce1b74f7ad57580943a7352a93"
+    },
+    {
+      "name": "ReplicaChocolateLightSpeed.mp3",
+      "size": 69716,
+      "hash": "01e44938d4be63d23474abe49fe19c8e54733d48a86e9c112fcae3f1e2ce1677"
+    },
+    {
+      "name": "ReplicaChuLimit.mp3",
+      "size": 98516,
+      "hash": "5a85f7c4f3f66a54bb6cf2fb82b911604b1e8f8566dbdcf5743b7f9545fdc128"
+    },
+    {
+      "name": "ReplicaCmbKelvin.mp3",
+      "size": 64916,
+      "hash": "57859892179e44c2603cfc4410789001f9cda08b836d62a5600b3f5c772fc1f7"
+    },
+    {
+      "name": "ReplicaCochlea.mp3",
+      "size": 79508,
+      "hash": "fa1e4860964f1435a6ac7b32f5c0d8d6698172552e79dd815ab24cfe1aa474d0"
+    },
+    {
+      "name": "ReplicaCompassKnew.mp3",
+      "size": 68564,
+      "hash": "62fd86e07f43e53e682c29d9b9321a27fbed91ed83681fbcaa7a801082befa2b"
+    },
+    {
+      "name": "ReplicaCompassNorth.mp3",
+      "size": 55700,
+      "hash": "00b10e5898beaae579ba86b4138bb723fb7f6db89596a90d25d88674a2d60617"
+    },
+    {
+      "name": "ReplicaConcertA.mp3",
+      "size": 24020,
+      "hash": "dbaf0396c9b7712488be380f3daebb61c8a0003ac49197a687074b9722341398"
+    },
+    {
+      "name": "ReplicaContinentAntenna.mp3",
+      "size": 62228,
+      "hash": "382b5ed81c36f8a5bbaf3c0f9165ddbed9e2eba373e586cc1fcb1275eea90d37"
+    },
+    {
+      "name": "ReplicaCooledReceivers.mp3",
+      "size": 76436,
+      "hash": "de61b4f387f83df7bdbb00f7397e0d6a03020ad8645f73ccaf287a5043bd5e1b"
+    },
+    {
+      "name": "ReplicaCqSeekYou.mp3",
+      "size": 33044,
+      "hash": "b46128d3e7096c368cef1ded6eaf031c9d01cfedecab6b8451af38518827e8b2"
+    },
+    {
+      "name": "ReplicaDarknessShines.mp3",
+      "size": 81236,
+      "hash": "9e25e8883541c5a455e0ce94f23eb165b6e9f83ff455d62526cdfb305aa42b05"
+    },
+    {
+      "name": "ReplicaDbAdd.mp3",
+      "size": 48788,
+      "hash": "58d0a33302a2143207970eef6bd94a192f9365c897f5dd110f3799ad06b71777"
+    },
+    {
+      "name": "ReplicaDbm.mp3",
+      "size": 29588,
+      "hash": "fb6a3d1d859597ab285e19f773423cfec6d6be7458a17cd589304d034205fbad"
+    },
+    {
+      "name": "ReplicaDeForestGas.mp3",
+      "size": 43604,
+      "hash": "c7bce085c77f823911793fbc632deb534b2db6c6f0ad531171f80ba1805f76b6"
+    },
+    {
+      "name": "ReplicaDecibelAlone.mp3",
+      "size": 65108,
+      "hash": "fc53349cf8843bf241063b30b53f117cc9ee298077c6ed222c9140e83e750fea"
+    },
+    {
+      "name": "ReplicaDelayNotDistance.mp3",
+      "size": 95636,
+      "hash": "21b13ad96dfbe286e6d07b97d381fe8c90aacc9ac4b8ff6263085e3dbfbd63b6"
+    },
+    {
+      "name": "ReplicaDopplerTrumpeters.mp3",
+      "size": 53012,
+      "hash": "7549aed93b6b38973b83e47eb815535c5269c5f2ce778da975bb2b33e3015925"
+    },
+    {
+      "name": "ReplicaDoublePowerUnheard.mp3",
+      "size": 68372,
+      "hash": "eddbc50d6b510018673f54d2e800011b9d09651fb4cb0dd7a8b6df37e0e669ab"
+    },
+    {
+      "name": "ReplicaEarthAntenna.mp3",
+      "size": 88916,
+      "hash": "52b721df1a53284f211f1bf900e669838137158dc1ded61c4b134417a589d12b"
+    },
+    {
+      "name": "ReplicaEarthCavity.mp3",
+      "size": 72212,
+      "hash": "3cc5516ab1980a97c35082127d1921aae113ddafdf4d2c7118631fd532dcadc8"
+    },
+    {
+      "name": "ReplicaEarthRadioSphere.mp3",
+      "size": 53012,
+      "hash": "efe72571d673a5ead31f1890c34109eaee185d8de5c761b727f6f241c804dd20"
+    },
+    {
+      "name": "ReplicaEarthSizedDish.mp3",
+      "size": 81236,
+      "hash": "8f149ffae33ef38f5f212e72c20290372528a88ec7727a6e7224dbc56a55ede8"
+    },
+    {
+      "name": "ReplicaEchoTenSeconds.mp3",
+      "size": 61460,
+      "hash": "d172e35b6b677504ba6434a94b9fbc032fa1fb4c07202796c60275be32bd2cb4"
+    },
+    {
+      "name": "ReplicaEightHertzAntenna.mp3",
+      "size": 50516,
+      "hash": "50ee5f0a0a69daff7090009680b1e439df0ad6073f64b9f5f4be452906486ac7"
+    },
+    {
+      "name": "ReplicaEightHertzCircumference.mp3",
+      "size": 54932,
+      "hash": "9a8984f782009262a506c5374ec8b251650fc3fe0cc94855e5554a28fd11ca18"
+    },
+    {
+      "name": "ReplicaElfLetters.mp3",
+      "size": 34772,
+      "hash": "58f6f573f12d82f25d568d8d4eb1dfaf7b3d92cbdb6c3ed66642957bbb0769bb"
+    },
+    {
+      "name": "ReplicaElfWaveLength.mp3",
+      "size": 45524,
+      "hash": "aa751ed72482d8041fb9b47d4bf8e017e93306efa4360c5a6965f0d9c2d3ad7f"
+    },
+    {
+      "name": "ReplicaEnergyGathered.mp3",
+      "size": 79316,
+      "hash": "56436e474f58c40b20dbb8a520148a440dddda95c66d3b47e6a243e2e1812bbf"
+    },
+    {
+      "name": "ReplicaEnergyMoves.mp3",
+      "size": 50900,
+      "hash": "a2a0ee001357675aa7971ec8ccc800357372b26e253d8ab7ff4b573aefefa323"
+    },
+    {
+      "name": "ReplicaEtherBadlySearched.mp3",
+      "size": 48404,
+      "hash": "e3caf3e8ebe3f32ded4477f485a8d5b3c85836281c2a4d1532a7800e90c6c19c"
+    },
+    {
+      "name": "ReplicaEtherNotFound.mp3",
+      "size": 77780,
+      "hash": "e6a584538b57859075d5e7944e27961419275c879079d42fbd83e6d323355034"
+    },
+    {
+      "name": "ReplicaEtherStillAdds.mp3",
+      "size": 51092,
+      "hash": "bfa862435cd558bd05b4657b731d1a6d1c03bd130fe4540419706d3b9b729004"
+    },
+    {
+      "name": "ReplicaEveryoneRings.mp3",
+      "size": 55316,
+      "hash": "179ea4184374276f64d8e9fda568b2ed8467ba23131b2a63187953e2b7578ac3"
+    },
+    {
+      "name": "ReplicaExactCopyAntiphase.mp3",
+      "size": 61460,
+      "hash": "ffbaf72ea85d9033daa56ab40202cc8532ff20d36d696e737a50c87df998a8e1"
+    },
+    {
+      "name": "ReplicaEyeAntenna.mp3",
+      "size": 43412,
+      "hash": "fffff311100ba6b6d9243d8c0b422db40de658b3b2633743f2635fb0ae419787"
+    },
+    {
+      "name": "ReplicaEyePeak.mp3",
+      "size": 54932,
+      "hash": "404298715a824ab2d01805b415390559f3518fd94b4cb127c4e3a4ef48d2015c"
+    },
+    {
+      "name": "ReplicaFaradayTax.mp3",
+      "size": 49748,
+      "hash": "3383293de5a34f64c8f08da36a3f96ea5211be440b77b122b90e3ecf06c647ad"
+    },
+    {
+      "name": "ReplicaFaradayWonderful.mp3",
+      "size": 58964,
+      "hash": "0a65a73e8b0daff487a03c3c58183bf60f0a21645a346066da2460d7f5fbdee4"
+    },
+    {
+      "name": "ReplicaFessendenChristmas.mp3",
+      "size": 88724,
+      "hash": "f507fd2feed96f4bb2207efa12261f966941ff5bfdb9a3722990b739809fd041"
+    },
+    {
+      "name": "ReplicaFeynmanMaxwell.mp3",
+      "size": 95252,
+      "hash": "7d50b59f55d1085c02cc4cf49f995eb3782a07009a4b89888ab0213749f92eb0"
+    },
+    {
+      "name": "ReplicaFibreSlower.mp3",
+      "size": 48596,
+      "hash": "32ad046548d96cd98dd01da4422a07424211dc6f53989b5004ae0ae5207d3a52"
+    },
+    {
+      "name": "ReplicaFirstBroadcastFlies.mp3",
+      "size": 96212,
+      "hash": "4f120041e89251e50a368ef8b254f52021052ecf624676516c2c7424b825994e"
+    },
+    {
+      "name": "ReplicaFitQuarterWave.mp3",
+      "size": 22100,
+      "hash": "75ebef138aaa235a25e4da2e1f4346f1d44392a876084818d05b148f1f82c480"
+    },
+    {
+      "name": "ReplicaFlareLowerLayer.mp3",
+      "size": 65492,
+      "hash": "bec353b58ed2b97c07e2c973411e5a8c4f79e945224fc988d65aeac31063c712"
+    },
+    {
+      "name": "ReplicaFmAntennaLength.mp3",
+      "size": 38996,
+      "hash": "06852098a732ce87d0b81fd4a6eccece23563122a63fb10a6cc5f4701b1e18cd"
+    },
+    {
+      "name": "ReplicaFmWave.mp3",
+      "size": 45332,
+      "hash": "2a299be5a5adff6dba97b620eaf1d8d2656c17048afb67ccbfd137e306819b64"
+    },
+    {
+      "name": "ReplicaFortyOctaves.mp3",
+      "size": 47252,
+      "hash": "1176aa2d5b1a79fba8f59bbe3de31959eba33af359be98f10bce66f7b6f6ce7e"
+    },
+    {
+      "name": "ReplicaFourierHeat.mp3",
+      "size": 50708,
+      "hash": "ac78848148e2f3bf43780fcfabf14b55411504bc2a3026bb2ae79ad2727ed3b6"
+    },
+    {
+      "name": "ReplicaFourierMusic.mp3",
+      "size": 91412,
+      "hash": "0b4c9cef95e5f1aecd2548706ebc113bb53577b63d1173dc6af30d21a06e8e8b"
+    },
+    {
+      "name": "ReplicaGalaxyWave.mp3",
+      "size": 66068,
+      "hash": "ccdc9b76f9aa485f970b0c6bebae25f1261c6d3fd5c5e20a4b68846870d950b9"
+    },
+    {
+      "name": "ReplicaGammaKnife.mp3",
+      "size": 71444,
+      "hash": "c97f01e7a32b9d09be181a1924f79a052b3feb750fda5eb1c5ef80b49ab647eb"
+    },
+    {
+      "name": "ReplicaGeoHalfSecond.mp3",
+      "size": 44756,
+      "hash": "e24118a30c0818fd0a73bf42f33cd2bb0012c0a56e85e131df1c9def3491b0cf"
+    },
+    {
+      "name": "ReplicaGeoQuarterSecond.mp3",
+      "size": 74516,
+      "hash": "c56cd01adc4eb5a81823f618a96ab09fbbc2c4e6cd03e3d35f6889f52c6a8ffb"
+    },
+    {
+      "name": "ReplicaGibbsOvershoot.mp3",
+      "size": 76244,
+      "hash": "ce4e63a7a2b0c8f1ebc4586ff7bda8e3f806c3c729ae76c777e179c278007096"
+    },
+    {
+      "name": "ReplicaGlassVoice.mp3",
+      "size": 29780,
+      "hash": "b487f7e8a45ef23afd178006c663730363f4bfed4fa4a4ead70b42b7bf13acac"
+    },
+    {
+      "name": "ReplicaGpsBelowNoise.mp3",
+      "size": 48980,
+      "hash": "adaa8b4d750b4d17a5c264a681afd0524f55bd69c8715c4a6066e3b322f1b3dc"
+    },
+    {
+      "name": "ReplicaGreenWave.mp3",
+      "size": 71252,
+      "hash": "f9e9c98a9c760497900013ca395894e423e773459fd0e09aa8801671d47555f6"
+    },
+    {
+      "name": "ReplicaGroundImage.mp3",
+      "size": 74900,
+      "hash": "704a032b054f69b80c90cee6eb25c7ea10f19a9faf3ad7a724c205651d53e205"
+    },
+    {
+      "name": "ReplicaHarmonicFilter.mp3",
+      "size": 47252,
+      "hash": "331648bdbb615cfb3139962ea7aa39acb8d9e1c9319141be28c7286ce343362e"
+    },
+    {
+      "name": "ReplicaHarmonicIntervals.mp3",
+      "size": 80276,
+      "hash": "9ba74c9e16f6547a43ed003a7e5e260df70ed116b0310c3f8b7f4d36f74d3a30"
+    },
+    {
+      "name": "ReplicaHarmonicTail.mp3",
+      "size": 61268,
+      "hash": "1f40a66e99d75b916e318432b46d782799dfc5a44522c78792ba5a16a49e83e5"
+    },
+    {
+      "name": "ReplicaHearingRange.mp3",
+      "size": 58772,
+      "hash": "c2877494cf5b9cb3683c50084db741d34ba9606afb11208949d0682ee2f079e3"
+    },
+    {
+      "name": "ReplicaHearingThreshold.mp3",
+      "size": 43796,
+      "hash": "c931cd925fe0cd3204fd095d203f14a7b146c36011e79d47289739b711aba6e7"
+    },
+    {
+      "name": "ReplicaHeavisideDinner.mp3",
+      "size": 45716,
+      "hash": "2af9371005c08077bf70870b3f74733b1d4dea308937f1a72b3e1f53882e6f7a"
+    },
+    {
+      "name": "ReplicaHeavisideDropout.mp3",
+      "size": 57812,
+      "hash": "e0dc77577693a0e4d44c7aee856019abf73989bb08b3004c964195e1ca2a6b3d"
+    },
+    {
+      "name": "ReplicaHeavisideQuarrels.mp3",
+      "size": 62612,
+      "hash": "376e9ebd1fd8f0bea6ab58332e81f42a81f10542175094b342a68c09ea5b5ad5"
+    },
+    {
+      "name": "ReplicaHeavisideWords.mp3",
+      "size": 35348,
+      "hash": "3658b189ba14b28bec857466fb392883a02d0bb7977da0de02ab2f4e7bfe2169"
+    },
+    {
+      "name": "ReplicaHertzNoUse.mp3",
+      "size": 61076,
+      "hash": "d6e0ef1b3801186e8783e28d78943e935c37f56933a70a9f4aebb7829692f9c2"
+    },
+    {
+      "name": "ReplicaHertzProved.mp3",
+      "size": 25940,
+      "hash": "580d698ae01a0be0fce0a85021b7a88b6282b17cf79698708a8bc17b76966e3b"
+    },
+    {
+      "name": "ReplicaHertzUnit.mp3",
+      "size": 32084,
+      "hash": "6b1e4d164f0a5fb15f83597e3436e4a990f962512656ab30c240f621a6a6b82d"
+    },
+    {
+      "name": "ReplicaHollowCore.mp3",
+      "size": 63956,
+      "hash": "9cbd70c2d80ff2c4ecacec3c173bc9a106e9815b37d19da26b10caedddd2c1b1"
+    },
+    {
+      "name": "ReplicaHundredBeams.mp3",
+      "size": 45908,
+      "hash": "fabd4607d2342a4aac9b3ce985e5c0d4b59649cafbe7a451e144d29bf5ad6ad7"
+    },
+    {
+      "name": "ReplicaHundredViolins.mp3",
+      "size": 28052,
+      "hash": "f5db762c0b347f86667577d8cad762833eb52e3bb4082744935f286dc3155d8c"
+    },
+    {
+      "name": "ReplicaHydrogenLine.mp3",
+      "size": 63572,
+      "hash": "4f7963c9159c086dd5b8a10980f9f7abbecda0b8a1d295531ae48f3cf422f1a0"
+    },
+    {
+      "name": "ReplicaHydrogenSky.mp3",
+      "size": 48020,
+      "hash": "fbb900f5fd96fe9001e7d7ac9e3877d48a614c2fc83f3eb1a321274508dc8515"
+    },
+    {
+      "name": "ReplicaInsideWireQuiet.mp3",
+      "size": 47060,
+      "hash": "6038702d7b2ce61917e7df49c4dc6d98eba7495faa1a4b9fa9dac9e1443743be"
+    },
+    {
+      "name": "ReplicaInstrumentsGoBlind.mp3",
+      "size": 85076,
+      "hash": "4a5bf6a47cc31392a92c321bcab6dd89749f9cc1c4409d5a4d19e51a85f52ec5"
+    },
+    {
+      "name": "ReplicaInverseSquare.mp3",
+      "size": 74132,
+      "hash": "75cae81bc3ceed6ac377092910bac61421440f6b4847032c1bd453c835398f8a"
+    },
+    {
+      "name": "ReplicaIonosphereHeight.mp3",
+      "size": 34388,
+      "hash": "722ca8a36a23de27a9d2a00a10b63220b7c4937af6c4b2c1070aa12aa60a7c5a"
+    },
+    {
+      "name": "ReplicaJanskyGalaxy.mp3",
+      "size": 48788,
+      "hash": "97a516586d0f07efda24103220626a95dfab827f88ac1dcb5d68ba61b82e4102"
+    },
+    {
+      "name": "ReplicaJohnsonNyquist.mp3",
+      "size": 50708,
+      "hash": "d565560ff623e4f0beaa9e744f44e020e4213c4c1b00607992ab987b5c969ca5"
+    },
+    {
+      "name": "ReplicaJupiter1955.mp3",
+      "size": 50132,
+      "hash": "2a9bbb3987c9c0cf6fefaf692216e4f6a494adcc6dbcc2f28e29b374064dc887"
+    },
+    {
+      "name": "ReplicaKdkaElection.mp3",
+      "size": 40724,
+      "hash": "d0436fa22492f413c609d7c354ffc831f1fa19c01f558f62e41c9c23a780d617"
+    },
+    {
+      "name": "ReplicaKnowsMyFrequency.mp3",
+      "size": 19028,
+      "hash": "6a9b7e4aef7e991db0599a01195039d699f342c1a095984860069ed7ba98b8a3"
+    },
+    {
+      "name": "ReplicaKnowsYourCode.mp3",
+      "size": 53972,
+      "hash": "c6dd3a5880a214eb7ec3411b905c0a32a878f7513da8e4eec2881248ec4feb07"
+    },
+    {
+      "name": "ReplicaKotelnikovFirst.mp3",
+      "size": 94676,
+      "hash": "a672b2e6303a87459729609e70a33cada9dd41a340f91ed08ca6b79e6c258fd6"
+    },
+    {
+      "name": "ReplicaLagrangeRejected.mp3",
+      "size": 56468,
+      "hash": "d432c6431afc3c4aba32b0990f432ef3dcdcfe0ad1f7620bd9b09a7b64cc1db7"
+    },
+    {
+      "name": "ReplicaLamarrAntheil.mp3",
+      "size": 103124,
+      "hash": "6cfd7bcb78683ec8bad9df8555a7330b7fab960e6386aca8b5c7829fc001f8c8"
+    },
+    {
+      "name": "ReplicaLawCancellation.mp3",
+      "size": 41108,
+      "hash": "2ed6cbd219e5ce72920c874de9584800541a8a34a16e7fee58ab93c2162da123"
+    },
+    {
+      "name": "ReplicaLawDecibelRatio.mp3",
+      "size": 40532,
+      "hash": "3870e9ee5662be08fb72770eb84bfff89cb45e18b1a77c2748d62b0044698a6e"
+    },
+    {
+      "name": "ReplicaLawDoppler.mp3",
+      "size": 39380,
+      "hash": "38b9c20b722dde98043f784d70bce13265aaf5d14d7f6d1a2935f4b63bd1e262"
+    },
+    {
+      "name": "ReplicaLawFourier.mp3",
+      "size": 42452,
+      "hash": "f5f25e39c1fca8dd16ab2c873e3789556b38acf6a85846cf75c2f660853787e5"
+    },
+    {
+      "name": "ReplicaLawHarmonic.mp3",
+      "size": 40916,
+      "hash": "7434f5ab91a2c39007b6ca21201fb8de39243800cde5045f6ffdb0b1a8eec651"
+    },
+    {
+      "name": "ReplicaLawHigherShorter.mp3",
+      "size": 33044,
+      "hash": "589b7458d416b49467655ff0d38df98c0374ce204c8c5ed3513affa1ed38dbe2"
+    },
+    {
+      "name": "ReplicaLawInduction.mp3",
+      "size": 44180,
+      "hash": "01dafb1df863d909bd4428df5b3c8e0a1cecb10de2b01483423d3da889b8eccb"
+    },
+    {
+      "name": "ReplicaLawInverseSquare.mp3",
+      "size": 26324,
+      "hash": "a685d76ff984aa252704de1b702bde7d2091b0501cdfecb6537b3b7aea9f4f57"
+    },
+    {
+      "name": "ReplicaLawIonosphere.mp3",
+      "size": 63764,
+      "hash": "4865fdfab842082f78be9b2663dd533341735882ef3bb36673ca2aecd6eabedb"
+    },
+    {
+      "name": "ReplicaLawLightSpeed.mp3",
+      "size": 58964,
+      "hash": "192ae798cf946b5ecfcabdf549a04d405617c90a860090dd2efe932f3af0e038"
+    },
+    {
+      "name": "ReplicaLawLightWave.mp3",
+      "size": 34964,
+      "hash": "e5da5642385fec88f93309a9cf9daa0db747fbef9e2433f37c73af1851ebe84d"
+    },
+    {
+      "name": "ReplicaLawMaxwellFour.mp3",
+      "size": 45716,
+      "hash": "964ef0b7a21a5f352d206802a73f79fd4dff7e84dfba4a869dc47ed17fe6695b"
+    },
+    {
+      "name": "ReplicaLawMoonEcho.mp3",
+      "size": 46484,
+      "hash": "8e6b46c502e705f5b61e31731cdc7923596d14b5e4380bb2c815164bdc4001c8"
+    },
+    {
+      "name": "ReplicaLawOctave.mp3",
+      "size": 29396,
+      "hash": "a7335d402f7ca0367604132c37a86cbdc5600a5fb9ed3e83bb48480fbf6b0e9e"
+    },
+    {
+      "name": "ReplicaLawOersted.mp3",
+      "size": 32852,
+      "hash": "14521faa734eac5245c6d814fa18569616c2bb1dc833fe59ea595f8a39563569"
+    },
+    {
+      "name": "ReplicaLawQuarterWave.mp3",
+      "size": 31892,
+      "hash": "18b1de0e267999b92eb57a67b6831697d6b9997a5743a47ce05632a9bbdac9b4"
+    },
+    {
+      "name": "ReplicaLawResistorHiss.mp3",
+      "size": 30356,
+      "hash": "c9b69ad5c7f2f56bd7a772c9b676bad830d35327a79965d8b2c4d72a817d19e7"
+    },
+    {
+      "name": "ReplicaLawResonance.mp3",
+      "size": 41876,
+      "hash": "66bb259df8665da5301180d4619669e98f017e725cb10eb533d081121f3f93f3"
+    },
+    {
+      "name": "ReplicaLawSampling.mp3",
+      "size": 71444,
+      "hash": "a4c51e6ca079accf19b553eaa8acfba9417bb0f780ed06300b4b4be25930477f"
+    },
+    {
+      "name": "ReplicaLawSchumann.mp3",
+      "size": 44948,
+      "hash": "8f1171d250d235a74d17d5192e90ee8f5a733f1e5aaa555e752edd48341c06f1"
+    },
+    {
+      "name": "ReplicaLawShannonCapacity.mp3",
+      "size": 54932,
+      "hash": "987d80ad5d84ff2819cd1aa1ec9b0b26a806e452bd5c1096d742f2f9f099fcfa"
+    },
+    {
+      "name": "ReplicaLawSkinEffect.mp3",
+      "size": 40532,
+      "hash": "4c4990e19245b916e14ab47e185f70689867b37e4eee39895736fd1bdd0fd979"
+    },
+    {
+      "name": "ReplicaLawSuperposition.mp3",
+      "size": 43028,
+      "hash": "2fea551356791f81347d584cf4c5f3b4a3890e37b180f888ab34aa926f2d2429"
+    },
+    {
+      "name": "ReplicaLawThreeDb.mp3",
+      "size": 30548,
+      "hash": "cf9f3c75d746e2815e40ed3dd18bdd9af880114c4a53e19ac6f30c75145f1855"
+    },
+    {
+      "name": "ReplicaLawWavelength.mp3",
+      "size": 46100,
+      "hash": "079a08c00a48efb3a27d813494f857c49e7cb06e349576beeb83361aaba7916f"
+    },
+    {
+      "name": "ReplicaLeavingLower.mp3",
+      "size": 60500,
+      "hash": "c99a471cf25362ff3316f573ca006e63d2d61d8d362933d1b02cd784b73263b4"
+    },
+    {
+      "name": "ReplicaLightDefinesMetre.mp3",
+      "size": 66836,
+      "hash": "2f9c5e474ef9f5597e73da88e27626b586c3489e62addc970f5b4ddbf59cc2d9"
+    },
+    {
+      "name": "ReplicaLightInFourLines.mp3",
+      "size": 56468,
+      "hash": "e095fb944628311bff0c92c2b358072e21f3040840f1ed7086ebccd2ff2a0db8"
+    },
+    {
+      "name": "ReplicaLightLaps.mp3",
+      "size": 36116,
+      "hash": "8d5b9a7315b6e35c568129ee9d6e0e6398907eccddf979684999f881f92ce170"
+    },
+    {
+      "name": "ReplicaLightOneOctave.mp3",
+      "size": 33236,
+      "hash": "c872ebc7339ffc7d4f9f6260187977171004e5a4ca51dd7d721b49d10de911d8"
+    },
+    {
+      "name": "ReplicaLightSpeed.mp3",
+      "size": 40340,
+      "hash": "1198ec7a208cfd75c70feff8fdc5438c36f43d2caf60c131e48605855c5f5755"
+    },
+    {
+      "name": "ReplicaLightSpeedExact.mp3",
+      "size": 115796,
+      "hash": "731d4a6dc49848b51941163b745694d9357841747006b51bf3c64cb5e171939e"
+    },
+    {
+      "name": "ReplicaLightningBell.mp3",
+      "size": 51668,
+      "hash": "6f3643a1cda45c98c12a79c09dabdf8445604ae3eb423f9eb8007799f9fad1b0"
+    },
+    {
+      "name": "ReplicaLitzWire.mp3",
+      "size": 37460,
+      "hash": "f10aa08dd117fbf10a9d116a5be6e4ddf3ec91f40a3a964e11b22a54d2d0552c"
+    },
+    {
+      "name": "ReplicaLoadingCoil.mp3",
+      "size": 45524,
+      "hash": "be203b8d4bbb1abc38ba77a5509bf08f7dd77c6faf41b503bc8cf7ef569f7fe8"
+    },
+    {
+      "name": "ReplicaLodgeOxford.mp3",
+      "size": 77588,
+      "hash": "03bcaade9c3f5356bf5bee642f6ad669575cf2d3b2ad55d1c363837bf7e7f48c"
+    },
+    {
+      "name": "ReplicaLogarithms.mp3",
+      "size": 62228,
+      "hash": "cb361ddee95b3f0053d2cf2ad7268dad4e8ca93d861b8811fbceeba25417f18f"
+    },
+    {
+      "name": "ReplicaLongCat.mp3",
+      "size": 71636,
+      "hash": "c87b97c68e4729960e7b437de8c3c65ad6327d0b569106ff92a836af4786bee2"
+    },
+    {
+      "name": "ReplicaLongDelayedEcho.mp3",
+      "size": 60500,
+      "hash": "787ebfaa4da5f66c9aa81bb985c0ce79739d43310525dbe401955f7ab6c1522f"
+    },
+    {
+      "name": "ReplicaMagicSmoke.mp3",
+      "size": 31316,
+      "hash": "9daae692bdef252946d05a5db4876d9ecd6f5001d9ed974c592686334a884680"
+    },
+    {
+      "name": "ReplicaMagnetCoil.mp3",
+      "size": 27092,
+      "hash": "bd1125aa930cbf17b3995233193ddca543554dc49adf076a5277716542d7c995"
+    },
+    {
+      "name": "ReplicaMarconiAtlantic.mp3",
+      "size": 55508,
+      "hash": "fa3eaf279c333a96befeb67ad1622c5d0ae584661ccce5abbb996e28c4ea24f4"
+    },
+    {
+      "name": "ReplicaMarconiPatentVoid.mp3",
+      "size": 70868,
+      "hash": "6ff55dbbddeee1c702cd809113cfdd0c1b000874608b2164e9a0ebd80a788e6b"
+    },
+    {
+      "name": "ReplicaMars1924.mp3",
+      "size": 62228,
+      "hash": "945413dd249c909538af5089327446726b46319f28e1858cfe7275f3c8dc6674"
+    },
+    {
+      "name": "ReplicaMarsMinutes.mp3",
+      "size": 59540,
+      "hash": "c203d0dea9f300e178e4e241c0645fddcb08e3fd42315a0701841c820bff074e"
+    },
+    {
+      "name": "ReplicaMaxwellAddition.mp3",
+      "size": 76052,
+      "hash": "53f5ee302aa03b164d276ff27b3e347031affdd505cf2a37652a919572ed8b18"
+    },
+    {
+      "name": "ReplicaMaxwellInference.mp3",
+      "size": 118868,
+      "hash": "6103056ec63ab4cf6116685d6c4aa907c4cd8c6f370dcd3d2d3b4ad31b5de352"
+    },
+    {
+      "name": "ReplicaMaxwellLightSpeed.mp3",
+      "size": 96212,
+      "hash": "8c67a5de4959fe6a6293f15a1897ac9ee74c1845f90d1514d3329f540f10e1c0"
+    },
+    {
+      "name": "ReplicaMaxwellTwenty.mp3",
+      "size": 35732,
+      "hash": "58bb7cbaaed4947f338c947d73c7555505cd8a4df90e9e587f6a035cc54d8e68"
+    },
+    {
+      "name": "ReplicaMayday.mp3",
+      "size": 33620,
+      "hash": "b0250e15a35e04ae98d7a568c43859aeabeb08d800c69208151c4c36e5a37e79"
+    },
+    {
+      "name": "ReplicaMediumWave.mp3",
+      "size": 46292,
+      "hash": "feeb3b036c565c6b257a93f0920353c6d1fab7ebe88c3b7766f0d35464e91627"
+    },
+    {
+      "name": "ReplicaMicrowaveChocolate.mp3",
+      "size": 58772,
+      "hash": "6685e805e9006fc5e9f0740cab7065faaed2f2cfe648c3d44ab7a0b1274409e4"
+    },
+    {
+      "name": "ReplicaMicrowaveSpots.mp3",
+      "size": 49172,
+      "hash": "a54c6ae74ef90da9dc0f87bc35353c1ff14a78835dfca9251babcdb54c47eedc"
+    },
+    {
+      "name": "ReplicaMinusThreeDb.mp3",
+      "size": 22292,
+      "hash": "27fe3b6ccd662293c0a110b92dd2e779d2af99a860fc972187904df61b26e7fc"
+    },
+    {
+      "name": "ReplicaMinusTwenty.mp3",
+      "size": 41300,
+      "hash": "167e0f4703e16887933b53d6d76c717b90af4a5b19e6d2d96a895898af97d41e"
+    },
+    {
+      "name": "ReplicaMissingFundamental.mp3",
+      "size": 65492,
+      "hash": "81b705cc603a9681073f34bfa909b1a170baf0d9eaac02615ed390a05310718a"
+    },
+    {
+      "name": "ReplicaModemHiss.mp3",
+      "size": 34580,
+      "hash": "236441d2758bea84c9519f931b82f508bcf6d3d457f79a5be88fced8137008a7"
+    },
+    {
+      "name": "ReplicaMoonDrifting.mp3",
+      "size": 58964,
+      "hash": "78f5912437d34607272a135754c9807ef356957075eda982ba67c1404139c018"
+    },
+    {
+      "name": "ReplicaMoonLight.mp3",
+      "size": 42068,
+      "hash": "8b2f264712663608140803c86d19b1083b4eaf09a7db511ab33024f2074ea16f"
+    },
+    {
+      "name": "ReplicaMoonRadar1946.mp3",
+      "size": 58196,
+      "hash": "8f1986bd0343a1806370d65aa27080d16bcdb059321456fe05a97f2362cbe726"
+    },
+    {
+      "name": "ReplicaMoonRecedes.mp3",
+      "size": 42068,
+      "hash": "7692362f73201e6d194ee56c1903ad3dfebb9526614f5dcb622308f173a15814"
+    },
+    {
+      "name": "ReplicaMoonReflectors.mp3",
+      "size": 67988,
+      "hash": "ab99ceed19af082cb1d527608bb1846d242f759af2157879dd09a0cf0f2e57da"
+    },
+    {
+      "name": "ReplicaMoonbounce.mp3",
+      "size": 33812,
+      "hash": "5a5c36af8acc0aba73445e2a325459bf904c683bcbba4bca78b6b894f2e2f356"
+    },
+    {
+      "name": "ReplicaMorseWrought.mp3",
+      "size": 73364,
+      "hash": "d3ac8bbf7e1ddf2b37aafde866489e665177be1f13a90b64852485dfcf1f6b89"
+    },
+    {
+      "name": "ReplicaMoveMeInField.mp3",
+      "size": 62036,
+      "hash": "0e28911524e2579be83b94c251b79872824965cc58f06bd84533dd6fd2eb177e"
+    },
+    {
+      "name": "ReplicaMriHydrogen.mp3",
+      "size": 34004,
+      "hash": "af0507bfbf5c2e5ef78ea97f9a8fa7cd298bb1833cd29bb05e5f6da58f5849b4"
+    },
+    {
+      "name": "ReplicaMyRedYourRed.mp3",
+      "size": 65492,
+      "hash": "cfbd49584c73ee21cc9a461a14fc7b8485ef9e95b1a2f6e6af3cce83ee62213b"
+    },
+    {
+      "name": "ReplicaNarrowBeam.mp3",
+      "size": 45140,
+      "hash": "268945df1c0007fefe9aa7619c822df0f48666c4982e26c6cf0af69fde07e277"
+    },
+    {
+      "name": "ReplicaNeverZero.mp3",
+      "size": 51668,
+      "hash": "a0efcefea5f49c04a5df5a1efa91a8f6e60322912caf5a8efd35a484a887ac3e"
+    },
+    {
+      "name": "ReplicaNightLayerGone.mp3",
+      "size": 60308,
+      "hash": "cf0a5f1a61ff52c73a5e0b2b06baef40d21116496e6b1f0fcb0c4a130e7cf4a1"
+    },
+    {
+      "name": "ReplicaNightListens.mp3",
+      "size": 65876,
+      "hash": "7c69b5f823d8cfa4367c2220c34305c9a5644b831e2bbaedf2b2c9475574b2b4"
+    },
+    {
+      "name": "ReplicaNoMedium.mp3",
+      "size": 33812,
+      "hash": "47d0404750442bcb456901fe1f931280485a86c54e453bc23e92eb4fd79527ee"
+    },
+    {
+      "name": "ReplicaNobel1909.mp3",
+      "size": 58196,
+      "hash": "e4b8e81d7e632cd8497f662bc555ca1d10c9f3e1f0ae95461666ca6c23bd4c25"
+    },
+    {
+      "name": "ReplicaNoiseAlwaysNear.mp3",
+      "size": 68564,
+      "hash": "85b2f14bcc47c78fdea59b1664e0658528d273e6fbf693aa407c738e4d500270"
+    },
+    {
+      "name": "ReplicaNoiseMeansWarm.mp3",
+      "size": 52052,
+      "hash": "b0e7d9c1326b08b99f1f90729c7cff56c8599a6956938929710f1889d9d3efeb"
+    },
+    {
+      "name": "ReplicaNoiseRemained.mp3",
+      "size": 67028,
+      "hash": "af0eaa22bbf1715a56e08466a3047c7d7a7e9b57245c6610721bbd40f429792c"
+    },
+    {
+      "name": "ReplicaNoiseUnwanted.mp3",
+      "size": 23444,
+      "hash": "643618392f2936b40e6406424d2bc7bceda532c9e0624a2c72ff580b9a2fc491"
+    },
+    {
+      "name": "ReplicaNotOurSize.mp3",
+      "size": 60692,
+      "hash": "8fbbe806464b62dfb13182f71d23c770b84d2c82efc3330e385cf8a589ec5377"
+    },
+    {
+      "name": "ReplicaNowThen.mp3",
+      "size": 41108,
+      "hash": "6c85ecf208a46e6cc150fc3059cd380cc9d2b7f72a34a19f5406e1d83b53f30c"
+    },
+    {
+      "name": "ReplicaOctaveCircle.mp3",
+      "size": 74708,
+      "hash": "2ffb5873400cf6e8cbfe885b3acf061623e36e0811a200d636f5a608e0d6ddd0"
+    },
+    {
+      "name": "ReplicaOctaveMerge.mp3",
+      "size": 68948,
+      "hash": "05dc209d2b028772bf5606a7b51a9c8234a534c32883693609d3131418bbc09b"
+    },
+    {
+      "name": "ReplicaOerstedLecture.mp3",
+      "size": 72020,
+      "hash": "94de452c80a76260c865b75457ca6354d8d5b86bd1549a8cf099ff47c41f5f69"
+    },
+    {
+      "name": "ReplicaOneLine.mp3",
+      "size": 74900,
+      "hash": "ac1e98476eb61673fa554e26c768164464ae12d09ca8276d9890f79e86a16f3c"
+    },
+    {
+      "name": "ReplicaOneMoreBit.mp3",
+      "size": 40340,
+      "hash": "6837eb2ed0cbf2d332e02bcf20f4ebc91d493cb84ca1cd5ac5fe9b44e09f2747"
+    },
+    {
+      "name": "ReplicaOnePhenomenon.mp3",
+      "size": 72020,
+      "hash": "67f2bde095478996a1c07dbc88cc6c4e73f9ab643073077d1ad2bace1fcb12c0"
+    },
+    {
+      "name": "ReplicaOneWord.mp3",
+      "size": 80276,
+      "hash": "9bf3ed528361e8beec7ab802adb5d5d20e72ea90a2343992f4bf18b66eb16d86"
+    },
+    {
+      "name": "ReplicaOrangeWave.mp3",
+      "size": 27476,
+      "hash": "24ba328f8437a350f1ea3f54fa3e6a0fceb38a73608b420b95df03dbed454691"
+    },
+    {
+      "name": "ReplicaOurScale.mp3",
+      "size": 87188,
+      "hash": "e7b17a874348d9462232258c6ed604318ca0ee0a1b3fb83cca4f45f6d94e7e13"
+    },
+    {
+      "name": "ReplicaOverAndOut.mp3",
+      "size": 32660,
+      "hash": "e6586a7184ce6b4fa0a74e4e8266f450884069aa3eff19b335dd6bc355c2a417"
+    },
+    {
+      "name": "ReplicaOwnNow.mp3",
+      "size": 61652,
+      "hash": "445eea8316abb7ec979d5e2b0201c5902f24521a7bf0c9cef605e3e2f7026cf9"
+    },
+    {
+      "name": "ReplicaParkesMicrowave.mp3",
+      "size": 57620,
+      "hash": "bd9ad980f466068fc92291571c603cd658b1517edea7dcf7b07bed0414a83908"
+    },
+    {
+      "name": "ReplicaPassThrough.mp3",
+      "size": 40532,
+      "hash": "cf6e264cac7a84d84028bec6ace178767408e70546b21932e41fc98e63d4c7b6"
+    },
+    {
+      "name": "ReplicaPearlHarborRadar.mp3",
+      "size": 88916,
+      "hash": "ada2a7b643df457d376a43ed904d5ddf64c909a6d052e485bade388379bd9e7c"
+    },
+    {
+      "name": "ReplicaPhaseDecidesHeat.mp3",
+      "size": 35540,
+      "hash": "b81b4ddbd11f51ed6011c6b5635de2b6f14c2da28b72f059228222fc3a87147d"
+    },
+    {
+      "name": "ReplicaPhaseOnWhom.mp3",
+      "size": 54356,
+      "hash": "f5e29d435e7e0c33f1ce4c3ab53de86c7eb27123206a8bf5a9f51e113c717ecc"
+    },
+    {
+      "name": "ReplicaPhasedArray.mp3",
+      "size": 45524,
+      "hash": "09c9220964f1267a196c78126322cba60b9eb967d82246dea3c26e3dd8836370"
+    },
+    {
+      "name": "ReplicaPhoneAntenna.mp3",
+      "size": 54932,
+      "hash": "030d792a18fdc9e48f5e4663ead01ba7d4389e27f5db98cf66dbada38e40761d"
+    },
+    {
+      "name": "ReplicaPhoneVoiceSamples.mp3",
+      "size": 27860,
+      "hash": "e2693887abbfefd7cb5c845b1afbfee7da208b3667451ff1716cb52f8a131e1d"
+    },
+    {
+      "name": "ReplicaPianoOctaves.mp3",
+      "size": 19412,
+      "hash": "4aabea9e848c1dc605503182ac3a5fb47024343bc0e35ba2b732d75a0b1aa996"
+    },
+    {
+      "name": "ReplicaPigeonDroppings.mp3",
+      "size": 55700,
+      "hash": "de422f9561a1f65b891c3913ed58c77f7f8568dfe0963855251fbafb047544e8"
+    },
+    {
+      "name": "ReplicaPigeonsReturned.mp3",
+      "size": 68372,
+      "hash": "499dc0acd90f5c71d7f9808322fb2e4aa67da30df99eab27dfc115bbf695a1e2"
+    },
+    {
+      "name": "ReplicaPlanetHums.mp3",
+      "size": 47060,
+      "hash": "6d7010ed0862d9f32f6746cf1a31622c708705f094302623308da5a7b333fcd0"
+    },
+    {
+      "name": "ReplicaPopovHertzWords.mp3",
+      "size": 63572,
+      "hash": "a3d8c89faebd4b9dfe3f57209b059bb5a076586a17ba72bbe59ba973b9e60b61"
+    },
+    {
+      "name": "ReplicaPopovNoPatent.mp3",
+      "size": 19220,
+      "hash": "239840d841c87a1ce2a73abe3fc221c645fdcfb16b5bf952f123440cc3f79af5"
+    },
+    {
+      "name": "ReplicaPopovStormReceiver.mp3",
+      "size": 46292,
+      "hash": "d2d58e37008d3fc1cbbd38b3383a229723d999bc3576c9f07211b5a024f8016d"
+    },
+    {
+      "name": "ReplicaPulsarAntenna.mp3",
+      "size": 90836,
+      "hash": "f97680638ceb9b7710a6c60cefdd5f2d9566a4abccc3faadcfe9e7b9625a55c8"
+    },
+    {
+      "name": "ReplicaPureTone.mp3",
+      "size": 46292,
+      "hash": "8afeedfe6bb0ddf83061c1b68a05b5a47f02d29af0a6424f30ed2bff3d9b864c"
+    },
+    {
+      "name": "ReplicaPushedInRhythm.mp3",
+      "size": 65684,
+      "hash": "ab06c2e449181a379c8f2cb70bffa8ef45ab5a8c5070c43ec59076c43028566f"
+    },
+    {
+      "name": "ReplicaQrmQrn.mp3",
+      "size": 34772,
+      "hash": "c1dab65b638510458e082db89264e5b486d95bf016ca77d87d4bd6ea6011b04c"
+    },
+    {
+      "name": "ReplicaQsl.mp3",
+      "size": 18836,
+      "hash": "1ab720370973b9e52f1fee6b3eb47ed095e259a42757e65e2483e1a64ea66e6f"
+    },
+    {
+      "name": "ReplicaQualityFactor.mp3",
+      "size": 69332,
+      "hash": "f3d36bbf2e623d5659f7af8fc409f4b5dd38bf31182a0bd58253223bcc5de385"
+    },
+    {
+      "name": "ReplicaQuartzWatch.mp3",
+      "size": 34196,
+      "hash": "81a3ad3dbe9be7e846a4498244fa5a82df48fc0ec87e475f3c9c1a21f4e90761"
+    },
+    {
+      "name": "ReplicaQuietestRoom.mp3",
+      "size": 87956,
+      "hash": "bb5f4afc1422e4b9d357b1f9eb4cab4a79187c3c93ac93b779e59ccc0360802c"
+    },
+    {
+      "name": "ReplicaRadar1935.mp3",
+      "size": 68756,
+      "hash": "a0001036d54d908d102ae67655aac3f1b75b6e6cc41605ebe0394757703eef81"
+    },
+    {
+      "name": "ReplicaRadarSpeed.mp3",
+      "size": 36692,
+      "hash": "7abe76807e39ca4a229336229f222fabaa4727a441849a80fee60272f8f7ea45"
+    },
+    {
+      "name": "ReplicaRadioIsLight.mp3",
+      "size": 54740,
+      "hash": "a2e6bce988c146ae9be062085b05ae98dbb22169be3b61f2596c8790a62cd622"
+    },
+    {
+      "name": "ReplicaRadioNoFuture.mp3",
+      "size": 16916,
+      "hash": "38b08fb9bb2bffd3894af6523192777d441f24e7f0b90d66b3bfedcf528b920d"
+    },
+    {
+      "name": "ReplicaRadioWatch.mp3",
+      "size": 54740,
+      "hash": "c82d087739fded3156ca09a84df216904ea7b5107c72badb39599f5dfee8de3c"
+    },
+    {
+      "name": "ReplicaReberBackyard.mp3",
+      "size": 39956,
+      "hash": "93238a1979f10993dc7504a92deca1fa0634eb94fc15dfc4ed8a17b5bd6236eb"
+    },
+    {
+      "name": "ReplicaReceiverCantSplit.mp3",
+      "size": 35924,
+      "hash": "8c58b65acfad6a4358ed4158d5b112ea136e6667260d80f374aae35642ce85a4"
+    },
+    {
+      "name": "ReplicaRedEnds.mp3",
+      "size": 84116,
+      "hash": "48c5c59bca0bb32140fbac2a4bc73a0736feda6901eec09828da5abb8b5ffd29"
+    },
+    {
+      "name": "ReplicaRedTwiceViolet.mp3",
+      "size": 40532,
+      "hash": "a3d4fa45298bbd8bd59b6b7614a177b54f366c8cbbda837474a4d8c8e65dfb3f"
+    },
+    {
+      "name": "ReplicaRedWave.mp3",
+      "size": 61652,
+      "hash": "eb3a0756bc99f548de6bdbc894c26c4e1f1a45ab543ce6ddcab3d1d8a6729306"
+    },
+    {
+      "name": "ReplicaRedshift.mp3",
+      "size": 67028,
+      "hash": "ae1132750d739e97a823c28da9ca167d7c1f5ca8f592f3983b3b8575d978faea"
+    },
+    {
+      "name": "ReplicaRestHisses.mp3",
+      "size": 51668,
+      "hash": "942554790a94d1943e2fb45e1d1b97918a6d2dd30dfb3d558c4ddc9e335d67ef"
+    },
+    {
+      "name": "ReplicaRisingPitch.mp3",
+      "size": 60116,
+      "hash": "1a897c52dacec54299bdd26bc3a0df682f34961b65990e0c542c5aa70a9b839b"
+    },
+    {
+      "name": "ReplicaRoemerJupiter.mp3",
+      "size": 67604,
+      "hash": "1cd8e92262237d43468c28b088edf6962fdfab1bb158847d92038c293b675bf5"
+    },
+    {
+      "name": "ReplicaRoger.mp3",
+      "size": 26900,
+      "hash": "9af779c992e77b1bb78af2058f779842ad71e6b2efbd949ad9a9df0b6a5f15d9"
+    },
+    {
+      "name": "ReplicaRoundWorldEcho.mp3",
+      "size": 55316,
+      "hash": "e6520209181a94d0a47d98d7e077908abbe5df05aae156b99e098467f0bb352a"
+    },
+    {
+      "name": "ReplicaSameWave.mp3",
+      "size": 49172,
+      "hash": "6248309296be4f9b9feba460be8164e1ca603305bb79c2be736eb237e15e1be4"
+    },
+    {
+      "name": "ReplicaSchumannOvertones.mp3",
+      "size": 60692,
+      "hash": "3fde46ad6b433bb41ff64cd3b62e06dfe3c1a758ce4dfede794c7be1dbc94594"
+    },
+    {
+      "name": "ReplicaSchumannPredicted.mp3",
+      "size": 54164,
+      "hash": "f6ca6e49139f8089acd08bb0ba1b55a46fe90b2a5a26648328a13f0e0eb7934a"
+    },
+    {
+      "name": "ReplicaSeawaterDeafens.mp3",
+      "size": 34772,
+      "hash": "00736fdd3a2f21a23d6df7b3ba824117fc26aa4999d76295a4eda041fad3e2f6"
+    },
+    {
+      "name": "ReplicaSeeingMusic.mp3",
+      "size": 54164,
+      "hash": "883913b3d01023eb9d96f475b08d05d6822f619b603fa6cc7387fd61ff031b04"
+    },
+    {
+      "name": "ReplicaSeventyMetreDish.mp3",
+      "size": 41492,
+      "hash": "8116ca691a60b101b7164dcfaa1eb1da3011251f9313db93f179a23155555b6a"
+    },
+    {
+      "name": "ReplicaSeventyThree.mp3",
+      "size": 33812,
+      "hash": "a25be2c2d408cbe6092a01f6f234c8f90745140d08498685d9fb3537c04c84e0"
+    },
+    {
+      "name": "ReplicaShannonNoRecipe.mp3",
+      "size": 96788,
+      "hash": "0ea7a3cae7a55b8fc1e20f99e0f42031b40080e4003b156136201a4cbc60425f"
+    },
+    {
+      "name": "ReplicaShannonOnePaper.mp3",
+      "size": 63764,
+      "hash": "8cf9b2636fa84545e79436a18354329339bdc0e83cd27cb2f3d75c84f37608c0"
+    },
+    {
+      "name": "ReplicaShannonProblem.mp3",
+      "size": 111572,
+      "hash": "0981230673d1c2907192e12d24b1823eb2a0b5230f2b74d547e5a618d71ba331"
+    },
+    {
+      "name": "ReplicaShannonUselessMachine.mp3",
+      "size": 38996,
+      "hash": "b5c79071446a3e22ab95fda735f219ea01050a9acf1c1e6b499631a80d2d2a0c"
+    },
+    {
+      "name": "ReplicaSharperMoreSines.mp3",
+      "size": 34580,
+      "hash": "43414c46228ab0b470b6bc72b01bb762d0397317209bf2bef841e337a880c102"
+    },
+    {
+      "name": "ReplicaSignalsThroughYou.mp3",
+      "size": 58964,
+      "hash": "e79d762306bdbe9e23ecc0a2c5efb6998bee3adcdd5827f839b0bfe61b00fc1b"
+    },
+    {
+      "name": "ReplicaSilenceAntiphase.mp3",
+      "size": 82004,
+      "hash": "f526b26c35cfb3490506c5c6b4e66d6089e03a092388afff3b6b792a225ff9fc"
+    },
+    {
+      "name": "ReplicaSilenceBands.mp3",
+      "size": 35924,
+      "hash": "aaf1121f335370157bb8e5120436ccb426be4ec910e8bff8672a8cbbbcf00544"
+    },
+    {
+      "name": "ReplicaSilenceSines.mp3",
+      "size": 61076,
+      "hash": "ce22bb9955b8f7a90532c0ace3209c7bc2f5840d8f4f35bb8158b6b9c5e78449"
+    },
+    {
+      "name": "ReplicaSilentResistor.mp3",
+      "size": 26900,
+      "hash": "d1c158394975fe436b408d7a08cbcd61e8308493237f8dd4c5b4059f76907a18"
+    },
+    {
+      "name": "ReplicaSilverSkin.mp3",
+      "size": 43988,
+      "hash": "95b4335439449872b50bf033b1359c1788279e86b26ef17658dcf52dcd1bf0e1"
+    },
+    {
+      "name": "ReplicaSiren.mp3",
+      "size": 38228,
+      "hash": "2ed3edf384b54a77fa7ddbf9df176154d23419f7a8a4c68083706095b9386333"
+    },
+    {
+      "name": "ReplicaSkinDepth.mp3",
+      "size": 96788,
+      "hash": "d3796e16a41a022a6239cde27750080c938295faf90f6595979ce9238e681460"
+    },
+    {
+      "name": "ReplicaSkipAroundPlanet.mp3",
+      "size": 72212,
+      "hash": "8ff09b9ab6fbbb50e94d66931ee0adcfdf18478d27ee6ed9b81ddb4207cf0566"
+    },
+    {
+      "name": "ReplicaSnowRelic.mp3",
+      "size": 91988,
+      "hash": "45139679e5d9c209973b60f1bf9156dfc46d6cf63b801e2aaf1040875b47bbe8"
+    },
+    {
+      "name": "ReplicaSoapFilm.mp3",
+      "size": 62612,
+      "hash": "18acaccdb5943e317101e627c9f582050563ff9e2d103b76dd8450a4ed2081ab"
+    },
+    {
+      "name": "ReplicaSosNotAcronym.mp3",
+      "size": 50132,
+      "hash": "99bd3fd52f2d7841cd510e2fa5644359b3500c9e9a6b5bab41091ad0434ae323"
+    },
+    {
+      "name": "ReplicaSpencerChocolate.mp3",
+      "size": 65492,
+      "hash": "3aee4370c260077f66de86b0f551a5d084a2054990d50bb22e203ca11843b411"
+    },
+    {
+      "name": "ReplicaSphereSpread.mp3",
+      "size": 59732,
+      "hash": "e2a5cf953bb2cb929d976d6bcf7729b9b94bbef4ac5154e36b52a97c57129450"
+    },
+    {
+      "name": "ReplicaSputnikBeeps.mp3",
+      "size": 39956,
+      "hash": "8e0cb1711c866df333fa554836d487873cbd3465a69386be3d73ef691d041204"
+    },
+    {
+      "name": "ReplicaSputnikOrbit.mp3",
+      "size": 64148,
+      "hash": "804eaa121fb8157755c5eb03047ac21e380d16a4b6036481ff4be75ef87836f2"
+    },
+    {
+      "name": "ReplicaSquareOdd.mp3",
+      "size": 75668,
+      "hash": "8195e9caa2493e09b805185a43321c52a8c3f007f9fdb9f7515e6a86e587d781"
+    },
+    {
+      "name": "ReplicaSubmarineWire.mp3",
+      "size": 63188,
+      "hash": "f325de2fb590af27cbaa449809a4d72ac52d68b897b5ab5978481ba07fa57f44"
+    },
+    {
+      "name": "ReplicaSunEightMinutesAgo.mp3",
+      "size": 49172,
+      "hash": "afc311d2aa4d07be4c9dbc5bff504226ae84fdb54df4703554bfa76cb5911f04"
+    },
+    {
+      "name": "ReplicaSunSneezed.mp3",
+      "size": 33812,
+      "hash": "6110e2862357ffcb3682b35bbf0450b190fe72ce74d0ddd9a9334b0ad0cdea95"
+    },
+    {
+      "name": "ReplicaSunlightMinutes.mp3",
+      "size": 53396,
+      "hash": "61ca828a273166aac6051cc077651085fb9969a9dd9ae0aeecfb6b043b59aed4"
+    },
+    {
+      "name": "ReplicaSunsetRed.mp3",
+      "size": 86996,
+      "hash": "699fbf90877087ee24642664dc3ceea21c8752c69272b78bfe5c187c084768ca"
+    },
+    {
+      "name": "ReplicaSurfaceDweller.mp3",
+      "size": 69908,
+      "hash": "5f24c077d17ad27cca6e52dc421b5762ee7c96f7eaf3d66cf50b4fb32adccf1a"
+    },
+    {
+      "name": "ReplicaSwappedWires.mp3",
+      "size": 46868,
+      "hash": "cd469fb871800fe06fc86332a8f5b509c0f1043947959957761b82878b05549c"
+    },
+    {
+      "name": "ReplicaTacomaNarrows.mp3",
+      "size": 64724,
+      "hash": "0977f1f48a4ac9fb135f5d4549cc9f36acb610990b750a87dda5896d0e641250"
+    },
+    {
+      "name": "ReplicaTelegraphNeedles.mp3",
+      "size": 51092,
+      "hash": "c9ae6d72bed5ac18b49afce94eed1209fd9e8af5d4beb612512bfeb4298ad22b"
+    },
+    {
+      "name": "ReplicaTelescopic.mp3",
+      "size": 32276,
+      "hash": "97de0609d06e486dd54255a6ed193261041b3385745334ec44693945f335e1ef"
+    },
+    {
+      "name": "ReplicaTenDb.mp3",
+      "size": 51284,
+      "hash": "28ed8b04d4a12616f49cf59adf95b82be20a54a13d2028fd8fcdb8360088525d"
+    },
+    {
+      "name": "ReplicaTeslaColorado.mp3",
+      "size": 52820,
+      "hash": "9121c97cccb119018cc4ff9f52b61a561d059d7ed4afb59e6edec348dca552be"
+    },
+    {
+      "name": "ReplicaTeslaVibration.mp3",
+      "size": 79892,
+      "hash": "d0762346e0293f588d7db58b569163a2903e03126b58e716f4f39418510bd2a9"
+    },
+    {
+      "name": "ReplicaTheBuzzer.mp3",
+      "size": 104852,
+      "hash": "72781a52e7bd358f586015f298011a785ec88bddd85e85aa403f7dc02a60eca6"
+    },
+    {
+      "name": "ReplicaTimbre.mp3",
+      "size": 73940,
+      "hash": "08c62507f49a7f06d6d6409213f2813be43b5bae40b0e88b9d1af2dddce17a09"
+    },
+    {
+      "name": "ReplicaTitanicAsleep.mp3",
+      "size": 76628,
+      "hash": "6520f20aada347682934d92abb47584c16fba2e88c6c4b2562f431028bd3b6c7"
+    },
+    {
+      "name": "ReplicaTitanicCqdSos.mp3",
+      "size": 38036,
+      "hash": "d2a0d89b673aa72036b3423203725ec30bd5e8fff96ba5a91e177d59fb1f66d8"
+    },
+    {
+      "name": "ReplicaTransformerHum.mp3",
+      "size": 39572,
+      "hash": "c1ba0fb9247566650c1eb2ed62c0699e5ec03b6a7fd05c52a9c40a094cda9f54"
+    },
+    {
+      "name": "ReplicaTruthLimit.mp3",
+      "size": 65684,
+      "hash": "cae63c3f67092a3b1143f0889df9908bdd3841b5e78292f6b510084279173005"
+    },
+    {
+      "name": "ReplicaTunedToEarth.mp3",
+      "size": 73940,
+      "hash": "a28f535dc6b1b4d4d4cd0455e65b56f42b7222f54a35ad3ceb1fe998f7d1c1dc"
+    },
+    {
+      "name": "ReplicaTuning.mp3",
+      "size": 53588,
+      "hash": "886016bd14ed5301e153a85a236f4b7f6707a5fd913e70aab3034ecb9495b746"
+    },
+    {
+      "name": "ReplicaTwiceAsLoud.mp3",
+      "size": 70484,
+      "hash": "e559cfdebc500857ac55ee9238f1e42442a6b97ade067a38ec387ff3b53413f7"
+    },
+    {
+      "name": "ReplicaTwoInPhase.mp3",
+      "size": 51284,
+      "hash": "80c9ecdde1d76363c982f78a3bfea18e5f7cd11a1a5b59a5a1e43295736c6f96"
+    },
+    {
+      "name": "ReplicaTwoSecondsSilence.mp3",
+      "size": 39572,
+      "hash": "613598dcd63d9c18174b50fd03c62e6ba9241c473df6b4f3c81fbd4dc208a044"
+    },
+    {
+      "name": "ReplicaTwoTalks.mp3",
+      "size": 73364,
+      "hash": "e361d780f5dff31f6267017ed9ccf9cb35675f6949ae0cdeef11376e2aaf6f8a"
+    },
+    {
+      "name": "ReplicaUnderwaterQuiet.mp3",
+      "size": 68372,
+      "hash": "ab17d8ba035dc5c266d0a1fd3ec870ad813c50e25c20be55d6eee537fa326268"
+    },
+    {
+      "name": "ReplicaUnfairSquare.mp3",
+      "size": 72788,
+      "hash": "8a93337593daebdec0157a6b92ac303df219b3a10d377275e0e980ee42fe362f"
+    },
+    {
+      "name": "ReplicaUniverseRedshift.mp3",
+      "size": 47252,
+      "hash": "8edcf613ac514ebe382694c7512de857812d31c80140c52cce6bac2aba6b3990"
+    },
+    {
+      "name": "ReplicaUnseenOctaves.mp3",
+      "size": 84692,
+      "hash": "92f6daf2e783be1e78d53116b034239053ea9822f70b5cc430bc2bb1275a02cc"
+    },
+    {
+      "name": "ReplicaVioletWave.mp3",
+      "size": 52436,
+      "hash": "3ea2df96917b84089b6a98337ad1483d23ea4be2589f30373a01d457a90d2656"
+    },
+    {
+      "name": "ReplicaVisibleNotEye.mp3",
+      "size": 62804,
+      "hash": "39c6405f7e2d9c6caa6d34065e9a008d688299395e36e186d40e517f21d443d9"
+    },
+    {
+      "name": "ReplicaVoicesThroughMe.mp3",
+      "size": 75092,
+      "hash": "d2c09673e266987de4ea03522590c17164f602edac3fa9bef975dc65786d64c2"
+    },
+    {
+      "name": "ReplicaVoyagerDay.mp3",
+      "size": 40148,
+      "hash": "eb67d97e6f6f13f64ffb7a8276c7574b4d5b511356e367cb8edf18d1a900741f"
+    },
+    {
+      "name": "ReplicaVoyagerTwentyWatts.mp3",
+      "size": 51668,
+      "hash": "5ef2f971ab187ad8290e0419626c9ab98e77eb45d5cbd3249b15323ff50c674b"
+    },
+    {
+      "name": "ReplicaWagonWheel.mp3",
+      "size": 43028,
+      "hash": "ab05ac55984c41f352a430ac2629da593e75db85aea91e5febf58bb5f2b241dc"
+    },
+    {
+      "name": "ReplicaWarOfWorlds.mp3",
+      "size": 73556,
+      "hash": "7607083d3194423d53d180739e7a6de50b1f3eca3f13e78fe11e53771bef8edd"
+    },
+    {
+      "name": "ReplicaWarmNoise.mp3",
+      "size": 38420,
+      "hash": "860998322f4b41077329a2daf0cd58ca5deead5c7008874aaa0b96bfdd426366"
+    },
+    {
+      "name": "ReplicaWavePushesItself.mp3",
+      "size": 76052,
+      "hash": "f8beea81e487019409d3014071693bf30e8260495218cd53ef166d354e591349"
+    },
+    {
+      "name": "ReplicaWeAreSamples.mp3",
+      "size": 67988,
+      "hash": "a3f3783b5cb6e45b5b92d9dab1293b9e7cedcda8da65dd2c3db9767193747507"
+    },
+    {
+      "name": "ReplicaWhistlers.mp3",
+      "size": 77204,
+      "hash": "5e8ce3dd8042f180d6552d62e835725864f541d047188b4de10160a81fd22a7f"
+    },
+    {
+      "name": "ReplicaWhiteNoise.mp3",
+      "size": 36884,
+      "hash": "010d1dffd7e3c82e71c2ac8fdeb21c9b8efb90a11118e9bd03fc3f732ba5d74b"
+    },
+    {
+      "name": "ReplicaWhoListensEarth.mp3",
+      "size": 24212,
+      "hash": "91338486738226a9c3bacc7dcc3455eb3a1891c3f6a3a4e55a23c29c0f263519"
+    },
+    {
+      "name": "ReplicaWideBandNoise.mp3",
+      "size": 44756,
+      "hash": "2f0b3f785a83db5df44a2dbcae02bbdf3a001e4968618340feedc0cd9cea5d05"
+    },
+    {
+      "name": "ReplicaWifiAntennaLength.mp3",
+      "size": 19988,
+      "hash": "834755ac57c66a68d9e8746c7496b1edf8a3b7164ca47bf2de41d62074f4c599"
+    },
+    {
+      "name": "ReplicaWifiNotAcronym.mp3",
+      "size": 30548,
+      "hash": "59c79146b0988ff481b9332d98cb136b92bbc55bafb4ca41fa3d2320bfb7d2b0"
+    },
+    {
+      "name": "ReplicaWifiWave.mp3",
+      "size": 36692,
+      "hash": "8a011c63918563a171050edd6044ccfeb51cd24ec4ea378e622c3646eca64a9d"
+    },
+    {
+      "name": "ReplicaWirelessCharge.mp3",
+      "size": 68756,
+      "hash": "68fca229999b4a56c8b757ee86c60161777f57c88378cdef5d4f1dd1656381d4"
+    },
+    {
+      "name": "ReplicaWorldLies.mp3",
+      "size": 69524,
+      "hash": "02be0f1184203e18ae3a59fa3a8d04f07fc4d28726e1719058be08fbd5ed33b9"
+    },
+    {
+      "name": "ReplicaWowSignal.mp3",
+      "size": 53012,
+      "hash": "5e32fcd32db34ae0285127b2aca1e2d1f98d1914dd2b1908c9ef4c78acfaa884"
+    },
+    {
+      "name": "ReplicaYellowWave.mp3",
+      "size": 62612,
+      "hash": "246431f70eea894a0ef791c03ee22850941170846c8ad35210bdf736d36f65ab"
+    },
+    {
+      "name": "ReplicaZeroDbEqual.mp3",
+      "size": 32468,
+      "hash": "fbc2bf596c7a4bc0817a63ea6fc56551d15ac6627d7e96a40aa8e5afa06dbded"
+    }
+  ]
+}

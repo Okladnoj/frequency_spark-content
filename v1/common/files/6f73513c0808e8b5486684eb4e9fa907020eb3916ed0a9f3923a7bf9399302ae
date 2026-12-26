@@ -1,0 +1,209 @@
+Version 1
+
+// Saving and loading replays: the deck, the menu, the doorway
+
+MenuSaveLoad
+"Save / Load"
+End
+
+SaveLoadTab
+"SAVE / LOAD"
+End
+
+SaveLoadTitle
+"Save / Load"
+End
+
+MenuSaveReplay
+"Save the replay"
+End
+
+MenuLoadReplay
+"Load a replay"
+End
+
+SaveLocked
+"Sign in to save a replay"
+End
+
+SaveLastMinute
+"The last minute"
+End
+
+SaveLastFive
+"The last 5 minutes"
+End
+
+SaveLastHalfHour
+"The last half hour"
+End
+
+SaveChosen
+"Save…"
+End
+
+ReplaySaved
+"The replay is saved as {0}"
+End
+
+// The list of replays
+
+ReplaysTab
+"REPLAYS"
+End
+
+ReplaysTitle
+"Replays"
+End
+
+NoReplays
+"No replays yet"
+End
+
+ReplayDetails
+"{0} · version {1} · {2}"
+End
+
+WatchReplay
+"Watch"
+End
+
+EditReplay
+"Edit"
+End
+
+OpenFolder
+"Open the folder"
+End
+
+BringReplay
+"Bring a file"
+End
+
+SendReplay
+"Download"
+End
+
+ShowReplay
+"Show in folder"
+End
+
+DeleteReplay
+"Delete"
+End
+
+Counted
+"{0} ({1})"
+End
+
+DeleteReplayTitle
+"Delete the replay?"
+End
+
+DeleteReplaysTitle
+"Delete {0} replays?"
+End
+
+DeleteReplayMeaning
+"It cannot be brought back."
+End
+
+ReplayFaultMissing
+"The file is gone"
+End
+
+ReplayFaultNotReplay
+"Not a replay"
+End
+
+ReplayFaultNewer
+"Recorded by a newer game"
+End
+
+ReplayFaultBroken
+"The file is damaged"
+End
+
+// The player
+
+ReplayPlay
+"Play"
+End
+
+ReplayPause
+"Pause"
+End
+
+ExitReplay
+"Exit the replay"
+End
+
+ReplayPlace
+"{0} of {1}"
+End
+
+ReturnCamera
+"Return the camera"
+End
+
+FollowBody
+"Follow"
+End
+
+StopWatching
+"Stop watching"
+End
+
+TimeJump
+"A jump in time"
+End
+
+// The editor
+
+ReplayStart
+"Start here"
+End
+
+ReplayEnd
+"End here"
+End
+
+ReplayName
+"Name"
+End
+
+ReplayOwnName
+"Or your own"
+End
+
+ReplaySave
+"Save"
+End
+
+ReplayNameTaken
+"The name is taken"
+End
+
+ReplayUnwritten
+"The replay could not be written"
+End
+
+// The glass of a fight's cone, a setting of quality
+
+Glass
+"Glass distortion"
+End
+
+// The live game while a replay plays
+
+NoticeLiveFight
+"Your spark is in a fight"
+End
+
+NoticeLivePassage
+"Your spark has moved"
+End
+
+OpenFight
+"Open the fight"
+End
