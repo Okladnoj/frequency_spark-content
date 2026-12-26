@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 27,
+  "revision": 28,
   "files": [
     {
       "name": "languages/languages.json",
@@ -16,6 +16,21 @@
       "name": "strings/replays.str",
       "size": 1934,
       "hash": "6f73513c0808e8b5486684eb4e9fa907020eb3916ed0a9f3923a7bf9399302ae"
+    },
+    {
+      "name": "themes/beacon.sound.json",
+      "size": 1983,
+      "hash": "162baf7e398cd93a8880fbc0c2584542afff4d582ad8dd9c27e63a0e7e76efcf"
+    },
+    {
+      "name": "themes/fifth.sound.json",
+      "size": 1991,
+      "hash": "31a73b2ec1a2c36fa361ca5067e19682c221212185bca70f502d27ab9eb865c4"
+    },
+    {
+      "name": "themes/third.sound.json",
+      "size": 1990,
+      "hash": "ea38022e970a034aaae9fbb068231e81b9203a50aeb90fdc3980697c6062cb97"
     }
   ]
 }

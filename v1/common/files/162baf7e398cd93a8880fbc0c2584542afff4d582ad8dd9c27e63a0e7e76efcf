@@ -1,0 +1,103 @@
+{
+  "kind": "frequency.sound",
+  "version": 1,
+  "name": "Тема · Маяк",
+  "sound": {
+    "common": {
+      "base": 130.81,
+      "volume": 0.5,
+      "loudness": "shape",
+      "reference": 1
+    },
+    "voicing": "steered",
+    "voicings": {
+      "unified": {},
+      "bank": {
+        "waveform": "sine"
+      },
+      "steered": {
+        "offset": 1,
+        "referenceShare": 0.6,
+        "referenceOvertones": 0.3,
+        "cycle": 2.4,
+        "threshold": 0.35,
+        "softness": 8
+      }
+    },
+    "mappings": {
+      "phase-detune": {
+        "enabled": false,
+        "values": {
+          "depth": 15
+        }
+      },
+      "phase-pan": {
+        "enabled": false,
+        "values": {
+          "spread": 0.8
+        }
+      },
+      "phase-vibrato": {
+        "enabled": false,
+        "values": {
+          "rate": 5,
+          "depth": 25,
+          "rateSpread": 0.3
+        }
+      },
+      "phase-attack": {
+        "enabled": false,
+        "values": {
+          "attack": 0.05,
+          "spread": 0.6
+        }
+      }
+    },
+    "effects": {
+      "lowpass": {
+        "enabled": true,
+        "values": {
+          "cutoff": 1600,
+          "resonance": 0.7
+        }
+      },
+      "delay": {
+        "enabled": true,
+        "values": {
+          "time": 0.6,
+          "feedback": 0.3,
+          "mix": 0.25
+        }
+      }
+    },
+    "space": {
+      "speed": 1,
+      "pointVoices": 3,
+      "coreVoices": 1,
+      "rankFalloff": 0.5,
+      "own": 0.05,
+      "points": 0.8,
+      "pointReach": 0.25,
+      "pointRoot": 4,
+      "cores": 0.5,
+      "coreReach": 0.5,
+      "coreRoot": 2,
+      "edgeLevel": 0.3,
+      "octavesPerTier": -1,
+      "floor": 40,
+      "blurMuffle": 6,
+      "tempoCoupling": 0.5,
+      "panning": "HRTF"
+    },
+    "music": {
+      "enabled": true,
+      "level": 0.06,
+      "breath": 12,
+      "threshold": 0,
+      "smoothing": 0.5,
+      "depth": 1,
+      "octaves": 0,
+      "cutoff": 2500
+    }
+  }
+}
