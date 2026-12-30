@@ -1,0 +1,209 @@
+Version 1
+
+// Saving and loading replays: the deck, the menu, the doorway
+
+MenuSaveLoad
+"Speichern / Laden"
+End
+
+SaveLoadTab
+"SPEICHERN / LADEN"
+End
+
+SaveLoadTitle
+"Speichern / Laden"
+End
+
+MenuSaveReplay
+"Replay speichern"
+End
+
+MenuLoadReplay
+"Replay laden"
+End
+
+SaveLocked
+"Melde dich an, um ein Replay zu speichern"
+End
+
+SaveLastMinute
+"Die letzte Minute"
+End
+
+SaveLastFive
+"Die letzten 5 Minuten"
+End
+
+SaveLastHalfHour
+"Die letzte halbe Stunde"
+End
+
+SaveChosen
+"Speichern…"
+End
+
+ReplaySaved
+"Das Replay ist als {0} gespeichert"
+End
+
+// The list of replays
+
+ReplaysTab
+"REPLAYS"
+End
+
+ReplaysTitle
+"Replays"
+End
+
+NoReplays
+"Noch keine Replays"
+End
+
+ReplayDetails
+"{0} · Version {1} · {2}"
+End
+
+WatchReplay
+"Ansehen"
+End
+
+EditReplay
+"Bearbeiten"
+End
+
+OpenFolder
+"Ordner öffnen"
+End
+
+BringReplay
+"Datei hinzufügen"
+End
+
+SendReplay
+"Herunterladen"
+End
+
+ShowReplay
+"Im Ordner zeigen"
+End
+
+DeleteReplay
+"Löschen"
+End
+
+Counted
+"{0} ({1})"
+End
+
+DeleteReplayTitle
+"Replay löschen?"
+End
+
+DeleteReplaysTitle
+"{0} Replays löschen?"
+End
+
+DeleteReplayMeaning
+"Das lässt sich nicht rückgängig machen."
+End
+
+ReplayFaultMissing
+"Die Datei fehlt"
+End
+
+ReplayFaultNotReplay
+"Kein Replay"
+End
+
+ReplayFaultNewer
+"Mit einer neueren Spielversion aufgenommen"
+End
+
+ReplayFaultBroken
+"Die Datei ist beschädigt"
+End
+
+// The player
+
+ReplayPlay
+"Abspielen"
+End
+
+ReplayPause
+"Pause"
+End
+
+ExitReplay
+"Replay verlassen"
+End
+
+ReplayPlace
+"{0} von {1}"
+End
+
+ReturnCamera
+"Kamera zurücksetzen"
+End
+
+FollowBody
+"Folgen"
+End
+
+StopWatching
+"Nicht mehr folgen"
+End
+
+TimeJump
+"Ein Zeitsprung"
+End
+
+// The editor
+
+ReplayStart
+"Hier beginnen"
+End
+
+ReplayEnd
+"Hier enden"
+End
+
+ReplayName
+"Name"
+End
+
+ReplayOwnName
+"Oder ein eigener"
+End
+
+ReplaySave
+"Speichern"
+End
+
+ReplayNameTaken
+"Der Name ist vergeben"
+End
+
+ReplayUnwritten
+"Das Replay ließ sich nicht schreiben"
+End
+
+// The glass of a fight's cone, a setting of quality
+
+Glass
+"Glasverzerrung"
+End
+
+// The live game while a replay plays
+
+NoticeLiveFight
+"Dein Funke ist in einem Kampf"
+End
+
+NoticeLivePassage
+"Dein Funke hat sich bewegt"
+End
+
+OpenFight
+"Kampf öffnen"
+End

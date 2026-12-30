@@ -1,0 +1,931 @@
+Version 1
+
+// The frame of every window
+
+Brand
+"FREQUENCY"
+End
+
+KeyEscape
+"Esc"
+End
+
+// The menu
+
+MenuTab
+"MENÜ"
+End
+
+MenuTitle
+"Menü"
+End
+
+Settings
+"Einstellungen"
+End
+
+QuitGame
+"Spiel beenden"
+End
+
+// The veil of a lost connection
+
+ConnectionTab
+"VERBINDUNG"
+End
+
+ConnectionLost
+"Verbindung verloren"
+End
+
+TryingAgain
+"Gleich ein neuer Versuch"
+End
+
+Reconnecting
+"Verbinde neu"
+End
+
+// The plaque of a voice on its way
+
+VoiceTitle
+"Stimme · {0}"
+End
+
+VoiceMegabytes
+"{0:0.0} / {1:0.0} MB"
+End
+
+VoiceNotFetched
+"Stimme nicht geladen — neuer Versuch, sobald du online bist"
+End
+
+// The settings
+
+SettingsGeneral
+"ALLGEMEIN"
+End
+
+SettingsGraphics
+"GRAFIK"
+End
+
+SettingsSound
+"TON"
+End
+
+SettingsTitle
+"Einstellungen"
+End
+
+Language
+"Sprache"
+End
+
+Quality
+"Qualität"
+End
+
+Low
+"Niedrig"
+End
+
+Medium
+"Mittel"
+End
+
+High
+"Hoch"
+End
+
+Custom
+"Eigene"
+End
+
+Haze
+"Dunst"
+End
+
+VerticalSync
+"Vertikale Synchronisation"
+End
+
+Glow
+"Leuchten"
+End
+
+// The settings of sound
+
+Volume
+"Lautstärke"
+End
+
+BusMaster
+"Gesamt"
+End
+
+BusUniverse
+"Universum"
+End
+
+BusReplicas
+"Repliken"
+End
+
+BusInterface
+"Oberfläche"
+End
+
+BusGame
+"Spiel"
+End
+
+BusMusic
+"Musik"
+End
+
+Mute
+"Stumm"
+End
+
+BackgroundSound
+"Ton im Hintergrund"
+End
+
+BackgroundQuiet
+"Leise"
+End
+
+BackgroundNone
+"Keiner"
+End
+
+BackgroundUsual
+"Wie gewohnt"
+End
+
+SpeechPace
+"Wie oft die Repliken erklingen"
+End
+
+Timbre
+"Klang"
+End
+
+ThemeFifth
+"Quinte"
+End
+
+ThemeThird
+"Terz"
+End
+
+ThemeBeacon
+"Leuchtfeuer"
+End
+
+// The access windows
+
+AccessTab
+"PILOTENZUGANG"
+End
+
+SignInTitle
+"Anmelden"
+End
+
+PlayAsGuest
+"Als Gast spielen"
+End
+
+ByEmail
+"E-Mail"
+End
+
+SignInWithGoogle
+"Mit Google anmelden"
+End
+
+SignInWithApple
+"Mit Apple anmelden"
+End
+
+ContinueWithGoogle
+"Weiter mit Google"
+End
+
+ContinueWithApple
+"Weiter mit Apple"
+End
+
+EnterByNick
+"Mit Nick anmelden"
+End
+
+Nick
+"Nick"
+End
+
+Password
+"Passwort"
+End
+
+EmailTitle
+"E-Mail"
+End
+
+Email
+"E-Mail"
+End
+
+SignIn
+"Anmelden"
+End
+
+CreateAccount
+"Konto erstellen"
+End
+
+SendReset
+"Mail zum Zurücksetzen senden"
+End
+
+VerifyTitle
+"Bestätige deine E-Mail"
+End
+
+FollowTheLink
+"Folge dem Link in der Mail und komm dann zurück"
+End
+
+Confirmed
+"Ich habe bestätigt"
+End
+
+SendAgain
+"Mail erneut senden"
+End
+
+SignOut
+"Abmelden"
+End
+
+SignOutAnyway
+"Trotzdem abmelden"
+End
+
+SignOutTitle
+"Gast abmelden?"
+End
+
+GuestLost
+"Ein Gast ohne Nick und Passwort ist für immer verloren"
+End
+
+Cancel
+"Abbrechen"
+End
+
+// The status line of the access windows
+
+NoteEntering
+"Anmeldung läuft"
+End
+
+NoteSending
+"Wird gesendet"
+End
+
+NoteResetSent
+"Die Mail zum Zurücksetzen ist unterwegs"
+End
+
+NoteLetterSent
+"Die Mail ist unterwegs"
+End
+
+NoteUnreachable
+"Der Server ist nicht erreichbar"
+End
+
+NoteEmailTaken
+"Für diese E-Mail gibt es schon ein Konto"
+End
+
+NoteAccountTaken
+"Dieses Konto hat schon ein eigenes Profil"
+End
+
+NoteCancelled
+"Anmeldung abgebrochen"
+End
+
+NoteWrongCredentials
+"E-Mail, Nick oder Passwort falsch"
+End
+
+NoteWeakPassword
+"Das Passwort ist zu kurz"
+End
+
+NoteUnverified
+"Die E-Mail ist noch nicht bestätigt"
+End
+
+NoteTooManyAttempts
+"Zu viele Versuche, warte kurz"
+End
+
+NoteDisabled
+"Dieses Konto ist deaktiviert"
+End
+
+NoteSignInAgain
+"Melde dich erneut an"
+End
+
+NoteBusy
+"Die Welt ist beschäftigt, versuch es noch einmal"
+End
+
+NotePasswordSet
+"Das Passwort ist festgelegt"
+End
+
+NoteLinked
+"Verknüpft: Bestätige die Mail, um dich per E-Mail anzumelden"
+End
+
+NoteLinkedAccount
+"Verknüpft"
+End
+
+BrowserReturn
+"Angemeldet. Du kannst diesen Tab schließen und zu Frequency zurückkehren"
+End
+
+NoteRenamed
+"Umbenannt"
+End
+
+NoteTwinkMade
+"Der Twink ist erstellt"
+End
+
+// Under a field
+
+FieldEmpty
+"Bitte ausfüllen"
+End
+
+PasswordsDiffer
+"Die Passwörter stimmen nicht überein"
+End
+
+// The profile
+
+MenuProfile
+"Profil"
+End
+
+ProfileTab
+"PROFIL"
+End
+
+ProfileTitle
+"Profil"
+End
+
+Rename
+"Umbenennen"
+End
+
+Confirmation
+"Passwort wiederholen"
+End
+
+SetPassword
+"Passwort festlegen"
+End
+
+LinkTitle
+"Konto verknüpfen"
+End
+
+Link
+"Verknüpfen"
+End
+
+Twinks
+"Twinks"
+End
+
+// The twinks
+
+TwinksTab
+"TWINKS"
+End
+
+TwinksTitle
+"Twinks"
+End
+
+NewTwink
+"+ Neuer Twink"
+End
+
+Random
+"Zufällig"
+End
+
+MakeTwink
+"Twink erstellen"
+End
+
+// The notices over every window
+
+ClearAll
+"Alle löschen"
+End
+
+Earlier
+"‹"
+End
+
+Later
+"›"
+End
+
+RemoveNotice
+"×"
+End
+
+NoticesMark
+"!"
+End
+
+// The helm
+
+Trucker
+"TRUCKER"
+End
+
+YoYo
+"JO-JO"
+End
+
+Brick
+"ZIEGEL"
+End
+
+// The deck
+
+CaptureLocked
+"Wähle einen Körper deines Knotens oder eines Kindknotens, um ihn zu erfassen"
+End
+
+ShapeLocked
+"Die Form wird zu Hause eingestellt, außerhalb eines Kampfes"
+End
+
+// The line of frames and ping in the corner
+
+NetLine
+"[{0}] - [{1}ms - {2}]"
+End
+
+NetLineUnheard
+"[{0}] - [—]"
+End
+
+// The question at the green edge
+
+EdgeTab
+"ZONENRAND"
+End
+
+SkipTutorial
+"Tutorial überspringen?"
+End
+
+TooWeakToLeave
+"Noch nicht stark genug, um die grüne Zone zu verlassen"
+End
+
+SetUpThenFinish
+"Funken einstellen, dann beenden"
+End
+
+SetUp
+"Funken einstellen"
+End
+
+FinishWithoutSettingUp
+"Ohne Einstellen beenden"
+End
+
+KeepLearning
+"Weiterlernen"
+End
+
+BackIntoGreen
+"Zurück in die grüne Zone"
+End
+
+// The shape window
+
+ShapeTab
+"FUNKEN EINSTELLEN"
+End
+
+RingTitle
+"RING"
+End
+
+LimitName
+"R/{0}"
+End
+
+HarmonicName
+"H{0:00}"
+End
+
+Real
+"ECHT"
+End
+
+RealMeaning
+"Kampfstärke"
+End
+
+Unspent
+"NICHT VERTEILT"
+End
+
+UnspentMeaning
+"Zum Ausgeben bereit"
+End
+
+Hidden
+"VERBORGEN"
+End
+
+HiddenMeaning
+"In die Phase gesteckt"
+End
+
+Live
+"Änderungen wirken sofort"
+End
+
+Done
+"Fertig"
+End
+
+Unlock
+"H{0:00} freisch."
+End
+
+OpeningPrice
+"Öffnungspreis"
+End
+
+Need
+"Nötig: {0}"
+End
+
+HarmonicPotential
+"POTENZIAL DER HARMONISCHEN"
+End
+
+Cap
+"Obergrenze {0}"
+End
+
+PhaseCaption
+"PHASE, °"
+End
+
+PerPotential
+"PRO 1.00"
+End
+
+PerDegree
+"PRO 1°"
+End
+
+Available
+"VERFÜGBAR"
+End
+
+Range
+"{0}  …  {1}"
+End
+
+ExceedsMaximum
+"{0} übersteigt das Maximum {1}"
+End
+
+BelowMinimum
+"{0} liegt unter dem Minimum {1}"
+End
+
+NotANumber
+"Keine Zahl"
+End
+
+ToClose
+"Setze die Phase auf 0°, um H{0:00} zu schließen"
+End
+
+HarmonicClosed
+"H{0:00} geschlossen   ·   +{1} nicht verteilt"
+End
+
+RemoveTitle
+"H{0:00} entfernen?"
+End
+
+RemoveMeaning
+"Ihre Amplitude, Phase und ihr Öffnungspreis gehen zurück ins nicht verteilte Potenzial"
+End
+
+Remove
+"Entfernen"
+End
+
+// The fight
+
+ChallengeKey
+"LEERTASTE"
+End
+
+ChallengeCaption
+"KAMPF"
+End
+
+FightTab
+"KAMPF"
+End
+
+Challenger
+"HERAUSFORDERER"
+End
+
+Challenged
+"HERAUSGEFORDERT"
+End
+
+FighterYou
+"DU"
+End
+
+FighterFarm
+"FARM-BOT"
+End
+
+FighterEcho
+"ECHO"
+End
+
+NameOnSide
+"{0}   ·   {1}"
+End
+
+AcceptFight
+"Kampf annehmen"
+End
+
+RetreatFight
+"Rückzug — die Hälfte steht auf dem Spiel"
+End
+
+AcceptedByDefault
+"Läuft die Zeit ab, ist der Kampf angenommen"
+End
+
+FightAccepted
+"Angenommen: Der Kampf beginnt, wenn die Zeit abläuft"
+End
+
+FightRetreating
+"Rückzug: Die Hälfte des Funkens steht auf dem Spiel"
+End
+
+Victory
+"Sieg"
+End
+
+VictoryMeaning
+"Der Funke formt sich ganz neu, und die Beute geht ins nicht verteilte Potenzial"
+End
+
+Defeat
+"Niederlage"
+End
+
+DefeatMeaning
+"Ein Viertel bleibt: zu Hause, hinter geschlossenem Tor"
+End
+
+FightDraw
+"Unentschieden"
+End
+
+FightDrawMeaning
+"Nichts wechselt den Besitzer: Beide gehen nach Hause, das Tor bleibt zehnmal so lange zu"
+End
+
+Escaped
+"Entkommen"
+End
+
+EscapedMeaning
+"Die Hälfte stand auf dem Spiel, ein Viertel ist bezahlt: eine Weile immun"
+End
+
+BrokeThrough
+"Durchgebrochen"
+End
+
+BrokeThroughMeaning
+"Die Hälfte des Fliehenden durchgebrannt: ein Viertel davon gehört dir"
+End
+
+BothRetreated
+"Beide zogen sich zurück"
+End
+
+BothRetreatedMeaning
+"Nichts abgewickelt: Der Herausforderer zahlt ein Achtel"
+End
+
+Forfeit
+"Kampflos"
+End
+
+ForfeitMeaning
+"Der Gegner ist weg: Nichts wechselt den Besitzer"
+End
+
+RoundOf
+"RUNDE {0} / {1}"
+End
+
+Pace
+"×{0}"
+End
+
+Skip
+"Überspringen"
+End
+
+Returning
+"Zurück aufs Feld"
+End
+
+// The tutorial's guide
+
+GuideTurnWorld
+"Dreh die Welt — spür ihre Tiefe."
+End
+
+GuideZoomOut
+"Zoom heraus, um die ganze grüne Zone zu sehen — sie ist dein Zuhause."
+End
+
+GuidePickBot
+"Das ist ein schwacher Bot. Wähle ihn aus."
+End
+
+GuideCapture
+"Schalte die Auto-Erfassung ein — der Autopilot holt das Ziel selbst ein."
+End
+
+GuideChase
+"Der Autopilot hält das Steuer. Sieh unten nach, mit welchem Regler er die Bahn lenkt."
+End
+
+GuideChaseSize
+"Größe — wie weit vom Kern die Bahn verläuft."
+End
+
+GuideChaseStretch
+"Streckung — wie abgeflacht die Bahn ist."
+End
+
+GuideChaseApsides
+"Apsiden — wohin die lange Achse der Bahn zeigt."
+End
+
+GuideChaseTilt
+"Neigung — die Bahnebene dreht sich um die Linie vom Kern zum Funken."
+End
+
+GuideChasePace
+"Sprint — schneller oder langsamer auf der Bahn, solange die Ladung reicht."
+End
+
+GuideAskFight
+"Das Ziel ist in Reichweite. Fordere es heraus."
+End
+
+GuideAcceptFight
+"Nimm den Kampf an."
+End
+
+GuideBurned
+"Die Harmonischen verbrannten eine nach der anderen — wer mehr echtes Potenzial hat, gewinnt."
+End
+
+GuideEarned
+"Der Gewinn kam als nicht verteiltes Potenzial. Es ist noch nicht deine Stärke — steck es in die Form."
+End
+
+GuideVanished
+"Der Bot ist verschwunden."
+End
+
+GuideOpenShape
+"Öffne die Einstellung des Funkens."
+End
+
+GuideRaiseAmplitude
+"Erhöhe die Amplitude einer Harmonischen — so wird nicht verteiltes Potenzial zu echtem."
+End
+
+GuideCloseShape
+"Fertig. Schließe die Einstellung."
+End
+
+GuideMissing
+"Um die grüne Zone zu verlassen, brauchst du noch {0} Potenzial. Besiege Bots und steck den Gewinn in die Form."
+End
+
+GuideReady
+"Jetzt kannst du die grüne Zone verlassen."
+End
+
+GuideLeftGreen
+"Du bist außerhalb der grünen Zone. Hier ist es nicht sicher: Bots und andere Spieler können angreifen."
+End
+
+GuideTierOne
+"Du bist auf Stufe 1. Bots werden mit jeder Stufe stärker, und den Funken stellst du nur zu Hause ein. Dorthin führt das Heimzeichen — oder ein Sturz in den Kern, den roten Bereich in der Mitte jeder Stufe: Du landest sofort und ohne Strafe in deiner grünen Zone, wo dich niemand erreicht und du das Verdiente in Ruhe in die Form stecken kannst."
+End
+
+GuideReturnHome
+"Der Guide beginnt zu Hause, in der grünen Zone. Der Autopilot bringt den Funken in den Kern — ein Sturz in den Kern bringt dich ohne Strafe nach Hause."
+End
+
+GuideDiving
+"Der Autopilot bringt den Funken in den Kern."
+End
+
+GuideFlyHome
+"Nach Hause fliegen"
+End
+
+GuideOk
+"OK"
+End
+
+GuideEnd
+"Guide beenden"
+End
+
+GuideEndTitle
+"Guide beenden?"
+End
+
+GuideEndMeaning
+"Das Tutorial wird als abgeschlossen markiert, und der Guide führt dich nicht mehr. Mit der Hilfe-Schaltfläche oben rechts holst du ihn zurück."
+End
+
+GuideEndConfirm
+"Beenden"
+End
+
+StartGuide
+"Tutorial starten"
+End
+
+HowToPlayTab
+"SPIELANLEITUNG"
+End
+
+HowToPlayTitle
+"Spielanleitung"
+End
+
+AboutTab
+"ÜBER DAS SPIEL"
+End
+
+AboutTitle
+"Über das Spiel"
+End
+
+ComingSoon
+"Demnächst"
+End

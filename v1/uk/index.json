@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "revision": 7,
+  "files": [
+    {
+      "name": "strings/game.str",
+      "size": 13609,
+      "hash": "25a0f824c8a1fee088a3f7d1f78457e77b797f1a5fd790157dd3553e9674d82c"
+    },
+    {
+      "name": "strings/replays.str",
+      "size": 2609,
+      "hash": "70a77b2e4fa231712c42caafdcc9a1d128fdffc3b16ca0447b98d6999455040b"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+Version 1
+
+// Saving and loading replays: the deck, the menu, the doorway
+
+MenuSaveLoad
+"Enregistrer / Charger"
+End
+
+SaveLoadTab
+"ENREGISTRER / CHARGER"
+End
+
+SaveLoadTitle
+"Enregistrer / Charger"
+End
+
+MenuSaveReplay
+"Enregistrer le replay"
+End
+
+MenuLoadReplay
+"Charger un replay"
+End
+
+SaveLocked
+"Connecte-toi pour enregistrer un replay"
+End
+
+SaveLastMinute
+"La dernière minute"
+End
+
+SaveLastFive
+"Les 5 dernières minutes"
+End
+
+SaveLastHalfHour
+"La dernière demi-heure"
+End
+
+SaveChosen
+"Enregistrer…"
+End
+
+ReplaySaved
+"Le replay est enregistré sous {0}"
+End
+
+// The list of replays
+
+ReplaysTab
+"REPLAYS"
+End
+
+ReplaysTitle
+"Replays"
+End
+
+NoReplays
+"Pas encore de replay"
+End
+
+ReplayDetails
+"{0} · version {1} · {2}"
+End
+
+WatchReplay
+"Regarder"
+End
+
+EditReplay
+"Modifier"
+End
+
+OpenFolder
+"Ouvrir le dossier"
+End
+
+BringReplay
+"Ajouter un fichier"
+End
+
+SendReplay
+"Télécharger"
+End
+
+ShowReplay
+"Afficher dans le dossier"
+End
+
+DeleteReplay
+"Supprimer"
+End
+
+Counted
+"{0} ({1})"
+End
+
+DeleteReplayTitle
+"Supprimer le replay ?"
+End
+
+DeleteReplaysTitle
+"Supprimer {0} replays ?"
+End
+
+DeleteReplayMeaning
+"C'est irréversible."
+End
+
+ReplayFaultMissing
+"Le fichier a disparu"
+End
+
+ReplayFaultNotReplay
+"Ce n'est pas un replay"
+End
+
+ReplayFaultNewer
+"Enregistré par une version plus récente du jeu"
+End
+
+ReplayFaultBroken
+"Le fichier est endommagé"
+End
+
+// The player
+
+ReplayPlay
+"Lecture"
+End
+
+ReplayPause
+"Pause"
+End
+
+ExitReplay
+"Quitter le replay"
+End
+
+ReplayPlace
+"{0} sur {1}"
+End
+
+ReturnCamera
+"Rétablir la caméra"
+End
+
+FollowBody
+"Suivre"
+End
+
+StopWatching
+"Arrêter de suivre"
+End
+
+TimeJump
+"Un saut dans le temps"
+End
+
+// The editor
+
+ReplayStart
+"Commencer ici"
+End
+
+ReplayEnd
+"Finir ici"
+End
+
+ReplayName
+"Nom"
+End
+
+ReplayOwnName
+"Ou le tien"
+End
+
+ReplaySave
+"Enregistrer"
+End
+
+ReplayNameTaken
+"Ce nom est pris"
+End
+
+ReplayUnwritten
+"Impossible d'écrire le replay"
+End
+
+// The glass of a fight's cone, a setting of quality
+
+Glass
+"Distorsion du verre"
+End
+
+// The live game while a replay plays
+
+NoticeLiveFight
+"Ton étincelle est en combat"
+End
+
+NoticeLivePassage
+"Ton étincelle s'est déplacée"
+End
+
+OpenFight
+"Ouvrir le combat"
+End

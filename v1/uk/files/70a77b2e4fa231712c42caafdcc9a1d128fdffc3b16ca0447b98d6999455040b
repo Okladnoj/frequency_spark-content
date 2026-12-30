@@ -1,0 +1,209 @@
+Version 1
+
+// Saving and loading replays: the deck, the menu, the doorway
+
+MenuSaveLoad
+"Зберегти / Завантажити"
+End
+
+SaveLoadTab
+"ЗБЕРЕГТИ / ЗАВАНТАЖИТИ"
+End
+
+SaveLoadTitle
+"Зберегти / Завантажити"
+End
+
+MenuSaveReplay
+"Зберегти повтор"
+End
+
+MenuLoadReplay
+"Завантажити повтор"
+End
+
+SaveLocked
+"Увійди, щоб зберегти повтор"
+End
+
+SaveLastMinute
+"Останню хвилину"
+End
+
+SaveLastFive
+"Останні 5 хвилин"
+End
+
+SaveLastHalfHour
+"Останні півгодини"
+End
+
+SaveChosen
+"Зберегти…"
+End
+
+ReplaySaved
+"Повтор збережено як {0}"
+End
+
+// The list of replays
+
+ReplaysTab
+"ПОВТОРИ"
+End
+
+ReplaysTitle
+"Повтори"
+End
+
+NoReplays
+"Повторів поки немає"
+End
+
+ReplayDetails
+"{0} · версія {1} · {2}"
+End
+
+WatchReplay
+"Дивитися"
+End
+
+EditReplay
+"Змінити"
+End
+
+OpenFolder
+"Відкрити теку"
+End
+
+BringReplay
+"Додати файл"
+End
+
+SendReplay
+"Завантажити файл"
+End
+
+ShowReplay
+"Показати в теці"
+End
+
+DeleteReplay
+"Видалити"
+End
+
+Counted
+"{0} ({1})"
+End
+
+DeleteReplayTitle
+"Видалити повтор?"
+End
+
+DeleteReplaysTitle
+"Видалити повтори ({0})?"
+End
+
+DeleteReplayMeaning
+"Повернути буде неможливо."
+End
+
+ReplayFaultMissing
+"Файлу немає"
+End
+
+ReplayFaultNotReplay
+"Це не повтор"
+End
+
+ReplayFaultNewer
+"Записано новішою версією гри"
+End
+
+ReplayFaultBroken
+"Файл пошкоджено"
+End
+
+// The player
+
+ReplayPlay
+"Пуск"
+End
+
+ReplayPause
+"Пауза"
+End
+
+ExitReplay
+"Вийти з повтору"
+End
+
+ReplayPlace
+"{0} з {1}"
+End
+
+ReturnCamera
+"Повернути камеру"
+End
+
+FollowBody
+"Стежити"
+End
+
+StopWatching
+"Припинити стежити"
+End
+
+TimeJump
+"Стрибок у часі"
+End
+
+// The editor
+
+ReplayStart
+"Почати звідси"
+End
+
+ReplayEnd
+"Закінчити тут"
+End
+
+ReplayName
+"Назва"
+End
+
+ReplayOwnName
+"Або своя"
+End
+
+ReplaySave
+"Зберегти"
+End
+
+ReplayNameTaken
+"Ця назва вже зайнята"
+End
+
+ReplayUnwritten
+"Не вдалося записати повтор"
+End
+
+// The glass of a fight's cone, a setting of quality
+
+Glass
+"Спотворення скла"
+End
+
+// The live game while a replay plays
+
+NoticeLiveFight
+"Твоя іскра в бою"
+End
+
+NoticeLivePassage
+"Твоя іскра перемістилася"
+End
+
+OpenFight
+"Відкрити бій"
+End

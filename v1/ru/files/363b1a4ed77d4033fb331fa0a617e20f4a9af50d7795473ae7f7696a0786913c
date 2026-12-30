@@ -1,0 +1,209 @@
+Version 1
+
+// Saving and loading replays: the deck, the menu, the doorway
+
+MenuSaveLoad
+"Сохранить / Загрузить"
+End
+
+SaveLoadTab
+"СОХРАНИТЬ / ЗАГРУЗИТЬ"
+End
+
+SaveLoadTitle
+"Сохранить / Загрузить"
+End
+
+MenuSaveReplay
+"Сохранить повтор"
+End
+
+MenuLoadReplay
+"Загрузить повтор"
+End
+
+SaveLocked
+"Войди, чтобы сохранить повтор"
+End
+
+SaveLastMinute
+"Последнюю минуту"
+End
+
+SaveLastFive
+"Последние 5 минут"
+End
+
+SaveLastHalfHour
+"Последние полчаса"
+End
+
+SaveChosen
+"Сохранить…"
+End
+
+ReplaySaved
+"Повтор сохранён как {0}"
+End
+
+// The list of replays
+
+ReplaysTab
+"ПОВТОРЫ"
+End
+
+ReplaysTitle
+"Повторы"
+End
+
+NoReplays
+"Повторов пока нет"
+End
+
+ReplayDetails
+"{0} · версия {1} · {2}"
+End
+
+WatchReplay
+"Смотреть"
+End
+
+EditReplay
+"Изменить"
+End
+
+OpenFolder
+"Открыть папку"
+End
+
+BringReplay
+"Добавить файл"
+End
+
+SendReplay
+"Скачать"
+End
+
+ShowReplay
+"Показать в папке"
+End
+
+DeleteReplay
+"Удалить"
+End
+
+Counted
+"{0} ({1})"
+End
+
+DeleteReplayTitle
+"Удалить повтор?"
+End
+
+DeleteReplaysTitle
+"Удалить повторы ({0})?"
+End
+
+DeleteReplayMeaning
+"Вернуть будет нельзя."
+End
+
+ReplayFaultMissing
+"Файла нет"
+End
+
+ReplayFaultNotReplay
+"Это не повтор"
+End
+
+ReplayFaultNewer
+"Записан более новой версией игры"
+End
+
+ReplayFaultBroken
+"Файл повреждён"
+End
+
+// The player
+
+ReplayPlay
+"Пуск"
+End
+
+ReplayPause
+"Пауза"
+End
+
+ExitReplay
+"Выйти из повтора"
+End
+
+ReplayPlace
+"{0} из {1}"
+End
+
+ReturnCamera
+"Вернуть камеру"
+End
+
+FollowBody
+"Следить"
+End
+
+StopWatching
+"Перестать следить"
+End
+
+TimeJump
+"Скачок во времени"
+End
+
+// The editor
+
+ReplayStart
+"Начать отсюда"
+End
+
+ReplayEnd
+"Закончить здесь"
+End
+
+ReplayName
+"Название"
+End
+
+ReplayOwnName
+"Или своё"
+End
+
+ReplaySave
+"Сохранить"
+End
+
+ReplayNameTaken
+"Это название занято"
+End
+
+ReplayUnwritten
+"Не удалось записать повтор"
+End
+
+// The glass of a fight's cone, a setting of quality
+
+Glass
+"Искажение стекла"
+End
+
+// The live game while a replay plays
+
+NoticeLiveFight
+"Твоя ЧИ в бою"
+End
+
+NoticeLivePassage
+"Твоя ЧИ переместилась"
+End
+
+OpenFight
+"Открыть бой"
+End

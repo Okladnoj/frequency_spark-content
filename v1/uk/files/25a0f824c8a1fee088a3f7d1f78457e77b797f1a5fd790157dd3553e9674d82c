@@ -1,0 +1,931 @@
+Version 1
+
+// The frame of every window
+
+Brand
+"FREQUENCY"
+End
+
+KeyEscape
+"Esc"
+End
+
+// The menu
+
+MenuTab
+"МЕНЮ"
+End
+
+MenuTitle
+"Меню"
+End
+
+Settings
+"Налаштування"
+End
+
+QuitGame
+"Вийти з гри"
+End
+
+// The veil of a lost connection
+
+ConnectionTab
+"ЗВ'ЯЗОК"
+End
+
+ConnectionLost
+"Зв'язок втрачено"
+End
+
+TryingAgain
+"Незабаром спробуємо знову"
+End
+
+Reconnecting
+"Перепідключаємося"
+End
+
+// The plaque of a voice on its way
+
+VoiceTitle
+"Голос · {0}"
+End
+
+VoiceMegabytes
+"{0:0.0} / {1:0.0} МБ"
+End
+
+VoiceNotFetched
+"Голос не завантажено — повторимо, щойно з'явиться мережа"
+End
+
+// The settings
+
+SettingsGeneral
+"ЗАГАЛЬНІ"
+End
+
+SettingsGraphics
+"ГРАФІКА"
+End
+
+SettingsSound
+"ЗВУК"
+End
+
+SettingsTitle
+"Налаштування"
+End
+
+Language
+"Мова"
+End
+
+Quality
+"Якість"
+End
+
+Low
+"Низька"
+End
+
+Medium
+"Середня"
+End
+
+High
+"Висока"
+End
+
+Custom
+"Своя"
+End
+
+Haze
+"Серпанок"
+End
+
+VerticalSync
+"Вертикальна синхронізація"
+End
+
+Glow
+"Світіння"
+End
+
+// The settings of sound
+
+Volume
+"Гучність"
+End
+
+BusMaster
+"Загальна"
+End
+
+BusUniverse
+"Всесвіт"
+End
+
+BusReplicas
+"Репліки"
+End
+
+BusInterface
+"Інтерфейс"
+End
+
+BusGame
+"Гра"
+End
+
+BusMusic
+"Музика"
+End
+
+Mute
+"Без звуку"
+End
+
+BackgroundSound
+"Звук у фоні"
+End
+
+BackgroundQuiet
+"Тихо"
+End
+
+BackgroundNone
+"Ні"
+End
+
+BackgroundUsual
+"Як зазвичай"
+End
+
+SpeechPace
+"Як часто звучать репліки"
+End
+
+Timbre
+"Звучання"
+End
+
+ThemeFifth
+"Квінта"
+End
+
+ThemeThird
+"Терція"
+End
+
+ThemeBeacon
+"Маяк"
+End
+
+// The access windows
+
+AccessTab
+"ДОСТУП ПІЛОТА"
+End
+
+SignInTitle
+"Вхід"
+End
+
+PlayAsGuest
+"Грати гостем"
+End
+
+ByEmail
+"Пошта"
+End
+
+SignInWithGoogle
+"Увійти через Google"
+End
+
+SignInWithApple
+"Увійти через Apple"
+End
+
+ContinueWithGoogle
+"Продовжити з Google"
+End
+
+ContinueWithApple
+"Продовжити з Apple"
+End
+
+EnterByNick
+"Увійти за ніком"
+End
+
+Nick
+"Нік"
+End
+
+Password
+"Пароль"
+End
+
+EmailTitle
+"Пошта"
+End
+
+Email
+"Пошта"
+End
+
+SignIn
+"Увійти"
+End
+
+CreateAccount
+"Створити акаунт"
+End
+
+SendReset
+"Надіслати лист для скидання"
+End
+
+VerifyTitle
+"Підтверди пошту"
+End
+
+FollowTheLink
+"Перейди за посиланням із листа й повертайся"
+End
+
+Confirmed
+"Пошту підтверджено"
+End
+
+SendAgain
+"Надіслати лист ще раз"
+End
+
+SignOut
+"Вийти"
+End
+
+SignOutAnyway
+"Однаково вийти"
+End
+
+SignOutTitle
+"Вийти з гостьового профілю?"
+End
+
+GuestLost
+"Гість без ніка й пароля зникне назавжди"
+End
+
+Cancel
+"Скасувати"
+End
+
+// The status line of the access windows
+
+NoteEntering
+"Входимо"
+End
+
+NoteSending
+"Надсилаємо"
+End
+
+NoteResetSent
+"Лист для скидання вже в дорозі"
+End
+
+NoteLetterSent
+"Лист уже в дорозі"
+End
+
+NoteUnreachable
+"Сервер недоступний"
+End
+
+NoteEmailTaken
+"На цю пошту вже є акаунт"
+End
+
+NoteAccountTaken
+"У цього акаунта вже є свій профіль"
+End
+
+NoteCancelled
+"Вхід скасовано"
+End
+
+NoteWrongCredentials
+"Неправильна пошта, нік або пароль"
+End
+
+NoteWeakPassword
+"Пароль закороткий"
+End
+
+NoteUnverified
+"Пошту ще не підтверджено"
+End
+
+NoteTooManyAttempts
+"Забагато спроб, зачекай трохи"
+End
+
+NoteDisabled
+"Цей акаунт вимкнено"
+End
+
+NoteSignInAgain
+"Увійди знову"
+End
+
+NoteBusy
+"Світ зайнятий, спробуй ще раз"
+End
+
+NotePasswordSet
+"Пароль задано"
+End
+
+NoteLinked
+"Прив'язано: підтверди лист, щоб входити через пошту"
+End
+
+NoteLinkedAccount
+"Прив'язано"
+End
+
+BrowserReturn
+"Вхід виконано. Можна закрити цю вкладку й повернутися у Frequency"
+End
+
+NoteRenamed
+"Перейменовано"
+End
+
+NoteTwinkMade
+"Твінк створено"
+End
+
+// Under a field
+
+FieldEmpty
+"Заповни це поле"
+End
+
+PasswordsDiffer
+"Паролі не збігаються"
+End
+
+// The profile
+
+MenuProfile
+"Профіль"
+End
+
+ProfileTab
+"ПРОФІЛЬ"
+End
+
+ProfileTitle
+"Профіль"
+End
+
+Rename
+"Перейменувати"
+End
+
+Confirmation
+"Пароль ще раз"
+End
+
+SetPassword
+"Задати пароль"
+End
+
+LinkTitle
+"Прив'язати акаунт"
+End
+
+Link
+"Прив'язати"
+End
+
+Twinks
+"Твінки"
+End
+
+// The twinks
+
+TwinksTab
+"ТВІНКИ"
+End
+
+TwinksTitle
+"Твінки"
+End
+
+NewTwink
+"+ Новий твінк"
+End
+
+Random
+"Випадковий"
+End
+
+MakeTwink
+"Створити твінк"
+End
+
+// The notices over every window
+
+ClearAll
+"Очистити все"
+End
+
+Earlier
+"‹"
+End
+
+Later
+"›"
+End
+
+RemoveNotice
+"×"
+End
+
+NoticesMark
+"!"
+End
+
+// The helm
+
+Trucker
+"ВОДІЙ"
+End
+
+YoYo
+"ЙО-ЙО"
+End
+
+Brick
+"ЦЕГЛИНА"
+End
+
+// The deck
+
+CaptureLocked
+"Щоб захопити тіло, вибери його у своєму вузлі або в дочірньому"
+End
+
+ShapeLocked
+"Форма налаштовується вдома, поза боєм"
+End
+
+// The line of frames and ping in the corner
+
+NetLine
+"[{0}] - [{1}мс - {2}]"
+End
+
+NetLineUnheard
+"[{0}] - [—]"
+End
+
+// The question at the green edge
+
+EdgeTab
+"МЕЖА ЗОНИ"
+End
+
+SkipTutorial
+"Пропустити навчання?"
+End
+
+TooWeakToLeave
+"Поки не вистачає сил покинути зелену зону"
+End
+
+SetUpThenFinish
+"Налаштувати іскру й завершити"
+End
+
+SetUp
+"Налаштувати іскру"
+End
+
+FinishWithoutSettingUp
+"Завершити без налаштування"
+End
+
+KeepLearning
+"Продовжити навчання"
+End
+
+BackIntoGreen
+"Назад у зелену зону"
+End
+
+// The shape window
+
+ShapeTab
+"НАЛАШТУВАННЯ ІСКРИ"
+End
+
+RingTitle
+"КІЛЬЦЕ"
+End
+
+LimitName
+"R/{0}"
+End
+
+HarmonicName
+"H{0:00}"
+End
+
+Real
+"СПРАВЖНІЙ"
+End
+
+RealMeaning
+"Сила в бою"
+End
+
+Unspent
+"НЕРОЗПОДІЛЕНИЙ"
+End
+
+UnspentMeaning
+"Можна витратити"
+End
+
+Hidden
+"ПРИХОВАНИЙ"
+End
+
+HiddenMeaning
+"Вкладено у фазу"
+End
+
+Live
+"Зміни діють одразу"
+End
+
+Done
+"Готово"
+End
+
+Unlock
+"Відкр. H{0:00}"
+End
+
+OpeningPrice
+"Ціна відкриття"
+End
+
+Need
+"Потрібно {0}"
+End
+
+HarmonicPotential
+"ПОТЕНЦІАЛ ГАРМОНІКИ"
+End
+
+Cap
+"Межа {0}"
+End
+
+PhaseCaption
+"ФАЗА, °"
+End
+
+PerPotential
+"ЗА 1.00"
+End
+
+PerDegree
+"ЗА 1°"
+End
+
+Available
+"ДОСТУПНО"
+End
+
+Range
+"{0}  …  {1}"
+End
+
+ExceedsMaximum
+"{0} більше за максимум {1}"
+End
+
+BelowMinimum
+"{0} менше за мінімум {1}"
+End
+
+NotANumber
+"Це не число"
+End
+
+ToClose
+"Щоб закрити H{0:00}, поверни фазу до 0°"
+End
+
+HarmonicClosed
+"H{0:00} закрито   ·   +{1} до нерозподіленого"
+End
+
+RemoveTitle
+"Видалити H{0:00}?"
+End
+
+RemoveMeaning
+"Її амплітуда, фаза й ціна відкриття повернуться до нерозподіленого потенціалу"
+End
+
+Remove
+"Видалити"
+End
+
+// The fight
+
+ChallengeKey
+"ПРОБІЛ"
+End
+
+ChallengeCaption
+"БІЙ"
+End
+
+FightTab
+"БІЙ"
+End
+
+Challenger
+"ВИКЛИКАЄ"
+End
+
+Challenged
+"ВИКЛИКАНИЙ"
+End
+
+FighterYou
+"ТИ"
+End
+
+FighterFarm
+"ФАРМ-БОТ"
+End
+
+FighterEcho
+"ЕХО"
+End
+
+NameOnSide
+"{0}   ·   {1}"
+End
+
+AcceptFight
+"Прийняти бій"
+End
+
+RetreatFight
+"Відступити — на кону половина"
+End
+
+AcceptedByDefault
+"Коли час вийде, бій буде прийнято"
+End
+
+FightAccepted
+"Прийнято: бій почнеться, коли вийде час"
+End
+
+FightRetreating
+"Відступаємо: на кону половина іскри"
+End
+
+Victory
+"Перемога"
+End
+
+VictoryMeaning
+"Іскра збирається цілою, а здобич іде до нерозподіленого"
+End
+
+Defeat
+"Поразка"
+End
+
+DefeatMeaning
+"Лишилася чверть: удома, за зачиненою брамою"
+End
+
+FightDraw
+"Нічия"
+End
+
+FightDrawMeaning
+"Ніщо не переходить із рук у руки: обидва вдома, брама зачинена вдесятеро довше"
+End
+
+Escaped
+"Втеча вдалася"
+End
+
+EscapedMeaning
+"Половина була на кону, віддано чверть: на час невразливість"
+End
+
+BrokeThrough
+"Прорив"
+End
+
+BrokeThroughMeaning
+"Пропалено половину втікача: чверть її — твоя"
+End
+
+BothRetreated
+"Обидва відступили"
+End
+
+BothRetreatedMeaning
+"Нічого не розмоталося: той, хто викликав, платить восьму частину"
+End
+
+Forfeit
+"Бій не відбувся"
+End
+
+ForfeitMeaning
+"Суперник пішов: ніщо не переходить із рук у руки"
+End
+
+RoundOf
+"РАУНД {0} / {1}"
+End
+
+Pace
+"×{0}"
+End
+
+Skip
+"Пропустити"
+End
+
+Returning
+"Повертаємося на поле"
+End
+
+// The tutorial's guide
+
+GuideTurnWorld
+"Поверни світ — відчуй об'єм."
+End
+
+GuideZoomOut
+"Віддали камеру, щоб побачити всю зелену зону, — це твій дім."
+End
+
+GuidePickBot
+"Це слабкий бот. Вибери його."
+End
+
+GuideCapture
+"Увімкни автозахоплення — автопілот сам наздожене ціль."
+End
+
+GuideChase
+"Автопілот тримає кермо. Дивись унизу, якою ручкою він править орбіту."
+End
+
+GuideChaseSize
+"Розмір — наскільки далеко від ядра проходить орбіта."
+End
+
+GuideChaseStretch
+"Витягнутість — наскільки орбіта сплюснута."
+End
+
+GuideChaseApsides
+"Поворот — куди дивиться довга вісь орбіти."
+End
+
+GuideChaseTilt
+"Нахил — площина орбіти повертається навколо лінії від ядра до іскри."
+End
+
+GuideChasePace
+"Ривок — швидше чи повільніше по орбіті, поки є заряд."
+End
+
+GuideAskFight
+"Ціль у досяжності. Виклич її на бій."
+End
+
+GuideAcceptFight
+"Прийми бій."
+End
+
+GuideBurned
+"Гармоніки згоряли по черзі — у кого більше справжнього потенціалу, той і переміг."
+End
+
+GuideEarned
+"Виграш прийшов нерозподіленим потенціалом. Він ще не твоя сила — його треба вкласти у форму."
+End
+
+GuideVanished
+"Бот зник."
+End
+
+GuideOpenShape
+"Відкрий налаштування іскри."
+End
+
+GuideRaiseAmplitude
+"Збільш амплітуду гармоніки — так нерозподілений потенціал стає справжнім."
+End
+
+GuideCloseShape
+"Готово. Закрий налаштування."
+End
+
+GuideMissing
+"Щоб вийти із зеленої зони, потрібно ще {0} потенціалу. Перемагай ботів і вкладай виграш у форму."
+End
+
+GuideReady
+"Тепер ти можеш вийти за межі зеленої зони."
+End
+
+GuideLeftGreen
+"Ти поза зеленою зоною. Тут небезпечно: напасти можуть і боти, і інші гравці."
+End
+
+GuideTierOne
+"Ти в першому тірі. Боти сильніші з кожним тіром, а налаштовувати іскру можна лише вдома. Додому веде знак дому — або падіння в ядро, червону область у центрі будь-якого тіру: опинишся у своїй зеленій зоні одразу й без штрафу, там тебе ніхто не дістане і можна спокійно вкласти зароблений потенціал."
+End
+
+GuideReturnHome
+"Гайд починається вдома, у зеленій зоні. Автопілот спрямує іскру в ядро — падіння в ядро повертає додому без штрафу."
+End
+
+GuideDiving
+"Автопілот веде іскру в ядро."
+End
+
+GuideFlyHome
+"Летіти додому"
+End
+
+GuideOk
+"ОК"
+End
+
+GuideEnd
+"Завершити гайд"
+End
+
+GuideEndTitle
+"Завершити гайд?"
+End
+
+GuideEndMeaning
+"Навчання буде позначено пройденим, і гайд більше не вестиме тебе сам. Повернути його можна кнопкою допомоги вгорі праворуч."
+End
+
+GuideEndConfirm
+"Завершити"
+End
+
+StartGuide
+"Почати навчання"
+End
+
+HowToPlayTab
+"ЯК ГРАТИ"
+End
+
+HowToPlayTitle
+"Як грати"
+End
+
+AboutTab
+"ПРО ГРУ"
+End
+
+AboutTitle
+"Про гру"
+End
+
+ComingSoon
+"Незабаром"
+End

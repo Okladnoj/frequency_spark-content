@@ -1,0 +1,931 @@
+Version 1
+
+// The frame of every window
+
+Brand
+"FREQUENCY"
+End
+
+KeyEscape
+"Échap"
+End
+
+// The menu
+
+MenuTab
+"MENU"
+End
+
+MenuTitle
+"Menu"
+End
+
+Settings
+"Paramètres"
+End
+
+QuitGame
+"Quitter le jeu"
+End
+
+// The veil of a lost connection
+
+ConnectionTab
+"CONNEXION"
+End
+
+ConnectionLost
+"Connexion perdue"
+End
+
+TryingAgain
+"Nouvel essai dans un instant"
+End
+
+Reconnecting
+"Reconnexion"
+End
+
+// The plaque of a voice on its way
+
+VoiceTitle
+"Voix · {0}"
+End
+
+VoiceMegabytes
+"{0:0.0} / {1:0.0} Mo"
+End
+
+VoiceNotFetched
+"Voix non téléchargée — nouvel essai dès le retour du réseau"
+End
+
+// The settings
+
+SettingsGeneral
+"GÉNÉRAL"
+End
+
+SettingsGraphics
+"GRAPHISMES"
+End
+
+SettingsSound
+"SON"
+End
+
+SettingsTitle
+"Paramètres"
+End
+
+Language
+"Langue"
+End
+
+Quality
+"Qualité"
+End
+
+Low
+"Basse"
+End
+
+Medium
+"Moyenne"
+End
+
+High
+"Haute"
+End
+
+Custom
+"Personnalisée"
+End
+
+Haze
+"Brume"
+End
+
+VerticalSync
+"Synchronisation verticale"
+End
+
+Glow
+"Lueur"
+End
+
+// The settings of sound
+
+Volume
+"Volume"
+End
+
+BusMaster
+"Général"
+End
+
+BusUniverse
+"Univers"
+End
+
+BusReplicas
+"Répliques"
+End
+
+BusInterface
+"Interface"
+End
+
+BusGame
+"Jeu"
+End
+
+BusMusic
+"Musique"
+End
+
+Mute
+"Muet"
+End
+
+BackgroundSound
+"Son en arrière-plan"
+End
+
+BackgroundQuiet
+"Faible"
+End
+
+BackgroundNone
+"Aucun"
+End
+
+BackgroundUsual
+"Comme d'habitude"
+End
+
+SpeechPace
+"Fréquence des répliques"
+End
+
+Timbre
+"Timbre"
+End
+
+ThemeFifth
+"Quinte"
+End
+
+ThemeThird
+"Tierce"
+End
+
+ThemeBeacon
+"Phare"
+End
+
+// The access windows
+
+AccessTab
+"ACCÈS PILOTE"
+End
+
+SignInTitle
+"Connexion"
+End
+
+PlayAsGuest
+"Jouer en invité"
+End
+
+ByEmail
+"E-mail"
+End
+
+SignInWithGoogle
+"Se connecter avec Google"
+End
+
+SignInWithApple
+"Se connecter avec Apple"
+End
+
+ContinueWithGoogle
+"Continuer avec Google"
+End
+
+ContinueWithApple
+"Continuer avec Apple"
+End
+
+EnterByNick
+"Entrer par pseudo"
+End
+
+Nick
+"Pseudo"
+End
+
+Password
+"Mot de passe"
+End
+
+EmailTitle
+"E-mail"
+End
+
+Email
+"E-mail"
+End
+
+SignIn
+"Se connecter"
+End
+
+CreateAccount
+"Créer un compte"
+End
+
+SendReset
+"Envoyer un e-mail de réinitialisation"
+End
+
+VerifyTitle
+"Confirme ton e-mail"
+End
+
+FollowTheLink
+"Suis le lien de l'e-mail, puis reviens"
+End
+
+Confirmed
+"C'est confirmé"
+End
+
+SendAgain
+"Renvoyer l'e-mail"
+End
+
+SignOut
+"Se déconnecter"
+End
+
+SignOutAnyway
+"Se déconnecter quand même"
+End
+
+SignOutTitle
+"Déconnecter l'invité ?"
+End
+
+GuestLost
+"Un invité sans pseudo ni mot de passe est perdu pour de bon"
+End
+
+Cancel
+"Annuler"
+End
+
+// The status line of the access windows
+
+NoteEntering
+"Connexion en cours"
+End
+
+NoteSending
+"Envoi en cours"
+End
+
+NoteResetSent
+"L'e-mail de réinitialisation est en route"
+End
+
+NoteLetterSent
+"L'e-mail est en route"
+End
+
+NoteUnreachable
+"Le serveur est injoignable"
+End
+
+NoteEmailTaken
+"Cet e-mail a déjà un compte"
+End
+
+NoteAccountTaken
+"Ce compte a déjà son propre profil"
+End
+
+NoteCancelled
+"Connexion annulée"
+End
+
+NoteWrongCredentials
+"E-mail, pseudo ou mot de passe incorrect"
+End
+
+NoteWeakPassword
+"Le mot de passe est trop court"
+End
+
+NoteUnverified
+"L'e-mail n'est pas encore confirmé"
+End
+
+NoteTooManyAttempts
+"Trop d'essais, patiente un peu"
+End
+
+NoteDisabled
+"Ce compte est désactivé"
+End
+
+NoteSignInAgain
+"Reconnecte-toi"
+End
+
+NoteBusy
+"Le monde est occupé, réessaie"
+End
+
+NotePasswordSet
+"Le mot de passe est défini"
+End
+
+NoteLinked
+"Lié : confirme l'e-mail pour te connecter par e-mail"
+End
+
+NoteLinkedAccount
+"Lié"
+End
+
+BrowserReturn
+"Connecté. Tu peux fermer cet onglet et revenir à Frequency"
+End
+
+NoteRenamed
+"Renommé"
+End
+
+NoteTwinkMade
+"Le reroll est créé"
+End
+
+// Under a field
+
+FieldEmpty
+"Remplis ce champ"
+End
+
+PasswordsDiffer
+"Les mots de passe diffèrent"
+End
+
+// The profile
+
+MenuProfile
+"Profil"
+End
+
+ProfileTab
+"PROFIL"
+End
+
+ProfileTitle
+"Profil"
+End
+
+Rename
+"Renommer"
+End
+
+Confirmation
+"Encore le mot de passe"
+End
+
+SetPassword
+"Définir le mot de passe"
+End
+
+LinkTitle
+"Lier un compte"
+End
+
+Link
+"Lier"
+End
+
+Twinks
+"Rerolls"
+End
+
+// The twinks
+
+TwinksTab
+"REROLLS"
+End
+
+TwinksTitle
+"Rerolls"
+End
+
+NewTwink
+"+ Nouveau reroll"
+End
+
+Random
+"Au hasard"
+End
+
+MakeTwink
+"Créer le reroll"
+End
+
+// The notices over every window
+
+ClearAll
+"Tout effacer"
+End
+
+Earlier
+"‹"
+End
+
+Later
+"›"
+End
+
+RemoveNotice
+"×"
+End
+
+NoticesMark
+"!"
+End
+
+// The helm
+
+Trucker
+"ROUTIER"
+End
+
+YoYo
+"YO-YO"
+End
+
+Brick
+"BRIQUE"
+End
+
+// The deck
+
+CaptureLocked
+"Pour capturer un corps, choisis-le dans ton nœud ou dans un nœud enfant"
+End
+
+ShapeLocked
+"La forme se règle à la maison, hors combat"
+End
+
+// The line of frames and ping in the corner
+
+NetLine
+"[{0}] - [{1}ms - {2}]"
+End
+
+NetLineUnheard
+"[{0}] - [—]"
+End
+
+// The question at the green edge
+
+EdgeTab
+"BORD DE ZONE"
+End
+
+SkipTutorial
+"Passer le tutoriel ?"
+End
+
+TooWeakToLeave
+"Pas encore assez de force pour quitter la zone verte"
+End
+
+SetUpThenFinish
+"Régler l'étincelle, puis terminer"
+End
+
+SetUp
+"Régler l'étincelle"
+End
+
+FinishWithoutSettingUp
+"Terminer sans régler"
+End
+
+KeepLearning
+"Continuer à apprendre"
+End
+
+BackIntoGreen
+"Retour dans la zone verte"
+End
+
+// The shape window
+
+ShapeTab
+"RÉGLER L'ÉTINCELLE"
+End
+
+RingTitle
+"ANNEAU"
+End
+
+LimitName
+"R/{0}"
+End
+
+HarmonicName
+"H{0:00}"
+End
+
+Real
+"RÉEL"
+End
+
+RealMeaning
+"Force au combat"
+End
+
+Unspent
+"NON RÉPARTI"
+End
+
+UnspentMeaning
+"Disponible à dépenser"
+End
+
+Hidden
+"CACHÉ"
+End
+
+HiddenMeaning
+"Investi dans la phase"
+End
+
+Live
+"Les changements s'appliquent aussitôt"
+End
+
+Done
+"Terminé"
+End
+
+Unlock
+"Débloq. H{0:00}"
+End
+
+OpeningPrice
+"Prix d'ouverture"
+End
+
+Need
+"Il faut {0}"
+End
+
+HarmonicPotential
+"POTENTIEL DE L'HARMONIQUE"
+End
+
+Cap
+"Plafond {0}"
+End
+
+PhaseCaption
+"PHASE, °"
+End
+
+PerPotential
+"PAR 1.00"
+End
+
+PerDegree
+"PAR 1°"
+End
+
+Available
+"DISPONIBLE"
+End
+
+Range
+"{0}  …  {1}"
+End
+
+ExceedsMaximum
+"{0} dépasse le maximum {1}"
+End
+
+BelowMinimum
+"{0} est sous le minimum {1}"
+End
+
+NotANumber
+"Ce n'est pas un nombre"
+End
+
+ToClose
+"Mets la phase à 0° pour fermer H{0:00}"
+End
+
+HarmonicClosed
+"H{0:00} fermée   ·   +{1} au non réparti"
+End
+
+RemoveTitle
+"Retirer H{0:00} ?"
+End
+
+RemoveMeaning
+"Son amplitude, sa phase et son prix d'ouverture retournent au potentiel non réparti"
+End
+
+Remove
+"Retirer"
+End
+
+// The fight
+
+ChallengeKey
+"ESPACE"
+End
+
+ChallengeCaption
+"COMBAT"
+End
+
+FightTab
+"COMBAT"
+End
+
+Challenger
+"CHALLENGER"
+End
+
+Challenged
+"DÉFIÉ"
+End
+
+FighterYou
+"TOI"
+End
+
+FighterFarm
+"BOT DE FARM"
+End
+
+FighterEcho
+"ÉCHO"
+End
+
+NameOnSide
+"{0}   ·   {1}"
+End
+
+AcceptFight
+"Accepter le combat"
+End
+
+RetreatFight
+"Reculer — la moitié en jeu"
+End
+
+AcceptedByDefault
+"Le combat est accepté quand le temps est écoulé"
+End
+
+FightAccepted
+"Accepté : le combat commence quand le temps est écoulé"
+End
+
+FightRetreating
+"Repli : la moitié de l'étincelle est en jeu"
+End
+
+Victory
+"Victoire"
+End
+
+VictoryMeaning
+"L'étincelle se reforme entière, et le butin va au non réparti"
+End
+
+Defeat
+"Défaite"
+End
+
+DefeatMeaning
+"Il reste un quart : à la maison, derrière une porte fermée"
+End
+
+FightDraw
+"Match nul"
+End
+
+FightDrawMeaning
+"Rien ne change de mains : les deux rentrent, la porte fermée dix fois plus longtemps"
+End
+
+Escaped
+"Fuite réussie"
+End
+
+EscapedMeaning
+"La moitié était en jeu, un quart est payé : immunité pour un temps"
+End
+
+BrokeThrough
+"Percée"
+End
+
+BrokeThroughMeaning
+"La moitié du fuyard a brûlé : un quart est à toi"
+End
+
+BothRetreated
+"Repli des deux côtés"
+End
+
+BothRetreatedMeaning
+"Rien ne s'est déroulé : le challenger paie un huitième"
+End
+
+Forfeit
+"Forfait"
+End
+
+ForfeitMeaning
+"L'adversaire est parti : rien ne change de mains"
+End
+
+RoundOf
+"MANCHE {0} / {1}"
+End
+
+Pace
+"×{0}"
+End
+
+Skip
+"Passer"
+End
+
+Returning
+"Retour sur le terrain"
+End
+
+// The tutorial's guide
+
+GuideTurnWorld
+"Fais tourner le monde — sens sa profondeur."
+End
+
+GuideZoomOut
+"Dézoome pour voir toute la zone verte — c'est ta maison."
+End
+
+GuidePickBot
+"C'est un bot faible. Sélectionne-le."
+End
+
+GuideCapture
+"Active la capture auto — le pilote automatique rattrapera la cible tout seul."
+End
+
+GuideChase
+"Le pilote automatique tient la barre. Regarde en bas avec quelle poignée il corrige l'orbite."
+End
+
+GuideChaseSize
+"Taille — à quelle distance du noyau passe l'orbite."
+End
+
+GuideChaseStretch
+"Étirement — à quel point l'orbite est aplatie."
+End
+
+GuideChaseApsides
+"Apsides — où pointe le grand axe de l'orbite."
+End
+
+GuideChaseTilt
+"Inclinaison — le plan de l'orbite tourne autour de la ligne qui va du noyau à l'étincelle."
+End
+
+GuideChasePace
+"Sprint — plus vite ou plus lentement sur l'orbite, tant qu'il reste de la charge."
+End
+
+GuideAskFight
+"La cible est à portée. Défie-la."
+End
+
+GuideAcceptFight
+"Accepte le combat."
+End
+
+GuideBurned
+"Les harmoniques ont brûlé une à une — celui qui avait le plus de potentiel réel a gagné."
+End
+
+GuideEarned
+"Le gain est arrivé sous forme de potentiel non réparti. Ce n'est pas encore ta force — investis-le dans la forme."
+End
+
+GuideVanished
+"Le bot a disparu."
+End
+
+GuideOpenShape
+"Ouvre le réglage de l'étincelle."
+End
+
+GuideRaiseAmplitude
+"Augmente l'amplitude d'une harmonique — c'est ainsi que le potentiel non réparti devient réel."
+End
+
+GuideCloseShape
+"C'est fait. Ferme le réglage."
+End
+
+GuideMissing
+"Pour quitter la zone verte, il te faut encore {0} de potentiel. Bats des bots et investis tes gains dans la forme."
+End
+
+GuideReady
+"Tu peux maintenant quitter la zone verte."
+End
+
+GuideLeftGreen
+"Tu es hors de la zone verte. Ici, ce n'est pas sûr : les bots comme les autres joueurs peuvent t'attaquer."
+End
+
+GuideTierOne
+"Tu es au palier 1. Les bots se renforcent à chaque palier, et l'étincelle ne se règle qu'à la maison. Le signe de la maison y mène — ou une chute dans le noyau, la zone rouge au centre de chaque palier : tu te retrouves aussitôt dans ta zone verte, sans pénalité, là où personne ne peut t'atteindre et où tu peux investir tranquillement ce que tu as gagné."
+End
+
+GuideReturnHome
+"Le guide commence à la maison, dans la zone verte. Le pilote automatique va conduire l'étincelle dans le noyau — une chute dans le noyau ramène à la maison sans pénalité."
+End
+
+GuideDiving
+"Le pilote automatique conduit l'étincelle dans le noyau."
+End
+
+GuideFlyHome
+"Rentrer à la maison"
+End
+
+GuideOk
+"OK"
+End
+
+GuideEnd
+"Terminer le guide"
+End
+
+GuideEndTitle
+"Terminer le guide ?"
+End
+
+GuideEndMeaning
+"Le tutoriel sera marqué comme terminé, et le guide ne te conduira plus. Le bouton d'aide en haut à droite le fait revenir."
+End
+
+GuideEndConfirm
+"Terminer"
+End
+
+StartGuide
+"Lancer le tutoriel"
+End
+
+HowToPlayTab
+"COMMENT JOUER"
+End
+
+HowToPlayTitle
+"Comment jouer"
+End
+
+AboutTab
+"À PROPOS"
+End
+
+AboutTitle
+"À propos"
+End
+
+ComingSoon
+"Bientôt"
+End
