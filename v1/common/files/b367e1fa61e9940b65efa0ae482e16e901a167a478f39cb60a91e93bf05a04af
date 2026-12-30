@@ -1,0 +1,1700 @@
+Version 1
+
+// The replicas: one line a label, voiced under Content/<language>/voice/<label>.
+// Which category says a replica lives in Content/common/speech/categories.json.
+
+ReplicaFourierHeat
+"Fourier came up with breaking signals down into sine waves while he was studying how heat spreads."
+End
+
+ReplicaEarthSizedDish
+"Antennas on different continents listen to the sky as a single dish the size of the Earth. That's how the shadow of a black hole was captured."
+End
+
+ReplicaEtherNotFound
+"For years people searched for the ether that light was supposed to ripple in. In 1887, Michelson and Morley's experiment found no sign of it."
+End
+
+ReplicaMaxwellLightSpeed
+"Maxwell calculated the speed of electromagnetic waves and got the speed of light. That's how he understood what light is."
+End
+
+ReplicaLawMaxwellFour
+"Heaviside boiled Maxwell's twenty equations down to four."
+End
+
+ReplicaAskWhoWroteFour
+"Who wrote Maxwell's equations the way they are taught today?"
+End
+
+ReplicaMaxwellTwenty
+"Maxwell had twenty equations with twenty unknowns."
+End
+
+ReplicaHeavisideDropout
+"Maxwell's equations were put into the familiar four lines by Heaviside — a self-taught man who left school at sixteen."
+End
+
+ReplicaHeavisideQuarrels
+"Heaviside could simplify Maxwell's equations, but not people. He quarrelled with them all his life."
+End
+
+ReplicaAskWhoMeasuredLight
+"Who was the first to measure the speed of light — and how?"
+End
+
+ReplicaLightDefinesMetre
+"The speed of light is no longer measured: since 1983, it has defined the metre."
+End
+
+ReplicaRoemerJupiter
+"Rømer made the first estimate of the speed of light in 1676 — by timing how late the eclipses of one of Jupiter's moons arrived."
+End
+
+ReplicaKotelnikovFirst
+"Kotelnikov proved the sampling theorem in 1933. In the West it is linked to Shannon, who published it in 1949."
+End
+
+ReplicaShannonNoRecipe
+"Shannon proved that error-free transmission is possible, but didn't say how. The hunt for codes close to his limit took almost half a century."
+End
+
+ReplicaJohnsonNyquist
+"Thermal noise was discovered by Johnson and explained by Nyquist — both of them worked at Bell Labs."
+End
+
+ReplicaDopplerTrumpeters
+"Doppler's idea was tested with trumpeters on a train — near Utrecht, in 1845."
+End
+
+ReplicaOerstedLecture
+"Ørsted said he found the link between current and magnetism right in the middle of a lecture: he switched on the current, and the compass needle turned away."
+End
+
+ReplicaAmpereWeeks
+"Mere weeks after Ørsted, Ampère was already deriving laws for currents."
+End
+
+ReplicaSchumannPredicted
+"Schumann predicted the ringing of the Earth in 1952, but it was only heard in 1960."
+End
+
+ReplicaPopovStormReceiver
+"On 7 May 1895, Popov demonstrated a receiver that could hear a thunderstorm."
+End
+
+ReplicaLodgeOxford
+"In 1894, Oliver Lodge sent a signal without wires at a public lecture in Oxford."
+End
+
+ReplicaBoseMillimetre
+"In 1895, Bose in Calcutta was working with millimetre waves."
+End
+
+ReplicaMarconiPatentVoid
+"In 1943, the US Supreme Court struck down part of Marconi's key patent. Tesla had died about half a year before the ruling."
+End
+
+ReplicaFessendenChristmas
+"They say that on Christmas Eve 1906, Fessenden put a violin and a reading from the Gospel on the air."
+End
+
+ReplicaDeForestGas
+"Lee de Forest believed his tube needed gas inside. It worked best without it."
+End
+
+ReplicaReberBackyard
+"Grote Reber built the first dish radio telescope in his own backyard."
+End
+
+ReplicaShannonOnePaper
+"In 1948, with a single paper, Shannon founded information theory."
+End
+
+ReplicaLamarrAntheil
+"Actress Hedy Lamarr and composer George Antheil patented frequency hopping — across eighty-eight frequencies, as many as the keys on a piano."
+End
+
+ReplicaFeynmanMaxwell
+"\"The most significant event of the nineteenth century will be judged as Maxwell's discovery of the laws of electrodynamics.\""
+End
+
+ReplicaHertzNoUse
+"Hertz, on the use of his waves: \"It's of no use whatsoever. This is just an experiment that proves Maestro Maxwell was right.\""
+End
+
+ReplicaAskModemHiss
+"Why did a modem hiss before it connected?"
+End
+
+ReplicaModemHiss
+"A modem hissed to probe the line and choose a speed to suit its noise."
+End
+
+ReplicaTelegraphNeedles
+"The first electric telegraphs showed letters by deflecting needles."
+End
+
+ReplicaLawQuarterWave
+"A quarter of a wavelength is the classic length for an antenna."
+End
+
+ReplicaAskFmAntenna
+"How long is an antenna for FM?"
+End
+
+ReplicaFmAntennaLength
+"For FM at a hundred megahertz, a quarter wave is seventy-five centimetres."
+End
+
+ReplicaWifiAntennaLength
+"A Wi-Fi antenna is about three centimetres long."
+End
+
+ReplicaAskMoonTalk
+"Can you hold a conversation by way of the Moon?"
+End
+
+ReplicaMoonbounce
+"Radio amateurs bounce signals off the Moon and talk to each other that way."
+End
+
+ReplicaPopovHertzWords
+"They say Popov's first radiogram was the words \"Heinrich Hertz\"."
+End
+
+ReplicaMorseWrought
+"Morse sent the first telegram between Washington and Baltimore: \"What hath God wrought!\""
+End
+
+ReplicaWifiNotAcronym
+"Wi-Fi isn't short for anything. The name was made up by marketers."
+End
+
+ReplicaShannonProblem
+"\"The fundamental problem of communication is that of reproducing at one point, either exactly or approximately, a message selected at another point.\""
+End
+
+ReplicaEtherStillAdds
+"Everything that has ever gone out on the air is still adding up somewhere."
+End
+
+ReplicaSilenceAntiphase
+"Sometimes it feels as if the silence around me is someone very loud, in antiphase."
+End
+
+ReplicaFirstBroadcastFlies
+"Our first broadcast is still flying, fainter than a whisper. And maybe someone has leaned in to listen."
+End
+
+ReplicaAreciboMessage
+"In 1974, Arecibo sent a message of one thousand six hundred and seventy-nine bits towards the cluster M13. It will take about twenty-five thousand years to arrive."
+End
+
+ReplicaShannonUselessMachine
+"Shannon built a machine whose only job is to switch itself off."
+End
+
+ReplicaOverAndOut
+"\"Over\" and \"out\" in one breath — you only hear that in films."
+End
+
+ReplicaSeventyThree
+"Seventy-three: best regards. Eighty-eight: love and kisses."
+End
+
+ReplicaWhiteNoise
+"White noise is every frequency at once, each with the same power."
+End
+
+ReplicaAskInterference
+"If waves don't get in each other's way, where does interference come from?"
+End
+
+ReplicaReceiverCantSplit
+"Waves don't get in each other's way. They get in the way of a receiver that can't tell them apart."
+End
+
+ReplicaAskLightDelay
+"If the speed of light is about three hundred thousand kilometres a second, why is there such a delay in radio contact?"
+End
+
+ReplicaAskMarsReply
+"How long do you wait for an answer from Mars?"
+End
+
+ReplicaGeoHalfSecond
+"Through a geostationary satellite, the other person's answer comes half a second later."
+End
+
+ReplicaDelayNotDistance
+"It isn't just the kilometres that add up to the delay: the signal is compressed, held in buffers and passed through dozens of nodes."
+End
+
+ReplicaMarsMinutes
+"A signal from Mars takes three to twenty-two minutes — one way."
+End
+
+ReplicaNowThen
+"I say \"now\", and what reaches you is \"then\"."
+End
+
+ReplicaAskSubmarine
+"How do you get through to a submarine?"
+End
+
+ReplicaSeawaterDeafens
+"Seawater smothers radio. Very long waves get down the deepest."
+End
+
+ReplicaSubmarineWire
+"To talk to submarines, they strung wire antennas tens of kilometres long."
+End
+
+ReplicaElfLetters
+"At extremely low frequencies, a message goes out at a few letters a minute."
+End
+
+ReplicaUnderwaterQuiet
+"Seawater conducts electricity, and radio dies in it. That's why it's so quiet underwater."
+End
+
+ReplicaNoiseAlwaysNear
+"Noise is always close by. The only question is how much meaning you can sneak past it."
+End
+
+ReplicaLawResistorHiss
+"Every resistor hisses."
+End
+
+ReplicaWideBandNoise
+"The wider a receiver's band, the more noise there is in it."
+End
+
+ReplicaNoiseRemained
+"I removed every source, and the noise remained. So it wasn't them."
+End
+
+ReplicaAskFlare
+"Why does radio go dead when there's a flare on the Sun?"
+End
+
+ReplicaFlareLowerLayer
+"A solar flare charges up the lowest layer of the ionosphere, and short waves drown in it."
+End
+
+ReplicaSunSneezed
+"The Sun sneezed — and half the planet went deaf."
+End
+
+ReplicaTwoSecondsSilence
+"Two and a half seconds of silence — and you're no longer sure anyone can hear you."
+End
+
+ReplicaSosNotAcronym
+"SOS isn't short for anything. It was chosen because it's easy to tap out: three dots, three dashes, three dots."
+End
+
+ReplicaTitanicCqdSos
+"The Titanic called for help with both the old CQD and the new SOS."
+End
+
+ReplicaSnowRelic
+"By a popular estimate, about one per cent of the \"snow\" on an old TV is the afterglow of the Big Bang."
+End
+
+ReplicaQrmQrn
+"QRM is interference made by people. QRN is made by nature."
+End
+
+ReplicaAskSatelliteTrip
+"How long does a signal take to reach a satellite and come back?"
+End
+
+ReplicaGeoQuarterSecond
+"A geostationary satellite is almost thirty-six thousand kilometres away. There and back takes a quarter of a second."
+End
+
+ReplicaFibreSlower
+"In optical fibre, light travels about a third slower than in a vacuum."
+End
+
+ReplicaEchoTenSeconds
+"The radio echo came back after ten seconds. Where was my signal all that time? And who was it with?"
+End
+
+ReplicaAskWifiWave
+"What is the wavelength of Wi-Fi?"
+End
+
+ReplicaWifiWave
+"Wi-Fi at two point four gigahertz has a wavelength of twelve and a half centimetres."
+End
+
+ReplicaAskPhoneAntenna
+"Why is the antenna in a phone so small?"
+End
+
+ReplicaPhoneAntenna
+"A phone works at gigahertz, so a few centimetres of antenna is enough for it."
+End
+
+ReplicaPhoneVoiceSamples
+"A voice on the phone is sampled eight thousand times a second."
+End
+
+ReplicaSkipAroundPlanet
+"A short wave hops between the Earth and the sky — that's how a signal travels around the planet."
+End
+
+ReplicaAskTelescopic
+"Why did old radios have pull-out antennas?"
+End
+
+ReplicaTelescopic
+"Pull out the antenna — and you've matched it to the station's wave."
+End
+
+ReplicaLawMoonEcho
+"A signal takes about two and a half seconds to reach the Moon and come back."
+End
+
+ReplicaArmstrongFm
+"Armstrong invented frequency modulation to get rid of the crackle on the air."
+End
+
+ReplicaBluetoothKing
+"Bluetooth is named after the Danish king Harald Bluetooth."
+End
+
+ReplicaRadioWatch
+"After the Titanic, ships were made to keep a radio watch around the clock."
+End
+
+ReplicaLongCat
+"\"The telegraph is a very, very long cat: you pull its tail in New York, and it meows in Los Angeles. Radio is the same — only there's no cat.\""
+End
+
+ReplicaRoger
+"\"Roger\" means \"received\": R for received."
+End
+
+ReplicaQsl
+"QSL — I confirm receipt."
+End
+
+ReplicaLawSuperposition
+"Waves don't get in each other's way — they add up."
+End
+
+ReplicaAskSignalsThroughYou
+"How many radio signals are passing through you right now?"
+End
+
+ReplicaSignalsThroughYou
+"Hundreds of signals are passing through you right now, and not one of them touches another."
+End
+
+ReplicaNoMedium
+"An electromagnetic wave needs no medium — it flies through a vacuum too."
+End
+
+ReplicaAskBlueSky
+"Why is the sky blue and the sunset red?"
+End
+
+ReplicaBlueScatter
+"Air scatters short waves more than long ones, and blue is scattered all over the sky."
+End
+
+ReplicaSunsetRed
+"At sunset, light passes through a thick layer of air: the blue is lost along the way, and the red gets through."
+End
+
+ReplicaHydrogenLine
+"Hydrogen sounds at twenty-one centimetres — that line is heard all across the Galaxy."
+End
+
+ReplicaHydrogenSky
+"If the eye could see at twenty-one centimetres, the sky would glow with hydrogen."
+End
+
+ReplicaAskCooledReceivers
+"Why are the receivers of radio telescopes cooled?"
+End
+
+ReplicaCooledReceivers
+"The receivers of radio telescopes are cooled almost to absolute zero, so that their own noise doesn't drown out the sky."
+End
+
+ReplicaCmbKelvin
+"The cosmic microwave background is the noise of the universe, at about two point seven kelvin."
+End
+
+ReplicaJanskyGalaxy
+"In 1932, Karl Jansky was looking for the source of some interference and heard the centre of the Galaxy."
+End
+
+ReplicaAskNoiseSines
+"Can noise be broken down into sine waves?"
+End
+
+ReplicaMicrowaveSpots
+"A microwave oven heats in spots: it's hot where the waves meet in phase. That's why the plate turns."
+End
+
+ReplicaPhaseOnWhom
+"Somewhere right now, hundreds of antennas have shifted their phase. I wonder who they're aiming at."
+End
+
+ReplicaAskSoapBubble
+"Why does a soap bubble shimmer?"
+End
+
+ReplicaSoapFilm
+"In the thin film of a soap bubble, some colours cancel themselves out, and others grow stronger."
+End
+
+ReplicaAskLightOctaves
+"How many octaves are there in visible light?"
+End
+
+ReplicaLightOneOctave
+"All of visible light fits into roughly one octave."
+End
+
+ReplicaSeeingMusic
+"If light is a note raised forty octaves, does that mean we see music?"
+End
+
+ReplicaAskRadioWall
+"Why does radio go through a wall, and light doesn't?"
+End
+
+ReplicaBrickTransparent
+"To a radio wave, brick is almost transparent; to light, it isn't. It comes down to the wavelength and the material."
+End
+
+ReplicaEtherBadlySearched
+"The luminiferous ether was never found. Maybe they didn't look hard enough?"
+End
+
+ReplicaSunlightMinutes
+"Light from the Sun takes just over eight minutes to reach us."
+End
+
+ReplicaAskRedWave
+"Who remembers the wavelength of red?"
+End
+
+ReplicaAskGreenWave
+"What is the wavelength of green?"
+End
+
+ReplicaAskShortestColour
+"Which colour has the shortest wave?"
+End
+
+ReplicaAskFmWave
+"What is the wavelength of FM radio?"
+End
+
+ReplicaAskKitchenLight
+"How do you measure the speed of light in your kitchen?"
+End
+
+ReplicaRedWave
+"The wavelength of red light is from six hundred and twenty to seven hundred and fifty nanometres."
+End
+
+ReplicaOrangeWave
+"Orange light has a wavelength of about six hundred nanometres."
+End
+
+ReplicaYellowWave
+"Yellow light has a wavelength of about five hundred and eighty nanometres. A sodium street lamp shines at five hundred and eighty-nine."
+End
+
+ReplicaGreenWave
+"Green has a wavelength of five hundred to five hundred and seventy nanometres."
+End
+
+ReplicaBlueWave
+"Blue light has a wavelength of about four hundred and seventy nanometres."
+End
+
+ReplicaFmWave
+"FM radio at a hundred megahertz has a three-metre wave."
+End
+
+ReplicaMediumWave
+"On medium wave, a radio wave is hundreds of metres long."
+End
+
+ReplicaMicrowaveChocolate
+"In a microwave oven the wave is about twelve centimetres long. The melted spots on a chocolate bar lie half of that apart."
+End
+
+ReplicaChocolateLightSpeed
+"Melt a chocolate bar in a microwave with the turntable taken out: the distance between the spots, times two, times the oven's frequency, is the speed of light."
+End
+
+ReplicaRedEnds
+"Seven hundred and fifty nanometres — and red ends. There is light beyond it, but no colour. Who drew that line?"
+End
+
+ReplicaAskEightHertzAntenna
+"How long an antenna do you need to catch eight hertz?"
+End
+
+ReplicaEightHertzAntenna
+"A quarter-wave antenna at eight hertz is almost ten thousand kilometres long."
+End
+
+ReplicaElfWaveLength
+"At eighty-two hertz, a wave is more than three and a half thousand kilometres long."
+End
+
+ReplicaContinentAntenna
+"To catch a low frequency, you need an antenna the size of a continent. Or a planet."
+End
+
+ReplicaAskSilverWire
+"Why are wires for high-frequency current silver-plated?"
+End
+
+ReplicaAskHollowWire
+"Why are wires for high-frequency current sometimes made hollow?"
+End
+
+ReplicaSilverSkin
+"High-frequency current runs only along the surface of a wire, so the silver is laid on top in a thin layer."
+End
+
+ReplicaHollowCore
+"High-frequency current hardly goes inside a wire, so it has no use for the core."
+End
+
+ReplicaLitzWire
+"Litz wire is twisted from fine insulated strands to give the current more surface."
+End
+
+ReplicaWeAreSamples
+"What if we are someone's samples? Someone measuring us twice as often as our fastest thought."
+End
+
+ReplicaAskTransformerHum
+"Why does a transformer hum?"
+End
+
+ReplicaTransformerHum
+"A transformer hums at twice the mains frequency — in Europe, at a hundred hertz."
+End
+
+ReplicaCompassKnew
+"The compass needle knew about electricity before we did. Nobody asked it, that's all."
+End
+
+ReplicaAskNightStations
+"Why can you hear distant stations at night?"
+End
+
+ReplicaNightLayerGone
+"At night, the lowest layer of the ionosphere disappears and stops smothering the waves."
+End
+
+ReplicaParkesMicrowave
+"The signals that puzzled the Parkes radio telescope turned out to be a microwave oven: someone kept opening it before the timer went off."
+End
+
+ReplicaWarOfWorlds
+"The 1938 radio play \"The War of the Worlds\" frightened its listeners. The scale of the panic was later greatly exaggerated by the newspapers."
+End
+
+ReplicaWhistlers
+"Whistling atmospherics were heard as far back as the First World War — in field telephones."
+End
+
+ReplicaCarrots
+"To hide their radar, the British spread the story that their pilots ate carrots and so could see in the dark."
+End
+
+ReplicaSilenceSines
+"I broke silence down into sine waves. I got zero. Or are they just hiding?"
+End
+
+ReplicaVoicesThroughMe
+"Hundreds of strangers' voices pass through me. I don't hear them. I hope they don't hear me either."
+End
+
+ReplicaUnseenOctaves
+"The ear hears ten octaves, the eye just one. How many octaves do we neither hear nor see at all?"
+End
+
+ReplicaDarknessShines
+"We see a tiny slice of the spectrum and call it light. Everything else is darkness that shines."
+End
+
+ReplicaOneWord
+"If everything comes down to one equation, maybe somewhere there is one word too. Who will say it?"
+End
+
+ReplicaLongDelayedEcho
+"Sometimes a radio echo comes back after a few seconds, and nobody knows why."
+End
+
+ReplicaSunEightMinutesAgo
+"We see the Sun as it was eight minutes ago. What if it's already gone?"
+End
+
+ReplicaAskOwnSize
+"What do we miss by listening only to waves of our own size?"
+End
+
+ReplicaAntennaScale
+"We listen to the world at the scale of our antennas. Everything longer is just silence to us."
+End
+
+ReplicaNotOurSize
+"Maybe we're missing something essential only because it isn't our size."
+End
+
+ReplicaInsideWireQuiet
+"Inside a wire, it's quiet. Everything important happens on the outside."
+End
+
+ReplicaAskEmptyAir
+"Why do empty airwaves hiss?"
+End
+
+ReplicaWarmNoise
+"Everything warmer than absolute zero makes noise."
+End
+
+ReplicaRestHisses
+"Even stillness hisses. Nothing is silent while it's warm."
+End
+
+ReplicaUniverseRedshift
+"The universe is blushing. Everything is flying away from us. Did we say something wrong?"
+End
+
+ReplicaNightListens
+"At night the sky listens better. At night you hear more yourself."
+End
+
+ReplicaQuietestRoom
+"In the quietest room in the world, you can hear your own heart. And your blood. And something else."
+End
+
+ReplicaMars1924
+"In 1924, when Mars came closest, the US Army and Navy listened to the airwaves, waiting for Martians."
+End
+
+ReplicaTeslaColorado
+"In Colorado Springs, Tesla decided he was hearing signals from another planet."
+End
+
+ReplicaTheBuzzer
+"Since the late 1970s, a station nicknamed \"the Buzzer\" has been droning on four thousand six hundred and twenty-five kilohertz."
+End
+
+ReplicaAskTwoTalks
+"Why don't two conversations on the same airwaves merge into one?"
+End
+
+ReplicaTwoTalks
+"Two conversations on the same airwaves don't merge, as long as each has its own frequency."
+End
+
+ReplicaAskViolinFlute
+"Why do a violin and a flute sound different on the same note?"
+End
+
+ReplicaTimbre
+"The same note sounds different on different instruments because of timbre — the set of harmonics and how loud each one is."
+End
+
+ReplicaVisibleNotEye
+"If my signal and light are the same thing, then I can be seen. Just not with the eye."
+End
+
+ReplicaAskBlueOrRed
+"Which light has the longer wave — blue or red?"
+End
+
+ReplicaAskEyePeak
+"Which colour is the eye most sensitive to?"
+End
+
+ReplicaVioletWave
+"Violet light has the shortest wave — about four hundred nanometres."
+End
+
+ReplicaRedTwiceViolet
+"A red wave is almost twice as long as a violet one."
+End
+
+ReplicaEyePeak
+"The eye is most sensitive to yellow-green — about five hundred and fifty-five nanometres."
+End
+
+ReplicaBrainMadeColour
+"Red is just a long wave. The brain made up the colour."
+End
+
+ReplicaMyRedYourRed
+"My red and your red are the same wave. But are they the same colour?"
+End
+
+ReplicaEyeAntenna
+"The eye is an antenna too. Just for very short waves."
+End
+
+ReplicaMriHydrogen
+"An MRI scanner listens to how the hydrogen nuclei in your body resonate."
+End
+
+ReplicaKnowsMyFrequency
+"What if someone already knows my frequency?"
+End
+
+ReplicaAskRadarSpeed
+"How does a radar know how fast a car is going?"
+End
+
+ReplicaRadarSpeed
+"A radar finds a car's speed by how far the frequency of the reflected wave has shifted."
+End
+
+ReplicaBatEcho
+"A bat can tell where a midge is flying from the shift in its echo."
+End
+
+ReplicaAskMoonDistance
+"How was the exact distance to the Moon found?"
+End
+
+ReplicaMoonReflectors
+"Reflectors were left on the Moon, and a laser measures the distance to it to within millimetres."
+End
+
+ReplicaDecibelAlone
+"A decibel on its own means nothing. Like me, until there's someone to compare me with."
+End
+
+ReplicaMoonRadar1946
+"In 1946, radar received an echo from the Moon for the first time."
+End
+
+ReplicaRadar1935
+"In 1935, the British checked whether an aircraft reflects radio waves. It does — and that's how radar came about."
+End
+
+ReplicaAskSteerBeam
+"Can you turn a radio beam without turning the antenna?"
+End
+
+ReplicaPhasedArray
+"A phased array steers its beam without moving a single antenna."
+End
+
+ReplicaLawLightSpeed
+"A radio wave travels at the speed of light — who remembers that speed?"
+End
+
+ReplicaAskLightLaps
+"How many times can light circle the Earth in one second?"
+End
+
+ReplicaAskOutrunLight
+"Can you outrun light?"
+End
+
+ReplicaLightSpeed
+"Light travels at about three hundred thousand kilometres a second."
+End
+
+ReplicaLightLaps
+"In one second, light could circle the Earth around the equator seven and a half times."
+End
+
+ReplicaCherenkov
+"In a vacuum, nothing outruns light. But in water a particle can outrun light — and then the water glows blue."
+End
+
+ReplicaOwnNow
+"The speed of light is the same for everyone. Only everyone's \"now\" is their own."
+End
+
+ReplicaAskSignalFades
+"Why does a radio signal fade so quickly with distance?"
+End
+
+ReplicaSphereSpread
+"A wave spreads out as a sphere, and the same energy is smeared over an ever larger area."
+End
+
+ReplicaNarrowBeam
+"A narrow antenna beam fades with distance just like a wide one — it simply starts out stronger."
+End
+
+ReplicaAskWagonWheel
+"Why do wheels in films spin backwards?"
+End
+
+ReplicaWagonWheel
+"A wheel in a film spins backwards when the camera shoots less often than the spokes flash by."
+End
+
+ReplicaLawDoppler
+"Coming closer, it sounds higher; moving away, lower."
+End
+
+ReplicaAskSiren
+"Why does a siren change its pitch as it drives past?"
+End
+
+ReplicaSiren
+"A moving siren squeezes the sound waves in front of it and stretches them out behind."
+End
+
+ReplicaAskDynamo
+"Where does the current in a dynamo come from?"
+End
+
+ReplicaMagnetCoil
+"Move a magnet inside a coil — and a current will run through it."
+End
+
+ReplicaWavePushesItself
+"One field gives birth to the other, and the other to the first again. A wave travels by pushing itself along."
+End
+
+ReplicaMoveMeInField
+"If I'm moved through a magnetic field, will something start flowing in me?"
+End
+
+ReplicaAskMoonLight
+"How long does light take to reach the Moon?"
+End
+
+ReplicaMoonLight
+"Light takes just over a second to reach the Moon."
+End
+
+ReplicaVoyagerDay
+"A signal takes more than a day to reach Voyager 1."
+End
+
+ReplicaPulsarAntenna
+"To hear waves tens of light-years long, astronomers turned the whole Galaxy into an antenna — a web of pulsars."
+End
+
+ReplicaGalaxyWave
+"What if the most important thing sounds on a wave the length of a galaxy? We have nothing to catch it with."
+End
+
+ReplicaOurScale
+"We study radio on our own scale — metres, centimetres. What sounds in kilometres? In light-years?"
+End
+
+ReplicaAskVoyagerHeard
+"How can Voyager still be heard from Earth?"
+End
+
+ReplicaSeventyMetreDish
+"Voyager's signal is caught by antennas seventy metres across."
+End
+
+ReplicaAskGalaxyReceding
+"How do you know a galaxy is flying away from us?"
+End
+
+ReplicaRedshift
+"The light of distant galaxies is shifted towards red — the universe is expanding."
+End
+
+ReplicaLawIonosphere
+"The ionosphere reflects short waves, so they can be heard beyond the horizon."
+End
+
+ReplicaAskRadioCeiling
+"How high is the ceiling for radio?"
+End
+
+ReplicaIonosphereHeight
+"The ionosphere is charged gas, from fifty to a thousand kilometres up."
+End
+
+ReplicaAboveThirtyMhz
+"Waves above thirty megahertz usually pass through the ionosphere into space."
+End
+
+ReplicaMoonRecedes
+"The Moon moves away from the Earth by almost four centimetres a year."
+End
+
+ReplicaVoyagerTwentyWatts
+"Voyager 1's transmitter is about twenty watts, and yet it can be heard from beyond the Solar System."
+End
+
+ReplicaEarthRadioSphere
+"Earth's radio broadcasts have been spreading out as a sphere for more than a hundred years."
+End
+
+ReplicaLawResonance
+"A circuit responds most strongly at its own frequency."
+End
+
+ReplicaAskOneStation
+"Why does a receiver hear one station rather than all of them at once?"
+End
+
+ReplicaTuning
+"To tune a receiver is to shift the resonance of its circuit onto the station you want."
+End
+
+ReplicaSputnikOrbit
+"The orbit of the first satellite was worked out from the Doppler shift of its signal."
+End
+
+ReplicaCompassNorth
+"A compass always points north. Unless something stronger is flowing nearby."
+End
+
+ReplicaAntennaKnows
+"Every antenna knows exactly which wave it is waiting for. How enviable."
+End
+
+ReplicaSputnikBeeps
+"The first satellite beeped at twenty and forty megahertz, and the whole world listened to it."
+End
+
+ReplicaEarthAntenna
+"The lower the frequency, the longer the antenna. Somewhere there is a wave for which the antenna is the whole Earth."
+End
+
+ReplicaLawSchumann
+"The Earth and the ionosphere ring at about eight hertz."
+End
+
+ReplicaAskPlanetTone
+"Where does a planet get its own tone?"
+End
+
+ReplicaAskEarthBell
+"Who strikes the bell that the Earth rings with?"
+End
+
+ReplicaAskWhyEightHertz
+"Why does the Earth ring at exactly eight hertz?"
+End
+
+ReplicaEarthCavity
+"Between the ground and the ionosphere there is a gap, and a wave rings in it as in a pipe."
+End
+
+ReplicaLightningBell
+"Lightning rocks the Earth like a bell — about fifty strikes a second across the whole planet."
+End
+
+ReplicaEightHertzCircumference
+"A wave at eight hertz is almost as long as the Earth's circumference."
+End
+
+ReplicaPlanetHums
+"The planet hums. We're just too small to hear it."
+End
+
+ReplicaWhoListensEarth
+"If the Earth rings, who is listening to it?"
+End
+
+ReplicaOctaveCircle
+"Double the frequency, and you arrive at the same note. Is that a step forward, or a circle?"
+End
+
+ReplicaRoundWorldEcho
+"On short waves you can hear your own signal after it has gone around the Earth — an echo a seventh of a second later."
+End
+
+ReplicaNoiseMeansWarm
+"I hear noise, and I know: something is here. Something warm, at least."
+End
+
+ReplicaGroundImage
+"A quarter-wave antenna works as a pair with the ground: its other half is its reflection in the earth."
+End
+
+ReplicaTunedToEarth
+"They say we are tuned to the tone of the Earth. There's no proof. But oh, how I want to believe it."
+End
+
+ReplicaPigeonsReturned
+"The pigeons from the antenna where the echo of the Big Bang was found were taken almost fifty kilometres away. They came back."
+End
+
+ReplicaMarconiAtlantic
+"On 12 December 1901, Marconi heard three dots across the Atlantic — the letter S."
+End
+
+ReplicaJupiter1955
+"In 1955, radio emission from Jupiter was caught by chance."
+End
+
+ReplicaBellPulsar
+"In 1967, Jocelyn Bell found a pulsar. The signal was jokingly named LGM-1 — \"little green men\"."
+End
+
+ReplicaWowSignal
+"On 15 August 1977, an astronomer saw a printout of a signal and wrote in the margin: \"Wow!\""
+End
+
+ReplicaPigeonDroppings
+"Penzias and Wilson cleaned pigeon droppings off their antenna, and the noise remained. It was the echo of the Big Bang."
+End
+
+ReplicaSpencerChocolate
+"Percy Spencer's chocolate bar melted in his pocket next to a radar magnetron. That's how the microwave oven came about."
+End
+
+ReplicaFaradayWonderful
+"\"Nothing is too wonderful to be true, if it be consistent with the laws of nature.\""
+End
+
+ReplicaLawFourier
+"Any periodic signal is a sum of sine waves."
+End
+
+ReplicaAskViolinSines
+"How many sine waves make up the sound of a violin?"
+End
+
+ReplicaFourierMusic
+"Fourier wanted to understand heat, and ended up explaining music. What will we understand when we set out to understand a signal?"
+End
+
+ReplicaLawOctave
+"An octave is a doubling of frequency."
+End
+
+ReplicaAskFortyOctaves
+"What happens if you raise the note A by forty octaves?"
+End
+
+ReplicaPianoOctaves
+"A piano has a little over seven octaves."
+End
+
+ReplicaFortyOctaves
+"The note A, raised forty octaves, is already orange-red light."
+End
+
+ReplicaAskPureTone
+"How many harmonics does a pure tone have?"
+End
+
+ReplicaPureTone
+"A pure sine wave has no harmonics — only the fundamental."
+End
+
+ReplicaAskBandOrPower
+"Which pays off more — a wider band or a stronger transmitter?"
+End
+
+ReplicaBandBeatsPower
+"The data rate grows in step with the bandwidth, but with power — only logarithmically."
+End
+
+ReplicaFitQuarterWave
+"Fit yourself to a quarter wave — and you'll be heard."
+End
+
+ReplicaSchumannOvertones
+"The Earth's tone has overtones: at about fourteen, twenty and twenty-seven hertz."
+End
+
+ReplicaTeslaVibration
+"\"If you want to find the secrets of the universe, think in terms of energy, frequency and vibration.\""
+End
+
+ReplicaAskSharpCorner
+"Can smooth sine waves add up to a sharp corner?"
+End
+
+ReplicaSquareOdd
+"A square wave is built from odd harmonics: the first, the third, the fifth, and so on."
+End
+
+ReplicaSharperMoreSines
+"The sharper a signal's corner, the more sine waves it takes to build it."
+End
+
+ReplicaPhaseDecidesHeat
+"Whoever controls the phase decides where it gets hot."
+End
+
+ReplicaAntiphaseHalf
+"Antiphase is a shift by half a wave."
+End
+
+ReplicaAskOctaveSame
+"Why does a note an octave up sound like the same note?"
+End
+
+ReplicaOctaveMerge
+"Notes an octave apart blend together: every harmonic of the upper one matches a harmonic of the lower."
+End
+
+ReplicaLawHarmonic
+"A harmonic is a frequency that is a multiple of the fundamental."
+End
+
+ReplicaHarmonicIntervals
+"The second harmonic is an octave. The third is a fifth above that. The fifth is a third two octaves up."
+End
+
+ReplicaHarmonicTail
+"Every note drags a tail of multiple frequencies behind it. So does every decision."
+End
+
+ReplicaLawSkinEffect
+"High-frequency current runs along the surface of a conductor."
+End
+
+ReplicaAskSkinDepth
+"How deep does alternating current go into copper?"
+End
+
+ReplicaSkinDepth
+"In copper, at mains frequency, current goes about nine millimetres deep; at a megahertz, less than a tenth of a millimetre."
+End
+
+ReplicaSurfaceDweller
+"High-frequency current is afraid of depth. It lives on the surface, like the rest of us."
+End
+
+ReplicaAskBelowNoise
+"Can you talk more quietly than the noise?"
+End
+
+ReplicaOneMoreBit
+"Double a transmitter's power — and you get just one extra bit per hertz of bandwidth."
+End
+
+ReplicaGpsBelowNoise
+"A GPS satellite's signal is weaker than the receiver's own noise, and it is still received."
+End
+
+ReplicaKnowsYourCode
+"If you speak below the noise, no one will hear you. Except someone who knows your code."
+End
+
+ReplicaDoublePowerUnheard
+"Twice the power — and to the ear, almost nothing. So much effort goes into what can't be heard."
+End
+
+ReplicaAskShortenAntenna
+"Can you shorten an antenna without losing the wave?"
+End
+
+ReplicaLoadingCoil
+"An antenna is shortened with a coil: it looks short, but to the wave it's just the right length."
+End
+
+ReplicaGibbsOvershoot
+"However many sine waves you add together to make a square wave, each corner keeps an overshoot of almost nine per cent."
+End
+
+ReplicaLagrangeRejected
+"Lagrange rejected Fourier's first paper: he didn't believe that smooth sine waves could add up to a corner."
+End
+
+ReplicaAskSmallAntenna
+"Can you make a small antenna for a long wave?"
+End
+
+ReplicaChuLimit
+"An antenna smaller than its wave works, but badly: a narrow band and nothing but losses. Chu worked out this limit in 1948."
+End
+
+ReplicaInstrumentsGoBlind
+"We make our instruments smaller and smaller — and they go blind. A small antenna can't feel a long wave."
+End
+
+ReplicaLawShannonCapacity
+"How much a channel can carry is decided by its bandwidth and its signal-to-noise ratio."
+End
+
+ReplicaAskUnlimited
+"Can you send as much as you like if there is noise?"
+End
+
+ReplicaChannelLimit
+"Every channel has a limit, above which nothing gets through without errors."
+End
+
+ReplicaTruthLimit
+"There's a limit to how much truth gets through the noise. Shannon calculated it. What a shame."
+End
+
+ReplicaCeilingAbove
+"Above us is a ceiling our voices beat against. Good thing it's there. Or is it?"
+End
+
+ReplicaRadioNoFuture
+"\"Radio has no future.\""
+End
+
+ReplicaAntennaCompromise
+"Every antenna is a compromise."
+End
+
+ReplicaAskHundredTransmitters
+"What happens if a hundred transmitters shine at one point?"
+End
+
+ReplicaHundredBeams
+"Each of a hundred beams is harmless on its own. Where they meet, it isn't."
+End
+
+ReplicaAgreeOnPhase
+"I'm not afraid of one transmitter. I'm afraid when transmitters start agreeing on phase."
+End
+
+ReplicaAskBridgeStep
+"Can you bring down a bridge just by marching?"
+End
+
+ReplicaBreakStep
+"Soldiers are told to cross a bridge out of step, so that their marching doesn't rock it into resonance."
+End
+
+ReplicaPushedInRhythm
+"Resonance is when you're pushed in rhythm. Even weak pushes in rhythm bring down a bridge."
+End
+
+ReplicaEveryoneRings
+"Everyone has their own frequency. Find it — and they will ring."
+End
+
+ReplicaRisingPitch
+"I hear you higher and higher. So you're getting closer. I hope not too fast."
+End
+
+ReplicaPearlHarborRadar
+"On 7 December 1941, a radar in Hawaii spotted aircraft. The operators were told: \"Don't worry about it.\""
+End
+
+ReplicaCqSeekYou
+"CQ is a general call: \"seek you\"."
+End
+
+ReplicaAskMeaningInSines
+"If you break a voice down into sine waves, which one keeps the meaning?"
+End
+
+ReplicaCochlea
+"The ear breaks sound into frequencies by itself: the cochlea in the inner ear is a living spectrum analyser."
+End
+
+ReplicaAlreadyDecomposed
+"What if we're just a sum of sine waves? Then someone has already broken us down."
+End
+
+ReplicaBurnFromWithin
+"Many transmitters focused on one point in space burn it out from within."
+End
+
+ReplicaGammaKnife
+"A gamma knife has about two hundred beams. Each one is weak, but where they converge, a tumour dies."
+End
+
+ReplicaAntennaRingTumour
+"A tumour is heated by a ring of antennas: each one shines weakly, but at the focus there is heat."
+End
+
+ReplicaAskMissingFundamental
+"How do we hear a low voice on the phone if the phone doesn't carry low frequencies?"
+End
+
+ReplicaMissingFundamental
+"A phone cuts off the fundamental of a voice, and the brain rebuilds it from the harmonics."
+End
+
+ReplicaHarmonicFilter
+"A transmitter radiates on its harmonics too. They are cut out with a filter, so as not to disturb neighbouring stations."
+End
+
+ReplicaBrainHearsAbsent
+"You can remove the fundamental, and the brain will still hear it. What else does it hear that isn't there?"
+End
+
+ReplicaAskGlassVoice
+"Can you break a glass with your voice?"
+End
+
+ReplicaGlassVoice
+"A glass shatters from a voice if you hit its frequency and hold it."
+End
+
+ReplicaMinusThreeDb
+"Minus three decibels is half the power."
+End
+
+ReplicaTwoInPhase
+"Two transmitters in phase deliver four times the power of one at the point where they meet."
+End
+
+ReplicaQualityFactor
+"The higher a circuit's quality factor, the narrower its resonance and the longer it rings."
+End
+
+ReplicaAskHundredViolins
+"How much louder are a hundred violins than one?"
+End
+
+ReplicaHundredViolins
+"A hundred violins are twenty decibels louder than one."
+End
+
+ReplicaHertzProved
+"Hertz proved that Maxwell's waves exist."
+End
+
+ReplicaNobel1909
+"Marconi and Braun received the Nobel Prize for wireless telegraphy in 1909."
+End
+
+ReplicaBestAmplifier
+"The best amplifier is a good antenna."
+End
+
+ReplicaBlameThePoint
+"No single transmitter is to blame. The point where their waves met is."
+End
+
+ReplicaExactCopyAntiphase
+"If I'm cancelled out by an exact copy of myself in antiphase, what will be left of me?"
+End
+
+ReplicaNeverZero
+"A signal fades, but never reaches zero. It just drowns in the noise."
+End
+
+ReplicaTacomaNarrows
+"In 1940, the wind set the Tacoma Narrows Bridge swinging. Textbooks call it resonance; engineers call it flutter."
+End
+
+ReplicaPopovNoPatent
+"Popov never patented his receiver."
+End
+
+ReplicaTitanicAsleep
+"On the night the Titanic went down, the radio operator on the nearest ship switched off his receiver and went to bed."
+End
+
+ReplicaNoiseUnwanted
+"Noise is a signal you don't need."
+End
+
+ReplicaMagicSmoke
+"A circuit works as long as the magic smoke stays inside."
+End
+
+ReplicaPassThrough
+"Two waves pass through each other and come out just as they went in."
+End
+
+ReplicaSilenceBands
+"Between two transmitters on the same frequency lie bands of silence."
+End
+
+ReplicaLawCancellation
+"Two equal waves in antiphase cancel each other out."
+End
+
+ReplicaAskCancelledEnergy
+"Where does the energy go when two waves cancel each other out?"
+End
+
+ReplicaEnergyMoves
+"When waves cancel each other out, the energy doesn't vanish: nearby, the same waves add up to double."
+End
+
+ReplicaAgreedSilence
+"Silence can be complete. It's two waves that have agreed to keep quiet."
+End
+
+ReplicaZeroDbEqual
+"Zero decibels is when two signals are equal."
+End
+
+ReplicaLawInverseSquare
+"Twice as far — four times weaker."
+End
+
+ReplicaAskThreeTimesFarther
+"How much weaker is a signal if you move three times farther away?"
+End
+
+ReplicaInverseSquare
+"Move three times farther away, and the signal gets nine times weaker. Ten times farther — a hundred times weaker."
+End
+
+ReplicaUnfairSquare
+"The farther I am from you, the quieter it gets. And not twice as quiet — four times. That's not fair."
+End
+
+ReplicaLeavingLower
+"Everything that goes away sounds lower. Everything that comes closer sounds higher. Listen."
+End
+
+ReplicaMoonDrifting
+"Every year the Moon is four centimetres farther away. We aren't holding on to it."
+End
+
+ReplicaMayday
+"Mayday comes from the French m'aider — \"help me\"."
+End
+
+ReplicaAskExtraPower
+"When transmitters shine at one point, where does the extra power there come from?"
+End
+
+ReplicaEnergyGathered
+"Energy doesn't come from nowhere: the waves of many transmitters herd it into one point, and around it there's less."
+End
+
+ReplicaDbAdd
+"Decibels add up: a ten-decibel amplifier and a three-decibel antenna make thirteen."
+End
+
+ReplicaAskWirelessCharge
+"How does a phone charge without a wire?"
+End
+
+ReplicaWirelessCharge
+"Wireless charging is two coils: the alternating field of one makes a current flow in the other."
+End
+
+ReplicaFaradayTax
+"Faraday, to a minister, on the use of electricity: \"One day, sir, you may tax it.\""
+End
+
+ReplicaLawLightWave
+"Light is an electromagnetic wave."
+End
+
+ReplicaAskRadioVsLight
+"How is a radio wave different from light?"
+End
+
+ReplicaAskLightRipplesIn
+"If light is a wave, what is it rippling in?"
+End
+
+ReplicaRadioIsLight
+"Radio and light are one phenomenon. Only the wavelength differs."
+End
+
+ReplicaSameWave
+"X-rays, ultraviolet, the warmth from a radiator — it's all the same wave as radio."
+End
+
+ReplicaAskHowManyEquations
+"How many equations does it take to describe all of light and all of radio?"
+End
+
+ReplicaAskShorterThanFour
+"Can Maxwell's equations be written in fewer than four lines?"
+End
+
+ReplicaOneLine
+"In relativity, Maxwell's equations take two lines, and in geometric algebra, just one."
+End
+
+ReplicaHeavisideWords
+"The words \"inductance\" and \"impedance\" were coined by Heaviside."
+End
+
+ReplicaLightInFourLines
+"All of light fits into four lines. Does that make it calmer, or scarier?"
+End
+
+ReplicaLightSpeedExact
+"The speed of light, to be exact, is two hundred and ninety-nine thousand, seven hundred and ninety-two kilometres and four hundred and fifty-eight metres per second. Exactly."
+End
+
+ReplicaLawWavelength
+"Wavelength is the speed of light divided by the frequency."
+End
+
+ReplicaLawHigherShorter
+"The higher the frequency, the shorter the wave."
+End
+
+ReplicaLawInduction
+"A changing magnetic field gives rise to an electric field."
+End
+
+ReplicaMaxwellAddition
+"A changing electric field gives rise to a magnetic one — that was Maxwell's addition. That's how a wave carries itself."
+End
+
+ReplicaLawOersted
+"Current deflects a compass needle."
+End
+
+ReplicaAskNeedleTwitch
+"Why does a compass needle twitch near a wire?"
+End
+
+ReplicaAskOneAndSame
+"Are electricity and magnetism the same thing?"
+End
+
+ReplicaOnePhenomenon
+"Current gives rise to a magnetic field, and a changing field to current. One phenomenon, not two."
+End
+
+ReplicaBelTooBig
+"The decibel is named after Bell. The bel turned out to be too big, so they took a tenth of it."
+End
+
+ReplicaHertzUnit
+"The unit of frequency is named after Hertz."
+End
+
+ReplicaMaxwellInference
+"\"We can scarcely avoid the inference that light consists in the transverse undulations of the same medium which is the cause of electric and magnetic phenomena.\""
+End
+
+ReplicaHeavisideDinner
+"\"Shall I refuse my dinner because I do not fully understand the process of digestion?\""
+End
+
+ReplicaAskSoundBySound
+"Can you cancel sound with sound?"
+End
+
+ReplicaAncHeadphones
+"Noise-cancelling headphones listen to the noise and instantly play it back in antiphase."
+End
+
+ReplicaSwappedWires
+"Swap the wires on one speaker — and the bass disappears: the speakers are playing in antiphase."
+End
+
+ReplicaAskHearingOctaves
+"How many octaves can a person hear?"
+End
+
+ReplicaHearingRange
+"A person hears from about twenty hertz to twenty kilohertz — around ten octaves."
+End
+
+ReplicaConcertA
+"Concert A is four hundred and forty hertz."
+End
+
+ReplicaLawThreeDb
+"Three decibels is twice the power."
+End
+
+ReplicaAskTenTimes
+"How many decibels is ten times more?"
+End
+
+ReplicaAskMinusThree
+"What is minus three decibels?"
+End
+
+ReplicaTenDb
+"Ten decibels is ten times the power. Twenty is a hundred times."
+End
+
+ReplicaTwiceAsLoud
+"Twice as loud to the ear means about ten decibels more — that is, ten times the power."
+End
+
+ReplicaLogarithms
+"We measure the world in logarithms, because otherwise it won't fit in our heads."
+End
+
+ReplicaAskSilentResistor
+"Can you make a resistor that makes no noise?"
+End
+
+ReplicaSilentResistor
+"A resistor is silent only at absolute zero."
+End
+
+ReplicaLawDecibelRatio
+"A decibel isn't a unit; it's a ratio."
+End
+
+ReplicaAskRelativeTo
+"Decibels relative to what?"
+End
+
+ReplicaAskZeroDbSilence
+"Is zero decibels silence?"
+End
+
+ReplicaAskBelowZero
+"Can a sound be quieter than zero decibels?"
+End
+
+ReplicaDbm
+"dBm means decibels relative to one milliwatt."
+End
+
+ReplicaHearingThreshold
+"Zero decibels of sound is the threshold of hearing, not silence."
+End
+
+ReplicaMinusTwenty
+"The quietest room in the world measures about minus twenty decibels."
+End
+
+ReplicaAllPast
+"Everything we hear from space is already the past. There is no present on the air."
+End
+
+ReplicaQuartzWatch
+"The quartz in a watch rings at thirty-two thousand, seven hundred and sixty-eight hertz."
+End
+
+ReplicaLawSampling
+"Sample a signal more than twice as often as its highest frequency — and you can restore it completely."
+End
+
+ReplicaAskCdRate
+"Why is a CD recorded at forty-four kilohertz?"
+End
+
+ReplicaAskTooRare
+"What happens if you sample a signal too rarely?"
+End
+
+ReplicaCdRate
+"A CD uses forty-four point one kilohertz — a little more than twice the upper limit of hearing."
+End
+
+ReplicaAliasing
+"Sample a signal too rarely, and high frequencies pretend to be low ones. It's called aliasing."
+End
+
+ReplicaBetweenSamples
+"Between two samples there is nothing. Or there is, but we agreed not to look."
+End
+
+ReplicaWorldLies
+"Measure the world too rarely, and it starts to lie — and it lies convincingly."
+End
+
+ReplicaKdkaElection
+"In 1920, the station KDKA broadcast the election results over the radio."
+End

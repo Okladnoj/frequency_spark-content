@@ -1,0 +1,931 @@
+Version 1
+
+// The frame of every window
+
+Brand
+"FREQUENCY"
+End
+
+KeyEscape
+"Esc"
+End
+
+// The menu
+
+MenuTab
+"MENU"
+End
+
+MenuTitle
+"Menu"
+End
+
+Settings
+"Settings"
+End
+
+QuitGame
+"Quit the game"
+End
+
+// The veil of a lost connection
+
+ConnectionTab
+"CONNECTION"
+End
+
+ConnectionLost
+"Connection lost"
+End
+
+TryingAgain
+"Trying again shortly"
+End
+
+Reconnecting
+"Reconnecting"
+End
+
+// The plaque of a voice on its way
+
+VoiceTitle
+"Voice · {0}"
+End
+
+VoiceMegabytes
+"{0:0.0} / {1:0.0} MB"
+End
+
+VoiceNotFetched
+"Voice not downloaded — retrying once online"
+End
+
+// The settings
+
+SettingsGeneral
+"GENERAL"
+End
+
+SettingsGraphics
+"GRAPHICS"
+End
+
+SettingsSound
+"SOUND"
+End
+
+SettingsTitle
+"Settings"
+End
+
+Language
+"Language"
+End
+
+Quality
+"Quality"
+End
+
+Low
+"Low"
+End
+
+Medium
+"Medium"
+End
+
+High
+"High"
+End
+
+Custom
+"Custom"
+End
+
+Haze
+"Haze"
+End
+
+VerticalSync
+"Vertical sync"
+End
+
+Glow
+"Glow"
+End
+
+// The settings of sound
+
+Volume
+"Volume"
+End
+
+BusMaster
+"Master"
+End
+
+BusUniverse
+"Universe"
+End
+
+BusReplicas
+"Replicas"
+End
+
+BusInterface
+"Interface"
+End
+
+BusGame
+"Game"
+End
+
+BusMusic
+"Music"
+End
+
+Mute
+"Mute"
+End
+
+BackgroundSound
+"Sound in the background"
+End
+
+BackgroundQuiet
+"Quiet"
+End
+
+BackgroundNone
+"None"
+End
+
+BackgroundUsual
+"As usual"
+End
+
+SpeechPace
+"How often the replicas speak"
+End
+
+Timbre
+"Timbre"
+End
+
+ThemeFifth
+"Fifth"
+End
+
+ThemeThird
+"Third"
+End
+
+ThemeBeacon
+"Beacon"
+End
+
+// The access windows
+
+AccessTab
+"PILOT ACCESS"
+End
+
+SignInTitle
+"Sign in"
+End
+
+PlayAsGuest
+"Play as a guest"
+End
+
+ByEmail
+"Email"
+End
+
+SignInWithGoogle
+"Sign in with Google"
+End
+
+SignInWithApple
+"Sign in with Apple"
+End
+
+ContinueWithGoogle
+"Continue with Google"
+End
+
+ContinueWithApple
+"Continue with Apple"
+End
+
+EnterByNick
+"Enter by nick"
+End
+
+Nick
+"Nick"
+End
+
+Password
+"Password"
+End
+
+EmailTitle
+"Email"
+End
+
+Email
+"Email"
+End
+
+SignIn
+"Sign in"
+End
+
+CreateAccount
+"Create an account"
+End
+
+SendReset
+"Send a reset letter"
+End
+
+VerifyTitle
+"Confirm your email"
+End
+
+FollowTheLink
+"Follow the link in the letter, then come back"
+End
+
+Confirmed
+"I have confirmed"
+End
+
+SendAgain
+"Send the letter again"
+End
+
+SignOut
+"Sign out"
+End
+
+SignOutAnyway
+"Sign out anyway"
+End
+
+SignOutTitle
+"Sign out of a guest?"
+End
+
+GuestLost
+"A guest without a nick and password is lost for good"
+End
+
+Cancel
+"Cancel"
+End
+
+// The status line of the access windows
+
+NoteEntering
+"Signing in"
+End
+
+NoteSending
+"Sending"
+End
+
+NoteResetSent
+"A reset letter is on its way"
+End
+
+NoteLetterSent
+"The letter is on its way"
+End
+
+NoteUnreachable
+"The server cannot be reached"
+End
+
+NoteEmailTaken
+"This email already has an account"
+End
+
+NoteAccountTaken
+"This account already has its own profile"
+End
+
+NoteCancelled
+"Sign-in cancelled"
+End
+
+NoteWrongCredentials
+"Wrong email, nick or password"
+End
+
+NoteWeakPassword
+"The password is too short"
+End
+
+NoteUnverified
+"The email is not confirmed yet"
+End
+
+NoteTooManyAttempts
+"Too many tries, wait a little"
+End
+
+NoteDisabled
+"This account is disabled"
+End
+
+NoteSignInAgain
+"Sign in again"
+End
+
+NoteBusy
+"The world is busy, try again"
+End
+
+NotePasswordSet
+"The password is set"
+End
+
+NoteLinked
+"Linked: confirm the letter to sign in by email"
+End
+
+NoteLinkedAccount
+"Linked"
+End
+
+BrowserReturn
+"Signed in. You can close this tab and return to Frequency"
+End
+
+NoteRenamed
+"Renamed"
+End
+
+NoteTwinkMade
+"The twink is made"
+End
+
+// Under a field
+
+FieldEmpty
+"Fill this in"
+End
+
+PasswordsDiffer
+"The passwords differ"
+End
+
+// The profile
+
+MenuProfile
+"Profile"
+End
+
+ProfileTab
+"PROFILE"
+End
+
+ProfileTitle
+"Profile"
+End
+
+Rename
+"Rename"
+End
+
+Confirmation
+"Password again"
+End
+
+SetPassword
+"Set the password"
+End
+
+LinkTitle
+"Link an account"
+End
+
+Link
+"Link"
+End
+
+Twinks
+"Twinks"
+End
+
+// The twinks
+
+TwinksTab
+"TWINKS"
+End
+
+TwinksTitle
+"Twinks"
+End
+
+NewTwink
+"+ New twink"
+End
+
+Random
+"Random"
+End
+
+MakeTwink
+"Make the twink"
+End
+
+// The notices over every window
+
+ClearAll
+"Clear all"
+End
+
+Earlier
+"‹"
+End
+
+Later
+"›"
+End
+
+RemoveNotice
+"×"
+End
+
+NoticesMark
+"!"
+End
+
+// The helm
+
+Trucker
+"TRUCKER"
+End
+
+YoYo
+"YO-YO"
+End
+
+Brick
+"BRICK"
+End
+
+// The deck
+
+CaptureLocked
+"Pick a body of your node or a child node to capture it"
+End
+
+ShapeLocked
+"The shape is set at home, out of a fight"
+End
+
+// The line of frames and ping in the corner
+
+NetLine
+"[{0}] - [{1}ms - {2}]"
+End
+
+NetLineUnheard
+"[{0}] - [—]"
+End
+
+// The question at the green edge
+
+EdgeTab
+"ZONE EDGE"
+End
+
+SkipTutorial
+"Skip the tutorial?"
+End
+
+TooWeakToLeave
+"Not strong enough to leave the green yet"
+End
+
+SetUpThenFinish
+"Set the spark up, then finish"
+End
+
+SetUp
+"Set the spark up"
+End
+
+FinishWithoutSettingUp
+"Finish without setting up"
+End
+
+KeepLearning
+"Keep learning"
+End
+
+BackIntoGreen
+"Back into the green"
+End
+
+// The shape window
+
+ShapeTab
+"SET THE SPARK UP"
+End
+
+RingTitle
+"RING"
+End
+
+LimitName
+"R/{0}"
+End
+
+HarmonicName
+"H{0:00}"
+End
+
+Real
+"REAL"
+End
+
+RealMeaning
+"Combat strength"
+End
+
+Unspent
+"UNSPENT"
+End
+
+UnspentMeaning
+"Available to spend"
+End
+
+Hidden
+"HIDDEN"
+End
+
+HiddenMeaning
+"Invested in phase"
+End
+
+Live
+"Changes are live"
+End
+
+Done
+"Done"
+End
+
+Unlock
+"Unlock H{0:00}"
+End
+
+OpeningPrice
+"Opening price"
+End
+
+Need
+"Need {0}"
+End
+
+HarmonicPotential
+"HARMONIC POTENTIAL"
+End
+
+Cap
+"Cap {0}"
+End
+
+PhaseCaption
+"PHASE, °"
+End
+
+PerPotential
+"PER 1.00"
+End
+
+PerDegree
+"PER 1°"
+End
+
+Available
+"AVAILABLE"
+End
+
+Range
+"{0}  …  {1}"
+End
+
+ExceedsMaximum
+"{0} exceeds maximum {1}"
+End
+
+BelowMinimum
+"{0} is below minimum {1}"
+End
+
+NotANumber
+"Not a number"
+End
+
+ToClose
+"Set phase to 0° to close H{0:00}"
+End
+
+HarmonicClosed
+"H{0:00} closed   ·   +{1} to Unspent"
+End
+
+RemoveTitle
+"Remove H{0:00}?"
+End
+
+RemoveMeaning
+"Its amplitude, phase and opening price go back to Unspent"
+End
+
+Remove
+"Remove"
+End
+
+// The fight
+
+ChallengeKey
+"SPACE"
+End
+
+ChallengeCaption
+"FIGHT"
+End
+
+FightTab
+"FIGHT"
+End
+
+Challenger
+"CHALLENGER"
+End
+
+Challenged
+"CHALLENGED"
+End
+
+FighterYou
+"YOU"
+End
+
+FighterFarm
+"FARM BOT"
+End
+
+FighterEcho
+"ECHO"
+End
+
+NameOnSide
+"{0}   ·   {1}"
+End
+
+AcceptFight
+"Accept the fight"
+End
+
+RetreatFight
+"Retreat — stake half"
+End
+
+AcceptedByDefault
+"The fight is accepted when the time runs out"
+End
+
+FightAccepted
+"Accepted: the fight starts when the time runs out"
+End
+
+FightRetreating
+"Retreating: half of the spark is at stake"
+End
+
+Victory
+"Victory"
+End
+
+VictoryMeaning
+"The spark reforms whole, and the spoils go to Unspent"
+End
+
+Defeat
+"Defeat"
+End
+
+DefeatMeaning
+"A quarter is left: home, behind a shut gate"
+End
+
+FightDraw
+"Draw"
+End
+
+FightDrawMeaning
+"Nothing changes hands: both go home, the gate shut ten times as long"
+End
+
+Escaped
+"Escaped"
+End
+
+EscapedMeaning
+"Half was staked and a quarter paid: immune for a while"
+End
+
+BrokeThrough
+"Broke through"
+End
+
+BrokeThroughMeaning
+"Burned through the runner's half: a quarter of it is yours"
+End
+
+BothRetreated
+"Both retreated"
+End
+
+BothRetreatedMeaning
+"Nothing unwound: the challenger pays an eighth"
+End
+
+Forfeit
+"Forfeit"
+End
+
+ForfeitMeaning
+"The opponent is gone: nothing changes hands"
+End
+
+RoundOf
+"ROUND {0} / {1}"
+End
+
+Pace
+"×{0}"
+End
+
+Skip
+"Skip"
+End
+
+Returning
+"Returning to the field"
+End
+
+// The tutorial's guide
+
+GuideTurnWorld
+"Turn the world — feel its depth."
+End
+
+GuideZoomOut
+"Zoom out to see the whole green zone — it is your home."
+End
+
+GuidePickBot
+"This is a weak bot. Pick it."
+End
+
+GuideCapture
+"Turn on auto-capture — the autopilot will catch the target."
+End
+
+GuideChase
+"The autopilot holds the helm. Watch below which handle it steers the orbit with."
+End
+
+GuideChaseSize
+"Size — how far from the core the orbit passes."
+End
+
+GuideChaseStretch
+"Stretch — how flattened the orbit is."
+End
+
+GuideChaseApsides
+"Apsides — where the orbit's long axis points."
+End
+
+GuideChaseTilt
+"Tilt — the orbit's plane turns about the line from the core to the spark."
+End
+
+GuideChasePace
+"Dash — faster or slower along the orbit while the charge lasts."
+End
+
+GuideAskFight
+"The target is within reach. Challenge it."
+End
+
+GuideAcceptFight
+"Accept the fight."
+End
+
+GuideBurned
+"The harmonics burned one by one — more real potential wins."
+End
+
+GuideEarned
+"The win came as unspent potential. It is not your strength yet — put it into the shape."
+End
+
+GuideVanished
+"The bot is gone."
+End
+
+GuideOpenShape
+"Open the spark's setup."
+End
+
+GuideRaiseAmplitude
+"Raise a harmonic's amplitude — this is how unspent potential becomes real."
+End
+
+GuideCloseShape
+"Done. Close the setup."
+End
+
+GuideMissing
+"To leave the green zone you need {0} more potential. Beat bots and put the winnings into the shape."
+End
+
+GuideReady
+"Now you can leave the green zone."
+End
+
+GuideLeftGreen
+"You are out of the green zone. It is not safe here: bots and other players can attack."
+End
+
+GuideTierOne
+"You are on tier 1. Bots grow stronger every tier, and the spark is set up only at home. The home sign leads there — or a fall into the core, the red area at the centre of any tier: you land in your green zone at once and with no penalty, where no one can reach you and you can put what you earned into the shape."
+End
+
+GuideReturnHome
+"The guide starts at home, in the green zone. The autopilot will take the spark into the core — a fall into the core brings you home with no penalty."
+End
+
+GuideDiving
+"The autopilot is taking the spark into the core."
+End
+
+GuideFlyHome
+"Fly home"
+End
+
+GuideOk
+"OK"
+End
+
+GuideEnd
+"End the guide"
+End
+
+GuideEndTitle
+"End the guide?"
+End
+
+GuideEndMeaning
+"The tutorial will be marked as done, and the guide will no longer lead you. The help button at the top right brings it back."
+End
+
+GuideEndConfirm
+"End"
+End
+
+StartGuide
+"Start the tutorial"
+End
+
+HowToPlayTab
+"HOW TO PLAY"
+End
+
+HowToPlayTitle
+"How to play"
+End
+
+AboutTab
+"ABOUT"
+End
+
+AboutTitle
+"About"
+End
+
+ComingSoon
+"Coming soon"
+End

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 28,
+  "revision": 35,
   "files": [
     {
       "name": "languages/languages.json",
@@ -8,14 +8,29 @@
       "hash": "c0bc6826a834db186e7eb119dd8c95b5896470ea375b05612d94504c84cd502b"
     },
     {
+      "name": "speech/categories.json",
+      "size": 17201,
+      "hash": "8d1ffd1565a8d28db08d535383b220bc7fb1cc3560daf75e9990160c3b5a3c2a"
+    },
+    {
       "name": "strings/game.str",
-      "size": 8967,
-      "hash": "ede397a901352f1c58c726200892dc0a536dda03737d823a75db71c388ea9b94"
+      "size": 9675,
+      "hash": "bde518f239193f99f9e023ebc72913813d6f07ccbf3ae689fe80b11d72866b66"
     },
     {
       "name": "strings/replays.str",
       "size": 1934,
       "hash": "6f73513c0808e8b5486684eb4e9fa907020eb3916ed0a9f3923a7bf9399302ae"
+    },
+    {
+      "name": "strings/replicas.str",
+      "size": 44310,
+      "hash": "b367e1fa61e9940b65efa0ae482e16e901a167a478f39cb60a91e93bf05a04af"
+    },
+    {
+      "name": "themes/actions.json",
+      "size": 5050,
+      "hash": "07ccf1b0b5cee114a0c23a31ab03ffb2a75da8b18bcf0edfd99890ad5e7acf86"
     },
     {
       "name": "themes/beacon.sound.json",
